@@ -1,0 +1,40 @@
+# Build artifacts and runtime data — must NOT ship to the AWS Batch
+# image. Without this, `COPY sim-rust ./sim-rust` and friends drag
+# multi-GB target/ and data/ trees into the build context.
+
+# Rust build artifacts
+sim-rust/target/
+
+# Runtime corpora / weights / generated teams
+train/data/
+train/weights/
+train/teams/
+train/__pycache__/
+
+# Node deps
+node_modules/
+
+# Local AWS deploy config (also gitignored).
+train/aws/.env.local
+
+# IDE / OS noise
+.idea/
+.vs/
+.vscode/
+.DS_Store
+
+# PS scenarios are huge and not needed for self-play.
+ps/harness/scenarios/
+
+# Claude state / worktrees / agent caches
+.claude/
+.codex-loop*/
+
+# Cache files
+*.tsbuildinfo
+*.log
+*.swp
+*~
+
+# Git internals — Docker doesn't need them
+.git

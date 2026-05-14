@@ -1,0 +1,3860 @@
+{
+  "berserk": {
+    "id": "berserk",
+    "name": "Berserk",
+    "num": 201,
+    "rating": 2
+  },
+  "dragonize": {
+    "id": "dragonize",
+    "name": "Dragonize",
+    "num": 312,
+    "rating": 4
+  },
+  "healer": {
+    "id": "healer",
+    "name": "Healer",
+    "num": 131,
+    "rating": 0,
+    "desc": "50% chance this Pokemon's ally has its non-volatile status condition cured at the end of each turn."
+  },
+  "megasol": {
+    "id": "megasol",
+    "name": "Mega Sol",
+    "num": 315,
+    "rating": 3
+  },
+  "piercingdrill": {
+    "id": "piercingdrill",
+    "name": "Piercing Drill",
+    "num": 311,
+    "rating": 1
+  },
+  "shedskin": {
+    "id": "shedskin",
+    "name": "Shed Skin",
+    "num": 61,
+    "rating": 3,
+    "desc": "This Pokemon has a 30% chance to have its non-volatile status condition cured at the end of each turn."
+  },
+  "spicyspray": {
+    "id": "spicyspray",
+    "name": "Spicy Spray",
+    "num": 318,
+    "rating": 3
+  },
+  "unseenfist": {
+    "id": "unseenfist",
+    "name": "Unseen Fist",
+    "num": 260,
+    "rating": 2
+  },
+  "adaptability": {
+    "id": "adaptability",
+    "name": "Adaptability",
+    "num": 91,
+    "rating": 4
+  },
+  "aerilate": {
+    "id": "aerilate",
+    "name": "Aerilate",
+    "num": 184,
+    "rating": 4
+  },
+  "aftermath": {
+    "id": "aftermath",
+    "name": "Aftermath",
+    "num": 106,
+    "rating": 2
+  },
+  "analytic": {
+    "id": "analytic",
+    "name": "Analytic",
+    "num": 148,
+    "rating": 2.5
+  },
+  "angerpoint": {
+    "id": "angerpoint",
+    "name": "Anger Point",
+    "num": 83,
+    "rating": 1
+  },
+  "anticipation": {
+    "id": "anticipation",
+    "name": "Anticipation",
+    "num": 107,
+    "rating": 0.5
+  },
+  "armortail": {
+    "id": "armortail",
+    "name": "Armor Tail",
+    "num": 296,
+    "rating": 2.5,
+    "flags": {
+      "breakable": true
+    }
+  },
+  "aromaveil": {
+    "id": "aromaveil",
+    "name": "Aroma Veil",
+    "num": 165,
+    "rating": 2,
+    "flags": {
+      "breakable": true
+    }
+  },
+  "battlebond": {
+    "id": "battlebond",
+    "name": "Battle Bond",
+    "num": 210,
+    "rating": 3.5,
+    "flags": {
+      "cantsuppress": true,
+      "failroleplay": true,
+      "failskillswap": true,
+      "noentrain": true,
+      "noreceiver": true,
+      "notrace": true
+    }
+  },
+  "bigpecks": {
+    "id": "bigpecks",
+    "name": "Big Pecks",
+    "num": 145,
+    "rating": 0.5,
+    "flags": {
+      "breakable": true
+    }
+  },
+  "blaze": {
+    "id": "blaze",
+    "name": "Blaze",
+    "num": 66,
+    "rating": 2
+  },
+  "bulletproof": {
+    "id": "bulletproof",
+    "name": "Bulletproof",
+    "num": 171,
+    "rating": 3,
+    "flags": {
+      "breakable": true
+    }
+  },
+  "cheekpouch": {
+    "id": "cheekpouch",
+    "name": "Cheek Pouch",
+    "num": 167,
+    "rating": 2
+  },
+  "chlorophyll": {
+    "id": "chlorophyll",
+    "name": "Chlorophyll",
+    "num": 34,
+    "rating": 3
+  },
+  "clearbody": {
+    "id": "clearbody",
+    "name": "Clear Body",
+    "num": 29,
+    "rating": 2,
+    "flags": {
+      "breakable": true
+    }
+  },
+  "cloudnine": {
+    "id": "cloudnine",
+    "name": "Cloud Nine",
+    "num": 13,
+    "rating": 1.5
+  },
+  "competitive": {
+    "id": "competitive",
+    "name": "Competitive",
+    "num": 172,
+    "rating": 2.5
+  },
+  "compoundeyes": {
+    "id": "compoundeyes",
+    "name": "Compound Eyes",
+    "num": 14,
+    "rating": 3
+  },
+  "contrary": {
+    "id": "contrary",
+    "name": "Contrary",
+    "num": 126,
+    "rating": 4.5,
+    "flags": {
+      "breakable": true
+    }
+  },
+  "corrosion": {
+    "id": "corrosion",
+    "name": "Corrosion",
+    "num": 212,
+    "rating": 2.5
+  },
+  "cudchew": {
+    "id": "cudchew",
+    "name": "Cud Chew",
+    "num": 291,
+    "rating": 2
+  },
+  "curiousmedicine": {
+    "id": "curiousmedicine",
+    "name": "Curious Medicine",
+    "num": 261,
+    "rating": 0
+  },
+  "cursedbody": {
+    "id": "cursedbody",
+    "name": "Cursed Body",
+    "num": 130,
+    "rating": 2
+  },
+  "cutecharm": {
+    "id": "cutecharm",
+    "name": "Cute Charm",
+    "num": 56,
+    "rating": 0.5
+  },
+  "damp": {
+    "id": "damp",
+    "name": "Damp",
+    "num": 6,
+    "rating": 0.5,
+    "flags": {
+      "breakable": true
+    }
+  },
+  "defiant": {
+    "id": "defiant",
+    "name": "Defiant",
+    "num": 128,
+    "rating": 3
+  },
+  "disguise": {
+    "id": "disguise",
+    "name": "Disguise",
+    "num": 209,
+    "rating": 3.5,
+    "flags": {
+      "breakable": true,
+      "cantsuppress": true,
+      "failroleplay": true,
+      "failskillswap": true,
+      "noentrain": true,
+      "noreceiver": true,
+      "notrace": true,
+      "notransform": true
+    }
+  },
+  "drizzle": {
+    "id": "drizzle",
+    "name": "Drizzle",
+    "num": 2,
+    "rating": 4
+  },
+  "drought": {
+    "id": "drought",
+    "name": "Drought",
+    "num": 70,
+    "rating": 4
+  },
+  "dryskin": {
+    "id": "dryskin",
+    "name": "Dry Skin",
+    "num": 87,
+    "rating": 3,
+    "flags": {
+      "breakable": true
+    }
+  },
+  "earlybird": {
+    "id": "earlybird",
+    "name": "Early Bird",
+    "num": 48,
+    "rating": 1.5
+  },
+  "eartheater": {
+    "id": "eartheater",
+    "name": "Earth Eater",
+    "num": 297,
+    "rating": 3.5,
+    "flags": {
+      "breakable": true
+    }
+  },
+  "electromorphosis": {
+    "id": "electromorphosis",
+    "name": "Electromorphosis",
+    "num": 280,
+    "rating": 3
+  },
+  "fairyaura": {
+    "id": "fairyaura",
+    "name": "Fairy Aura",
+    "num": 187,
+    "rating": 3
+  },
+  "filter": {
+    "id": "filter",
+    "name": "Filter",
+    "num": 111,
+    "rating": 3,
+    "flags": {
+      "breakable": true
+    }
+  },
+  "flamebody": {
+    "id": "flamebody",
+    "name": "Flame Body",
+    "num": 49,
+    "rating": 2
+  },
+  "flashfire": {
+    "id": "flashfire",
+    "name": "Flash Fire",
+    "num": 18,
+    "rating": 3.5,
+    "flags": {
+      "breakable": true
+    }
+  },
+  "flowerveil": {
+    "id": "flowerveil",
+    "name": "Flower Veil",
+    "num": 166,
+    "rating": 0,
+    "flags": {
+      "breakable": true
+    }
+  },
+  "forecast": {
+    "id": "forecast",
+    "name": "Forecast",
+    "num": 59,
+    "rating": 2,
+    "flags": {
+      "failroleplay": true,
+      "noentrain": true,
+      "noreceiver": true,
+      "notrace": true
+    }
+  },
+  "friendguard": {
+    "id": "friendguard",
+    "name": "Friend Guard",
+    "num": 132,
+    "rating": 0,
+    "flags": {
+      "breakable": true
+    }
+  },
+  "frisk": {
+    "id": "frisk",
+    "name": "Frisk",
+    "num": 119,
+    "rating": 1.5
+  },
+  "furcoat": {
+    "id": "furcoat",
+    "name": "Fur Coat",
+    "num": 169,
+    "rating": 4,
+    "flags": {
+      "breakable": true
+    }
+  },
+  "galewings": {
+    "id": "galewings",
+    "name": "Gale Wings",
+    "num": 177,
+    "rating": 1.5
+  },
+  "gluttony": {
+    "id": "gluttony",
+    "name": "Gluttony",
+    "num": 82,
+    "rating": 1.5
+  },
+  "gooey": {
+    "id": "gooey",
+    "name": "Gooey",
+    "num": 183,
+    "rating": 2
+  },
+  "guts": {
+    "id": "guts",
+    "name": "Guts",
+    "num": 62,
+    "rating": 3.5
+  },
+  "harvest": {
+    "id": "harvest",
+    "name": "Harvest",
+    "num": 139,
+    "rating": 2.5
+  },
+  "heatproof": {
+    "id": "heatproof",
+    "name": "Heatproof",
+    "num": 85,
+    "rating": 2,
+    "flags": {
+      "breakable": true
+    }
+  },
+  "heavymetal": {
+    "id": "heavymetal",
+    "name": "Heavy Metal",
+    "num": 134,
+    "rating": 0,
+    "flags": {
+      "breakable": true
+    }
+  },
+  "hospitality": {
+    "id": "hospitality",
+    "name": "Hospitality",
+    "num": 299,
+    "rating": 0
+  },
+  "hugepower": {
+    "id": "hugepower",
+    "name": "Huge Power",
+    "num": 37,
+    "rating": 5
+  },
+  "hungerswitch": {
+    "id": "hungerswitch",
+    "name": "Hunger Switch",
+    "num": 258,
+    "rating": 1,
+    "flags": {
+      "failroleplay": true,
+      "failskillswap": true,
+      "noentrain": true,
+      "noreceiver": true,
+      "notrace": true,
+      "notransform": true
+    }
+  },
+  "hustle": {
+    "id": "hustle",
+    "name": "Hustle",
+    "num": 55,
+    "rating": 3.5
+  },
+  "hydration": {
+    "id": "hydration",
+    "name": "Hydration",
+    "num": 93,
+    "rating": 1.5
+  },
+  "hypercutter": {
+    "id": "hypercutter",
+    "name": "Hyper Cutter",
+    "num": 52,
+    "rating": 1.5,
+    "flags": {
+      "breakable": true
+    }
+  },
+  "icebody": {
+    "id": "icebody",
+    "name": "Ice Body",
+    "num": 115,
+    "rating": 1
+  },
+  "illuminate": {
+    "id": "illuminate",
+    "name": "Illuminate",
+    "num": 35,
+    "rating": 0.5,
+    "flags": {
+      "breakable": true
+    }
+  },
+  "illusion": {
+    "id": "illusion",
+    "name": "Illusion",
+    "num": 149,
+    "rating": 4.5,
+    "flags": {
+      "failroleplay": true,
+      "failskillswap": true,
+      "noentrain": true,
+      "noreceiver": true,
+      "notrace": true
+    }
+  },
+  "immunity": {
+    "id": "immunity",
+    "name": "Immunity",
+    "num": 17,
+    "rating": 2,
+    "flags": {
+      "breakable": true
+    }
+  },
+  "imposter": {
+    "id": "imposter",
+    "name": "Imposter",
+    "num": 150,
+    "rating": 5,
+    "flags": {
+      "failroleplay": true,
+      "noentrain": true,
+      "noreceiver": true,
+      "notrace": true
+    }
+  },
+  "infiltrator": {
+    "id": "infiltrator",
+    "name": "Infiltrator",
+    "num": 151,
+    "rating": 2.5
+  },
+  "innardsout": {
+    "id": "innardsout",
+    "name": "Innards Out",
+    "num": 215,
+    "rating": 4
+  },
+  "innerfocus": {
+    "id": "innerfocus",
+    "name": "Inner Focus",
+    "num": 39,
+    "rating": 1,
+    "flags": {
+      "breakable": true
+    }
+  },
+  "insomnia": {
+    "id": "insomnia",
+    "name": "Insomnia",
+    "num": 15,
+    "rating": 1.5,
+    "flags": {
+      "breakable": true
+    }
+  },
+  "intimidate": {
+    "id": "intimidate",
+    "name": "Intimidate",
+    "num": 22,
+    "rating": 3.5
+  },
+  "ironfist": {
+    "id": "ironfist",
+    "name": "Iron Fist",
+    "num": 89,
+    "rating": 3
+  },
+  "justified": {
+    "id": "justified",
+    "name": "Justified",
+    "num": 154,
+    "rating": 2.5
+  },
+  "keeneye": {
+    "id": "keeneye",
+    "name": "Keen Eye",
+    "num": 51,
+    "rating": 0.5,
+    "flags": {
+      "breakable": true
+    }
+  },
+  "klutz": {
+    "id": "klutz",
+    "name": "Klutz",
+    "num": 103,
+    "rating": -1
+  },
+  "leafguard": {
+    "id": "leafguard",
+    "name": "Leaf Guard",
+    "num": 102,
+    "rating": 0.5,
+    "flags": {
+      "breakable": true
+    }
+  },
+  "levitate": {
+    "id": "levitate",
+    "name": "Levitate",
+    "num": 26,
+    "rating": 3.5,
+    "flags": {
+      "breakable": true
+    }
+  },
+  "lightmetal": {
+    "id": "lightmetal",
+    "name": "Light Metal",
+    "num": 135,
+    "rating": 1,
+    "flags": {
+      "breakable": true
+    }
+  },
+  "lightningrod": {
+    "id": "lightningrod",
+    "name": "Lightning Rod",
+    "num": 31,
+    "rating": 3,
+    "flags": {
+      "breakable": true
+    }
+  },
+  "limber": {
+    "id": "limber",
+    "name": "Limber",
+    "num": 7,
+    "rating": 2,
+    "flags": {
+      "breakable": true
+    }
+  },
+  "liquidvoice": {
+    "id": "liquidvoice",
+    "name": "Liquid Voice",
+    "num": 204,
+    "rating": 1.5
+  },
+  "longreach": {
+    "id": "longreach",
+    "name": "Long Reach",
+    "num": 203,
+    "rating": 1
+  },
+  "magicbounce": {
+    "id": "magicbounce",
+    "name": "Magic Bounce",
+    "num": 156,
+    "rating": 4,
+    "flags": {
+      "breakable": true
+    }
+  },
+  "magicguard": {
+    "id": "magicguard",
+    "name": "Magic Guard",
+    "num": 98,
+    "rating": 4
+  },
+  "magician": {
+    "id": "magician",
+    "name": "Magician",
+    "num": 170,
+    "rating": 1
+  },
+  "magmaarmor": {
+    "id": "magmaarmor",
+    "name": "Magma Armor",
+    "num": 40,
+    "rating": 0.5,
+    "flags": {
+      "breakable": true
+    }
+  },
+  "marvelscale": {
+    "id": "marvelscale",
+    "name": "Marvel Scale",
+    "num": 63,
+    "rating": 2.5,
+    "flags": {
+      "breakable": true
+    }
+  },
+  "megalauncher": {
+    "id": "megalauncher",
+    "name": "Mega Launcher",
+    "num": 178,
+    "rating": 3
+  },
+  "merciless": {
+    "id": "merciless",
+    "name": "Merciless",
+    "num": 196,
+    "rating": 1.5
+  },
+  "mimicry": {
+    "id": "mimicry",
+    "name": "Mimicry",
+    "num": 250,
+    "rating": 0
+  },
+  "minus": {
+    "id": "minus",
+    "name": "Minus",
+    "num": 58,
+    "rating": 0
+  },
+  "mirrorarmor": {
+    "id": "mirrorarmor",
+    "name": "Mirror Armor",
+    "num": 240,
+    "rating": 2,
+    "flags": {
+      "breakable": true
+    }
+  },
+  "moldbreaker": {
+    "id": "moldbreaker",
+    "name": "Mold Breaker",
+    "num": 104,
+    "rating": 3
+  },
+  "moody": {
+    "id": "moody",
+    "name": "Moody",
+    "num": 141,
+    "rating": 5
+  },
+  "motordrive": {
+    "id": "motordrive",
+    "name": "Motor Drive",
+    "num": 78,
+    "rating": 3,
+    "flags": {
+      "breakable": true
+    }
+  },
+  "moxie": {
+    "id": "moxie",
+    "name": "Moxie",
+    "num": 153,
+    "rating": 3
+  },
+  "multiscale": {
+    "id": "multiscale",
+    "name": "Multiscale",
+    "num": 136,
+    "rating": 3.5,
+    "flags": {
+      "breakable": true
+    }
+  },
+  "mummy": {
+    "id": "mummy",
+    "name": "Mummy",
+    "num": 152,
+    "rating": 2
+  },
+  "naturalcure": {
+    "id": "naturalcure",
+    "name": "Natural Cure",
+    "num": 30,
+    "rating": 2.5
+  },
+  "noguard": {
+    "id": "noguard",
+    "name": "No Guard",
+    "num": 99,
+    "rating": 4
+  },
+  "oblivious": {
+    "id": "oblivious",
+    "name": "Oblivious",
+    "num": 12,
+    "rating": 1.5,
+    "flags": {
+      "breakable": true
+    }
+  },
+  "opportunist": {
+    "id": "opportunist",
+    "name": "Opportunist",
+    "num": 290,
+    "rating": 3
+  },
+  "overcoat": {
+    "id": "overcoat",
+    "name": "Overcoat",
+    "num": 142,
+    "rating": 2,
+    "flags": {
+      "breakable": true
+    }
+  },
+  "overgrow": {
+    "id": "overgrow",
+    "name": "Overgrow",
+    "num": 65,
+    "rating": 2
+  },
+  "owntempo": {
+    "id": "owntempo",
+    "name": "Own Tempo",
+    "num": 20,
+    "rating": 1.5,
+    "flags": {
+      "breakable": true
+    }
+  },
+  "parentalbond": {
+    "id": "parentalbond",
+    "name": "Parental Bond",
+    "num": 185,
+    "rating": 4.5
+  },
+  "pickpocket": {
+    "id": "pickpocket",
+    "name": "Pickpocket",
+    "num": 124,
+    "rating": 1
+  },
+  "pickup": {
+    "id": "pickup",
+    "name": "Pickup",
+    "num": 53,
+    "rating": 0.5
+  },
+  "pixilate": {
+    "id": "pixilate",
+    "name": "Pixilate",
+    "num": 182,
+    "rating": 4
+  },
+  "plus": {
+    "id": "plus",
+    "name": "Plus",
+    "num": 57,
+    "rating": 0
+  },
+  "poisonheal": {
+    "id": "poisonheal",
+    "name": "Poison Heal",
+    "num": 90,
+    "rating": 4
+  },
+  "poisonpoint": {
+    "id": "poisonpoint",
+    "name": "Poison Point",
+    "num": 38,
+    "rating": 1.5
+  },
+  "poisontouch": {
+    "id": "poisontouch",
+    "name": "Poison Touch",
+    "num": 143,
+    "rating": 2
+  },
+  "prankster": {
+    "id": "prankster",
+    "name": "Prankster",
+    "num": 158,
+    "rating": 4
+  },
+  "pressure": {
+    "id": "pressure",
+    "name": "Pressure",
+    "num": 46,
+    "rating": 2.5
+  },
+  "protean": {
+    "id": "protean",
+    "name": "Protean",
+    "num": 168,
+    "rating": 4
+  },
+  "purepower": {
+    "id": "purepower",
+    "name": "Pure Power",
+    "num": 74,
+    "rating": 5
+  },
+  "purifyingsalt": {
+    "id": "purifyingsalt",
+    "name": "Purifying Salt",
+    "num": 272,
+    "rating": 4,
+    "flags": {
+      "breakable": true
+    }
+  },
+  "queenlymajesty": {
+    "id": "queenlymajesty",
+    "name": "Queenly Majesty",
+    "num": 214,
+    "rating": 2.5,
+    "flags": {
+      "breakable": true
+    }
+  },
+  "quickdraw": {
+    "id": "quickdraw",
+    "name": "Quick Draw",
+    "num": 259,
+    "rating": 2.5
+  },
+  "quickfeet": {
+    "id": "quickfeet",
+    "name": "Quick Feet",
+    "num": 95,
+    "rating": 2.5
+  },
+  "raindish": {
+    "id": "raindish",
+    "name": "Rain Dish",
+    "num": 44,
+    "rating": 1.5
+  },
+  "receiver": {
+    "id": "receiver",
+    "name": "Receiver",
+    "num": 222,
+    "rating": 0,
+    "flags": {
+      "failroleplay": true,
+      "noentrain": true,
+      "noreceiver": true,
+      "notrace": true
+    }
+  },
+  "reckless": {
+    "id": "reckless",
+    "name": "Reckless",
+    "num": 120,
+    "rating": 3
+  },
+  "refrigerate": {
+    "id": "refrigerate",
+    "name": "Refrigerate",
+    "num": 174,
+    "rating": 4
+  },
+  "regenerator": {
+    "id": "regenerator",
+    "name": "Regenerator",
+    "num": 144,
+    "rating": 4.5
+  },
+  "ripen": {
+    "id": "ripen",
+    "name": "Ripen",
+    "num": 247,
+    "rating": 2
+  },
+  "rivalry": {
+    "id": "rivalry",
+    "name": "Rivalry",
+    "num": 79,
+    "rating": 0
+  },
+  "rockhead": {
+    "id": "rockhead",
+    "name": "Rock Head",
+    "num": 69,
+    "rating": 3
+  },
+  "roughskin": {
+    "id": "roughskin",
+    "name": "Rough Skin",
+    "num": 24,
+    "rating": 2.5
+  },
+  "runaway": {
+    "id": "runaway",
+    "name": "Run Away",
+    "num": 50,
+    "rating": 0
+  },
+  "sandforce": {
+    "id": "sandforce",
+    "name": "Sand Force",
+    "num": 159,
+    "rating": 2
+  },
+  "sandrush": {
+    "id": "sandrush",
+    "name": "Sand Rush",
+    "num": 146,
+    "rating": 3
+  },
+  "sandspit": {
+    "id": "sandspit",
+    "name": "Sand Spit",
+    "num": 245,
+    "rating": 1
+  },
+  "sandstream": {
+    "id": "sandstream",
+    "name": "Sand Stream",
+    "num": 45,
+    "rating": 4
+  },
+  "sandveil": {
+    "id": "sandveil",
+    "name": "Sand Veil",
+    "num": 8,
+    "rating": 1.5,
+    "flags": {
+      "breakable": true
+    }
+  },
+  "sapsipper": {
+    "id": "sapsipper",
+    "name": "Sap Sipper",
+    "num": 157,
+    "rating": 3,
+    "flags": {
+      "breakable": true
+    }
+  },
+  "scrappy": {
+    "id": "scrappy",
+    "name": "Scrappy",
+    "num": 113,
+    "rating": 3
+  },
+  "screencleaner": {
+    "id": "screencleaner",
+    "name": "Screen Cleaner",
+    "num": 251,
+    "rating": 2
+  },
+  "shadowtag": {
+    "id": "shadowtag",
+    "name": "Shadow Tag",
+    "num": 23,
+    "rating": 5
+  },
+  "sharpness": {
+    "id": "sharpness",
+    "name": "Sharpness",
+    "num": 292,
+    "rating": 3.5
+  },
+  "sheerforce": {
+    "id": "sheerforce",
+    "name": "Sheer Force",
+    "num": 125,
+    "rating": 3.5
+  },
+  "shellarmor": {
+    "id": "shellarmor",
+    "name": "Shell Armor",
+    "num": 75,
+    "rating": 1,
+    "flags": {
+      "breakable": true
+    }
+  },
+  "shielddust": {
+    "id": "shielddust",
+    "name": "Shield Dust",
+    "num": 19,
+    "rating": 2,
+    "flags": {
+      "breakable": true
+    }
+  },
+  "skilllink": {
+    "id": "skilllink",
+    "name": "Skill Link",
+    "num": 92,
+    "rating": 3
+  },
+  "slushrush": {
+    "id": "slushrush",
+    "name": "Slush Rush",
+    "num": 202,
+    "rating": 3
+  },
+  "sniper": {
+    "id": "sniper",
+    "name": "Sniper",
+    "num": 97,
+    "rating": 2
+  },
+  "snowcloak": {
+    "id": "snowcloak",
+    "name": "Snow Cloak",
+    "num": 81,
+    "rating": 1.5,
+    "flags": {
+      "breakable": true
+    }
+  },
+  "snowwarning": {
+    "id": "snowwarning",
+    "name": "Snow Warning",
+    "num": 117,
+    "rating": 4
+  },
+  "solarpower": {
+    "id": "solarpower",
+    "name": "Solar Power",
+    "num": 94,
+    "rating": 2
+  },
+  "solidrock": {
+    "id": "solidrock",
+    "name": "Solid Rock",
+    "num": 116,
+    "rating": 3,
+    "flags": {
+      "breakable": true
+    }
+  },
+  "soundproof": {
+    "id": "soundproof",
+    "name": "Soundproof",
+    "num": 43,
+    "rating": 2,
+    "flags": {
+      "breakable": true
+    }
+  },
+  "speedboost": {
+    "id": "speedboost",
+    "name": "Speed Boost",
+    "num": 3,
+    "rating": 4.5
+  },
+  "stall": {
+    "id": "stall",
+    "name": "Stall",
+    "num": 100,
+    "rating": -1
+  },
+  "stalwart": {
+    "id": "stalwart",
+    "name": "Stalwart",
+    "num": 242,
+    "rating": 0
+  },
+  "stamina": {
+    "id": "stamina",
+    "name": "Stamina",
+    "num": 192,
+    "rating": 4
+  },
+  "stancechange": {
+    "id": "stancechange",
+    "name": "Stance Change",
+    "num": 176,
+    "rating": 4,
+    "flags": {
+      "cantsuppress": true,
+      "failroleplay": true,
+      "failskillswap": true,
+      "noentrain": true,
+      "noreceiver": true,
+      "notrace": true
+    }
+  },
+  "static": {
+    "id": "static",
+    "name": "Static",
+    "num": 9,
+    "rating": 2
+  },
+  "steadfast": {
+    "id": "steadfast",
+    "name": "Steadfast",
+    "num": 80,
+    "rating": 1
+  },
+  "stench": {
+    "id": "stench",
+    "name": "Stench",
+    "num": 1,
+    "rating": 0.5
+  },
+  "stickyhold": {
+    "id": "stickyhold",
+    "name": "Sticky Hold",
+    "num": 60,
+    "rating": 1.5,
+    "flags": {
+      "breakable": true
+    }
+  },
+  "strongjaw": {
+    "id": "strongjaw",
+    "name": "Strong Jaw",
+    "num": 173,
+    "rating": 3.5
+  },
+  "sturdy": {
+    "id": "sturdy",
+    "name": "Sturdy",
+    "num": 5,
+    "rating": 3,
+    "flags": {
+      "breakable": true
+    }
+  },
+  "superluck": {
+    "id": "superluck",
+    "name": "Super Luck",
+    "num": 105,
+    "rating": 1.5
+  },
+  "supersweetsyrup": {
+    "id": "supersweetsyrup",
+    "name": "Supersweet Syrup",
+    "num": 306,
+    "rating": 1.5
+  },
+  "supremeoverlord": {
+    "id": "supremeoverlord",
+    "name": "Supreme Overlord",
+    "num": 293,
+    "rating": 4
+  },
+  "surgesurfer": {
+    "id": "surgesurfer",
+    "name": "Surge Surfer",
+    "num": 207,
+    "rating": 3
+  },
+  "swarm": {
+    "id": "swarm",
+    "name": "Swarm",
+    "num": 68,
+    "rating": 2
+  },
+  "sweetveil": {
+    "id": "sweetveil",
+    "name": "Sweet Veil",
+    "num": 175,
+    "rating": 2,
+    "flags": {
+      "breakable": true
+    }
+  },
+  "swiftswim": {
+    "id": "swiftswim",
+    "name": "Swift Swim",
+    "num": 33,
+    "rating": 3
+  },
+  "symbiosis": {
+    "id": "symbiosis",
+    "name": "Symbiosis",
+    "num": 180,
+    "rating": 0
+  },
+  "synchronize": {
+    "id": "synchronize",
+    "name": "Synchronize",
+    "num": 28,
+    "rating": 2
+  },
+  "tangledfeet": {
+    "id": "tangledfeet",
+    "name": "Tangled Feet",
+    "num": 77,
+    "rating": 1,
+    "flags": {
+      "breakable": true
+    }
+  },
+  "technician": {
+    "id": "technician",
+    "name": "Technician",
+    "num": 101,
+    "rating": 3.5
+  },
+  "telepathy": {
+    "id": "telepathy",
+    "name": "Telepathy",
+    "num": 140,
+    "rating": 0,
+    "flags": {
+      "breakable": true
+    }
+  },
+  "thickfat": {
+    "id": "thickfat",
+    "name": "Thick Fat",
+    "num": 47,
+    "rating": 3.5,
+    "flags": {
+      "breakable": true
+    }
+  },
+  "torrent": {
+    "id": "torrent",
+    "name": "Torrent",
+    "num": 67,
+    "rating": 2
+  },
+  "toughclaws": {
+    "id": "toughclaws",
+    "name": "Tough Claws",
+    "num": 181,
+    "rating": 3.5
+  },
+  "toxicdebris": {
+    "id": "toxicdebris",
+    "name": "Toxic Debris",
+    "num": 295,
+    "rating": 3.5
+  },
+  "trace": {
+    "id": "trace",
+    "name": "Trace",
+    "num": 36,
+    "rating": 2.5,
+    "flags": {
+      "failroleplay": true,
+      "noentrain": true,
+      "noreceiver": true,
+      "notrace": true
+    }
+  },
+  "unaware": {
+    "id": "unaware",
+    "name": "Unaware",
+    "num": 109,
+    "rating": 4,
+    "flags": {
+      "breakable": true
+    }
+  },
+  "unburden": {
+    "id": "unburden",
+    "name": "Unburden",
+    "num": 84,
+    "rating": 3.5
+  },
+  "unnerve": {
+    "id": "unnerve",
+    "name": "Unnerve",
+    "num": 127,
+    "rating": 1
+  },
+  "vitalspirit": {
+    "id": "vitalspirit",
+    "name": "Vital Spirit",
+    "num": 72,
+    "rating": 1.5,
+    "flags": {
+      "breakable": true
+    }
+  },
+  "voltabsorb": {
+    "id": "voltabsorb",
+    "name": "Volt Absorb",
+    "num": 10,
+    "rating": 3.5,
+    "flags": {
+      "breakable": true
+    }
+  },
+  "wanderingspirit": {
+    "id": "wanderingspirit",
+    "name": "Wandering Spirit",
+    "num": 254,
+    "rating": 2.5
+  },
+  "waterabsorb": {
+    "id": "waterabsorb",
+    "name": "Water Absorb",
+    "num": 11,
+    "rating": 3.5,
+    "flags": {
+      "breakable": true
+    }
+  },
+  "waterbubble": {
+    "id": "waterbubble",
+    "name": "Water Bubble",
+    "num": 199,
+    "rating": 4.5,
+    "flags": {
+      "breakable": true
+    }
+  },
+  "weakarmor": {
+    "id": "weakarmor",
+    "name": "Weak Armor",
+    "num": 133,
+    "rating": 1
+  },
+  "whitesmoke": {
+    "id": "whitesmoke",
+    "name": "White Smoke",
+    "num": 73,
+    "rating": 2,
+    "flags": {
+      "breakable": true
+    }
+  },
+  "zerotohero": {
+    "id": "zerotohero",
+    "name": "Zero to Hero",
+    "num": 278,
+    "rating": 5,
+    "flags": {
+      "cantsuppress": true,
+      "failroleplay": true,
+      "failskillswap": true,
+      "noentrain": true,
+      "noreceiver": true,
+      "notrace": true,
+      "notransform": true
+    }
+  },
+  "airlock": {
+    "id": "airlock",
+    "name": "Air Lock",
+    "fullname": "ability: Air Lock",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 76,
+    "gen": 3,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 1.5,
+    "suppressWeather": true
+  },
+  "angershell": {
+    "id": "angershell",
+    "name": "Anger Shell",
+    "fullname": "ability: Anger Shell",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 271,
+    "gen": 9,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 3,
+    "suppressWeather": false
+  },
+  "arenatrap": {
+    "id": "arenatrap",
+    "name": "Arena Trap",
+    "fullname": "ability: Arena Trap",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 71,
+    "gen": 3,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 5,
+    "suppressWeather": false
+  },
+  "asoneglastrier": {
+    "id": "asoneglastrier",
+    "name": "As One (Glastrier)",
+    "fullname": "ability: As One (Glastrier)",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 266,
+    "gen": 8,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 3.5,
+    "suppressWeather": false,
+    "flags": {
+      "cantsuppress": true,
+      "failroleplay": true,
+      "failskillswap": true,
+      "noentrain": true,
+      "noreceiver": true,
+      "notrace": true
+    },
+    "onSwitchInPriority": 1
+  },
+  "asonespectrier": {
+    "id": "asonespectrier",
+    "name": "As One (Spectrier)",
+    "fullname": "ability: As One (Spectrier)",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 267,
+    "gen": 8,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 3.5,
+    "suppressWeather": false,
+    "flags": {
+      "cantsuppress": true,
+      "failroleplay": true,
+      "failskillswap": true,
+      "noentrain": true,
+      "noreceiver": true,
+      "notrace": true
+    },
+    "onSwitchInPriority": 1
+  },
+  "aurabreak": {
+    "id": "aurabreak",
+    "name": "Aura Break",
+    "fullname": "ability: Aura Break",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 188,
+    "gen": 6,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 1,
+    "suppressWeather": false,
+    "flags": {
+      "breakable": true
+    }
+  },
+  "baddreams": {
+    "id": "baddreams",
+    "name": "Bad Dreams",
+    "fullname": "ability: Bad Dreams",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 123,
+    "gen": 4,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 1.5,
+    "suppressWeather": false,
+    "onResidualOrder": 28,
+    "onResidualSubOrder": 2
+  },
+  "ballfetch": {
+    "id": "ballfetch",
+    "name": "Ball Fetch",
+    "fullname": "ability: Ball Fetch",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 237,
+    "gen": 8,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 0,
+    "suppressWeather": false
+  },
+  "battery": {
+    "id": "battery",
+    "name": "Battery",
+    "fullname": "ability: Battery",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 217,
+    "gen": 7,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 0,
+    "suppressWeather": false,
+    "onAllyBasePowerPriority": 22
+  },
+  "battlearmor": {
+    "id": "battlearmor",
+    "name": "Battle Armor",
+    "fullname": "ability: Battle Armor",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 4,
+    "gen": 3,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 1,
+    "suppressWeather": false,
+    "flags": {
+      "breakable": true
+    },
+    "onCriticalHit": false
+  },
+  "beadsofruin": {
+    "id": "beadsofruin",
+    "name": "Beads of Ruin",
+    "fullname": "ability: Beads of Ruin",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 284,
+    "gen": 9,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 4.5,
+    "suppressWeather": false
+  },
+  "beastboost": {
+    "id": "beastboost",
+    "name": "Beast Boost",
+    "fullname": "ability: Beast Boost",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 224,
+    "gen": 7,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 3.5,
+    "suppressWeather": false
+  },
+  "chillingneigh": {
+    "id": "chillingneigh",
+    "name": "Chilling Neigh",
+    "fullname": "ability: Chilling Neigh",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 264,
+    "gen": 8,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 3,
+    "suppressWeather": false
+  },
+  "colorchange": {
+    "id": "colorchange",
+    "name": "Color Change",
+    "fullname": "ability: Color Change",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 16,
+    "gen": 3,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 0,
+    "suppressWeather": false
+  },
+  "comatose": {
+    "id": "comatose",
+    "name": "Comatose",
+    "fullname": "ability: Comatose",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 213,
+    "gen": 7,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 4,
+    "suppressWeather": false,
+    "flags": {
+      "cantsuppress": true,
+      "failroleplay": true,
+      "failskillswap": true,
+      "noentrain": true,
+      "noreceiver": true,
+      "notrace": true
+    }
+  },
+  "commander": {
+    "id": "commander",
+    "name": "Commander",
+    "fullname": "ability: Commander",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 279,
+    "gen": 9,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 0,
+    "suppressWeather": false,
+    "flags": {
+      "failroleplay": true,
+      "failskillswap": true,
+      "noentrain": true,
+      "noreceiver": true,
+      "notrace": true
+    },
+    "onAnySwitchInPriority": -2
+  },
+  "costar": {
+    "id": "costar",
+    "name": "Costar",
+    "fullname": "ability: Costar",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 294,
+    "gen": 9,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 0,
+    "suppressWeather": false,
+    "onSwitchInPriority": -2
+  },
+  "cottondown": {
+    "id": "cottondown",
+    "name": "Cotton Down",
+    "fullname": "ability: Cotton Down",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 238,
+    "gen": 8,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 2,
+    "suppressWeather": false
+  },
+  "dancer": {
+    "id": "dancer",
+    "name": "Dancer",
+    "fullname": "ability: Dancer",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 216,
+    "gen": 7,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 1.5,
+    "suppressWeather": false
+  },
+  "darkaura": {
+    "id": "darkaura",
+    "name": "Dark Aura",
+    "fullname": "ability: Dark Aura",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 186,
+    "gen": 6,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 3,
+    "suppressWeather": false,
+    "onAnyBasePowerPriority": 20
+  },
+  "dauntlessshield": {
+    "id": "dauntlessshield",
+    "name": "Dauntless Shield",
+    "fullname": "ability: Dauntless Shield",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 235,
+    "gen": 8,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 3.5,
+    "suppressWeather": false
+  },
+  "dazzling": {
+    "id": "dazzling",
+    "name": "Dazzling",
+    "fullname": "ability: Dazzling",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 219,
+    "gen": 7,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 2.5,
+    "suppressWeather": false,
+    "flags": {
+      "breakable": true
+    }
+  },
+  "defeatist": {
+    "id": "defeatist",
+    "name": "Defeatist",
+    "fullname": "ability: Defeatist",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 129,
+    "gen": 5,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": -1,
+    "suppressWeather": false,
+    "onModifyAtkPriority": 5,
+    "onModifySpAPriority": 5
+  },
+  "deltastream": {
+    "id": "deltastream",
+    "name": "Delta Stream",
+    "fullname": "ability: Delta Stream",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 191,
+    "gen": 6,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 4,
+    "suppressWeather": false
+  },
+  "desolateland": {
+    "id": "desolateland",
+    "name": "Desolate Land",
+    "fullname": "ability: Desolate Land",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 190,
+    "gen": 6,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 4.5,
+    "suppressWeather": false
+  },
+  "download": {
+    "id": "download",
+    "name": "Download",
+    "fullname": "ability: Download",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 88,
+    "gen": 4,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 3.5,
+    "suppressWeather": false
+  },
+  "dragonsmaw": {
+    "id": "dragonsmaw",
+    "name": "Dragon's Maw",
+    "fullname": "ability: Dragon's Maw",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 263,
+    "gen": 8,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 3.5,
+    "suppressWeather": false,
+    "onModifyAtkPriority": 5,
+    "onModifySpAPriority": 5
+  },
+  "effectspore": {
+    "id": "effectspore",
+    "name": "Effect Spore",
+    "fullname": "ability: Effect Spore",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 27,
+    "gen": 3,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 2,
+    "suppressWeather": false
+  },
+  "electricsurge": {
+    "id": "electricsurge",
+    "name": "Electric Surge",
+    "fullname": "ability: Electric Surge",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 226,
+    "gen": 7,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 4,
+    "suppressWeather": false
+  },
+  "embodyaspectcornerstone": {
+    "id": "embodyaspectcornerstone",
+    "name": "Embody Aspect (Cornerstone)",
+    "fullname": "ability: Embody Aspect (Cornerstone)",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 304,
+    "gen": 9,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 3.5,
+    "suppressWeather": false,
+    "flags": {
+      "failroleplay": true,
+      "failskillswap": true,
+      "noentrain": true,
+      "noreceiver": true,
+      "notrace": true,
+      "notransform": true
+    }
+  },
+  "embodyaspecthearthflame": {
+    "id": "embodyaspecthearthflame",
+    "name": "Embody Aspect (Hearthflame)",
+    "fullname": "ability: Embody Aspect (Hearthflame)",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 303,
+    "gen": 9,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 3.5,
+    "suppressWeather": false,
+    "flags": {
+      "failroleplay": true,
+      "failskillswap": true,
+      "noentrain": true,
+      "noreceiver": true,
+      "notrace": true,
+      "notransform": true
+    }
+  },
+  "embodyaspectteal": {
+    "id": "embodyaspectteal",
+    "name": "Embody Aspect (Teal)",
+    "fullname": "ability: Embody Aspect (Teal)",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 301,
+    "gen": 9,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 3.5,
+    "suppressWeather": false,
+    "flags": {
+      "failroleplay": true,
+      "failskillswap": true,
+      "noentrain": true,
+      "noreceiver": true,
+      "notrace": true,
+      "notransform": true
+    }
+  },
+  "embodyaspectwellspring": {
+    "id": "embodyaspectwellspring",
+    "name": "Embody Aspect (Wellspring)",
+    "fullname": "ability: Embody Aspect (Wellspring)",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 302,
+    "gen": 9,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 3.5,
+    "suppressWeather": false,
+    "flags": {
+      "failroleplay": true,
+      "failskillswap": true,
+      "noentrain": true,
+      "noreceiver": true,
+      "notrace": true,
+      "notransform": true
+    }
+  },
+  "emergencyexit": {
+    "id": "emergencyexit",
+    "name": "Emergency Exit",
+    "fullname": "ability: Emergency Exit",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 194,
+    "gen": 7,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 1,
+    "suppressWeather": false
+  },
+  "flareboost": {
+    "id": "flareboost",
+    "name": "Flare Boost",
+    "fullname": "ability: Flare Boost",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 138,
+    "gen": 5,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 2,
+    "suppressWeather": false,
+    "onBasePowerPriority": 19
+  },
+  "flowergift": {
+    "id": "flowergift",
+    "name": "Flower Gift",
+    "fullname": "ability: Flower Gift",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 122,
+    "gen": 4,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 1,
+    "suppressWeather": false,
+    "flags": {
+      "breakable": true,
+      "failroleplay": true,
+      "noentrain": true,
+      "noreceiver": true,
+      "notrace": true
+    },
+    "onSwitchInPriority": -2,
+    "onAllyModifyAtkPriority": 3,
+    "onAllyModifySpDPriority": 4
+  },
+  "fluffy": {
+    "id": "fluffy",
+    "name": "Fluffy",
+    "fullname": "ability: Fluffy",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 218,
+    "gen": 7,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 3.5,
+    "suppressWeather": false,
+    "flags": {
+      "breakable": true
+    }
+  },
+  "forewarn": {
+    "id": "forewarn",
+    "name": "Forewarn",
+    "fullname": "ability: Forewarn",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 108,
+    "gen": 4,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 0.5,
+    "suppressWeather": false
+  },
+  "fullmetalbody": {
+    "id": "fullmetalbody",
+    "name": "Full Metal Body",
+    "fullname": "ability: Full Metal Body",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 230,
+    "gen": 7,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 2,
+    "suppressWeather": false
+  },
+  "galvanize": {
+    "id": "galvanize",
+    "name": "Galvanize",
+    "fullname": "ability: Galvanize",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 206,
+    "gen": 7,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 4,
+    "suppressWeather": false,
+    "onModifyTypePriority": -1,
+    "onBasePowerPriority": 23
+  },
+  "goodasgold": {
+    "id": "goodasgold",
+    "name": "Good as Gold",
+    "fullname": "ability: Good as Gold",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 283,
+    "gen": 9,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 5,
+    "suppressWeather": false,
+    "flags": {
+      "breakable": true
+    }
+  },
+  "gorillatactics": {
+    "id": "gorillatactics",
+    "name": "Gorilla Tactics",
+    "fullname": "ability: Gorilla Tactics",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 255,
+    "gen": 8,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 4.5,
+    "suppressWeather": false,
+    "onModifyAtkPriority": 1
+  },
+  "grasspelt": {
+    "id": "grasspelt",
+    "name": "Grass Pelt",
+    "fullname": "ability: Grass Pelt",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 179,
+    "gen": 6,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 0.5,
+    "suppressWeather": false,
+    "flags": {
+      "breakable": true
+    },
+    "onModifyDefPriority": 6
+  },
+  "grassysurge": {
+    "id": "grassysurge",
+    "name": "Grassy Surge",
+    "fullname": "ability: Grassy Surge",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 229,
+    "gen": 7,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 4,
+    "suppressWeather": false
+  },
+  "grimneigh": {
+    "id": "grimneigh",
+    "name": "Grim Neigh",
+    "fullname": "ability: Grim Neigh",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 265,
+    "gen": 8,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 3,
+    "suppressWeather": false
+  },
+  "guarddog": {
+    "id": "guarddog",
+    "name": "Guard Dog",
+    "fullname": "ability: Guard Dog",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 275,
+    "gen": 9,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 2,
+    "suppressWeather": false,
+    "flags": {
+      "breakable": true
+    },
+    "onDragOutPriority": 1,
+    "onTryBoostPriority": 2
+  },
+  "gulpmissile": {
+    "id": "gulpmissile",
+    "name": "Gulp Missile",
+    "fullname": "ability: Gulp Missile",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 241,
+    "gen": 8,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 2.5,
+    "suppressWeather": false,
+    "flags": {
+      "cantsuppress": true,
+      "notransform": true
+    }
+  },
+  "hadronengine": {
+    "id": "hadronengine",
+    "name": "Hadron Engine",
+    "fullname": "ability: Hadron Engine",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 289,
+    "gen": 9,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 4.5,
+    "suppressWeather": false,
+    "onModifySpAPriority": 5
+  },
+  "honeygather": {
+    "id": "honeygather",
+    "name": "Honey Gather",
+    "fullname": "ability: Honey Gather",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 118,
+    "gen": 4,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 0,
+    "suppressWeather": false
+  },
+  "iceface": {
+    "id": "iceface",
+    "name": "Ice Face",
+    "fullname": "ability: Ice Face",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 248,
+    "gen": 8,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 3,
+    "suppressWeather": false,
+    "flags": {
+      "breakable": true,
+      "cantsuppress": true,
+      "failroleplay": true,
+      "failskillswap": true,
+      "noentrain": true,
+      "noreceiver": true,
+      "notrace": true,
+      "notransform": true
+    },
+    "onSwitchInPriority": -2,
+    "onDamagePriority": 1
+  },
+  "icescales": {
+    "id": "icescales",
+    "name": "Ice Scales",
+    "fullname": "ability: Ice Scales",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 246,
+    "gen": 8,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 4,
+    "suppressWeather": false,
+    "flags": {
+      "breakable": true
+    }
+  },
+  "intrepidsword": {
+    "id": "intrepidsword",
+    "name": "Intrepid Sword",
+    "fullname": "ability: Intrepid Sword",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 234,
+    "gen": 8,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 4,
+    "suppressWeather": false
+  },
+  "ironbarbs": {
+    "id": "ironbarbs",
+    "name": "Iron Barbs",
+    "fullname": "ability: Iron Barbs",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 160,
+    "gen": 5,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 2.5,
+    "suppressWeather": false,
+    "onDamagingHitOrder": 1
+  },
+  "libero": {
+    "id": "libero",
+    "name": "Libero",
+    "fullname": "ability: Libero",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 236,
+    "gen": 8,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 4,
+    "suppressWeather": false
+  },
+  "lingeringaroma": {
+    "id": "lingeringaroma",
+    "name": "Lingering Aroma",
+    "fullname": "ability: Lingering Aroma",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 268,
+    "gen": 9,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 2,
+    "suppressWeather": false
+  },
+  "liquidooze": {
+    "id": "liquidooze",
+    "name": "Liquid Ooze",
+    "fullname": "ability: Liquid Ooze",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 64,
+    "gen": 3,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 2.5,
+    "suppressWeather": false
+  },
+  "magnetpull": {
+    "id": "magnetpull",
+    "name": "Magnet Pull",
+    "fullname": "ability: Magnet Pull",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 42,
+    "gen": 3,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 4,
+    "suppressWeather": false
+  },
+  "mindseye": {
+    "id": "mindseye",
+    "name": "Mind's Eye",
+    "fullname": "ability: Mind's Eye",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 300,
+    "gen": 9,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 0,
+    "suppressWeather": false,
+    "flags": {
+      "breakable": true
+    },
+    "onModifyMovePriority": -5
+  },
+  "mistysurge": {
+    "id": "mistysurge",
+    "name": "Misty Surge",
+    "fullname": "ability: Misty Surge",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 228,
+    "gen": 7,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 3.5,
+    "suppressWeather": false
+  },
+  "mountaineer": {
+    "id": "mountaineer",
+    "name": "Mountaineer",
+    "fullname": "ability: Mountaineer",
+    "effectType": "Ability",
+    "exists": true,
+    "num": -1,
+    "gen": 0,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": "CAP",
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 3,
+    "suppressWeather": false,
+    "flags": {
+      "breakable": true
+    }
+  },
+  "multitype": {
+    "id": "multitype",
+    "name": "Multitype",
+    "fullname": "ability: Multitype",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 121,
+    "gen": 4,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 4,
+    "suppressWeather": false,
+    "flags": {
+      "cantsuppress": true,
+      "failroleplay": true,
+      "failskillswap": true,
+      "noentrain": true,
+      "noreceiver": true,
+      "notrace": true
+    }
+  },
+  "myceliummight": {
+    "id": "myceliummight",
+    "name": "Mycelium Might",
+    "fullname": "ability: Mycelium Might",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 298,
+    "gen": 9,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 2,
+    "suppressWeather": false,
+    "onFractionalPriorityPriority": -1
+  },
+  "neuroforce": {
+    "id": "neuroforce",
+    "name": "Neuroforce",
+    "fullname": "ability: Neuroforce",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 233,
+    "gen": 7,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 2.5,
+    "suppressWeather": false
+  },
+  "neutralizinggas": {
+    "id": "neutralizinggas",
+    "name": "Neutralizing Gas",
+    "fullname": "ability: Neutralizing Gas",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 256,
+    "gen": 8,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 3.5,
+    "suppressWeather": false,
+    "flags": {
+      "failroleplay": true,
+      "failskillswap": true,
+      "noentrain": true,
+      "noreceiver": true,
+      "notrace": true,
+      "notransform": true
+    },
+    "onSwitchInPriority": 2
+  },
+  "normalize": {
+    "id": "normalize",
+    "name": "Normalize",
+    "fullname": "ability: Normalize",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 96,
+    "gen": 4,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 0,
+    "suppressWeather": false,
+    "onModifyTypePriority": 1,
+    "onBasePowerPriority": 23
+  },
+  "orichalcumpulse": {
+    "id": "orichalcumpulse",
+    "name": "Orichalcum Pulse",
+    "fullname": "ability: Orichalcum Pulse",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 288,
+    "gen": 9,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 4.5,
+    "suppressWeather": false,
+    "onModifyAtkPriority": 5
+  },
+  "pastelveil": {
+    "id": "pastelveil",
+    "name": "Pastel Veil",
+    "fullname": "ability: Pastel Veil",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 257,
+    "gen": 8,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 2,
+    "suppressWeather": false,
+    "flags": {
+      "breakable": true
+    }
+  },
+  "perishbody": {
+    "id": "perishbody",
+    "name": "Perish Body",
+    "fullname": "ability: Perish Body",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 253,
+    "gen": 8,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 1,
+    "suppressWeather": false
+  },
+  "persistent": {
+    "id": "persistent",
+    "name": "Persistent",
+    "fullname": "ability: Persistent",
+    "effectType": "Ability",
+    "exists": true,
+    "num": -3,
+    "gen": 0,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": "CAP",
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 3,
+    "suppressWeather": false
+  },
+  "poisonpuppeteer": {
+    "id": "poisonpuppeteer",
+    "name": "Poison Puppeteer",
+    "fullname": "ability: Poison Puppeteer",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 310,
+    "gen": 9,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 3,
+    "suppressWeather": false,
+    "flags": {
+      "failroleplay": true,
+      "failskillswap": true,
+      "noentrain": true,
+      "noreceiver": true,
+      "notrace": true
+    }
+  },
+  "powerconstruct": {
+    "id": "powerconstruct",
+    "name": "Power Construct",
+    "fullname": "ability: Power Construct",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 211,
+    "gen": 7,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 5,
+    "suppressWeather": false,
+    "flags": {
+      "cantsuppress": true,
+      "failroleplay": true,
+      "failskillswap": true,
+      "noentrain": true,
+      "noreceiver": true,
+      "notrace": true
+    },
+    "onResidualOrder": 29
+  },
+  "powerofalchemy": {
+    "id": "powerofalchemy",
+    "name": "Power of Alchemy",
+    "fullname": "ability: Power of Alchemy",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 223,
+    "gen": 7,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 0,
+    "suppressWeather": false,
+    "flags": {
+      "failroleplay": true,
+      "noentrain": true,
+      "noreceiver": true,
+      "notrace": true
+    }
+  },
+  "powerspot": {
+    "id": "powerspot",
+    "name": "Power Spot",
+    "fullname": "ability: Power Spot",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 249,
+    "gen": 8,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 0,
+    "suppressWeather": false,
+    "onAllyBasePowerPriority": 22
+  },
+  "primordialsea": {
+    "id": "primordialsea",
+    "name": "Primordial Sea",
+    "fullname": "ability: Primordial Sea",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 189,
+    "gen": 6,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 4.5,
+    "suppressWeather": false
+  },
+  "prismarmor": {
+    "id": "prismarmor",
+    "name": "Prism Armor",
+    "fullname": "ability: Prism Armor",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 232,
+    "gen": 7,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 3,
+    "suppressWeather": false
+  },
+  "propellertail": {
+    "id": "propellertail",
+    "name": "Propeller Tail",
+    "fullname": "ability: Propeller Tail",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 239,
+    "gen": 8,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 0,
+    "suppressWeather": false,
+    "onModifyMovePriority": 1
+  },
+  "protosynthesis": {
+    "id": "protosynthesis",
+    "name": "Protosynthesis",
+    "fullname": "ability: Protosynthesis",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 281,
+    "gen": 9,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 3,
+    "suppressWeather": false,
+    "flags": {
+      "failroleplay": true,
+      "failskillswap": true,
+      "noentrain": true,
+      "noreceiver": true,
+      "notrace": true,
+      "notransform": true
+    },
+    "onSwitchInPriority": -2,
+    "condition": {
+      "noCopy": true,
+      "onModifyAtkPriority": 5,
+      "onModifyDefPriority": 6,
+      "onModifySpAPriority": 5,
+      "onModifySpDPriority": 6
+    }
+  },
+  "psychicsurge": {
+    "id": "psychicsurge",
+    "name": "Psychic Surge",
+    "fullname": "ability: Psychic Surge",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 227,
+    "gen": 7,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 4,
+    "suppressWeather": false
+  },
+  "punkrock": {
+    "id": "punkrock",
+    "name": "Punk Rock",
+    "fullname": "ability: Punk Rock",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 244,
+    "gen": 8,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 3.5,
+    "suppressWeather": false,
+    "flags": {
+      "breakable": true
+    },
+    "onBasePowerPriority": 7
+  },
+  "quarkdrive": {
+    "id": "quarkdrive",
+    "name": "Quark Drive",
+    "fullname": "ability: Quark Drive",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 282,
+    "gen": 9,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 3,
+    "suppressWeather": false,
+    "flags": {
+      "failroleplay": true,
+      "failskillswap": true,
+      "noentrain": true,
+      "noreceiver": true,
+      "notrace": true,
+      "notransform": true
+    },
+    "onSwitchInPriority": -2,
+    "condition": {
+      "noCopy": true,
+      "onModifyAtkPriority": 5,
+      "onModifyDefPriority": 6,
+      "onModifySpAPriority": 5,
+      "onModifySpDPriority": 6
+    }
+  },
+  "rattled": {
+    "id": "rattled",
+    "name": "Rattled",
+    "fullname": "ability: Rattled",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 155,
+    "gen": 5,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 1,
+    "suppressWeather": false
+  },
+  "rebound": {
+    "id": "rebound",
+    "name": "Rebound",
+    "fullname": "ability: Rebound",
+    "effectType": "Ability",
+    "exists": true,
+    "num": -2,
+    "gen": 0,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": "CAP",
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 3,
+    "suppressWeather": false,
+    "flags": {
+      "breakable": true
+    },
+    "onTryHitPriority": 1
+  },
+  "rkssystem": {
+    "id": "rkssystem",
+    "name": "RKS System",
+    "fullname": "ability: RKS System",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 225,
+    "gen": 7,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 4,
+    "suppressWeather": false,
+    "flags": {
+      "cantsuppress": true,
+      "failroleplay": true,
+      "failskillswap": true,
+      "noentrain": true,
+      "noreceiver": true,
+      "notrace": true
+    }
+  },
+  "rockypayload": {
+    "id": "rockypayload",
+    "name": "Rocky Payload",
+    "fullname": "ability: Rocky Payload",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 276,
+    "gen": 9,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 3.5,
+    "suppressWeather": false,
+    "onModifyAtkPriority": 5,
+    "onModifySpAPriority": 5
+  },
+  "schooling": {
+    "id": "schooling",
+    "name": "Schooling",
+    "fullname": "ability: Schooling",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 208,
+    "gen": 7,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 3,
+    "suppressWeather": false,
+    "flags": {
+      "cantsuppress": true,
+      "failroleplay": true,
+      "failskillswap": true,
+      "noentrain": true,
+      "noreceiver": true,
+      "notrace": true
+    },
+    "onSwitchInPriority": -1,
+    "onResidualOrder": 29
+  },
+  "seedsower": {
+    "id": "seedsower",
+    "name": "Seed Sower",
+    "fullname": "ability: Seed Sower",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 269,
+    "gen": 9,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 2.5,
+    "suppressWeather": false
+  },
+  "serenegrace": {
+    "id": "serenegrace",
+    "name": "Serene Grace",
+    "fullname": "ability: Serene Grace",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 32,
+    "gen": 3,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 3.5,
+    "suppressWeather": false,
+    "onModifyMovePriority": -2
+  },
+  "shadowshield": {
+    "id": "shadowshield",
+    "name": "Shadow Shield",
+    "fullname": "ability: Shadow Shield",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 231,
+    "gen": 7,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 3.5,
+    "suppressWeather": false
+  },
+  "shieldsdown": {
+    "id": "shieldsdown",
+    "name": "Shields Down",
+    "fullname": "ability: Shields Down",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 197,
+    "gen": 7,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 3,
+    "suppressWeather": false,
+    "flags": {
+      "cantsuppress": true,
+      "failroleplay": true,
+      "failskillswap": true,
+      "noentrain": true,
+      "noreceiver": true,
+      "notrace": true
+    },
+    "onSwitchInPriority": -1,
+    "onResidualOrder": 29
+  },
+  "simple": {
+    "id": "simple",
+    "name": "Simple",
+    "fullname": "ability: Simple",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 86,
+    "gen": 4,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 4,
+    "suppressWeather": false,
+    "flags": {
+      "breakable": true
+    }
+  },
+  "slowstart": {
+    "id": "slowstart",
+    "name": "Slow Start",
+    "fullname": "ability: Slow Start",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 112,
+    "gen": 4,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": -1,
+    "suppressWeather": false,
+    "onResidualOrder": 28,
+    "onResidualSubOrder": 2,
+    "onModifyAtkPriority": 5
+  },
+  "soulheart": {
+    "id": "soulheart",
+    "name": "Soul-Heart",
+    "fullname": "ability: Soul-Heart",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 220,
+    "gen": 7,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 3.5,
+    "suppressWeather": false,
+    "onAnyFaintPriority": 1
+  },
+  "stakeout": {
+    "id": "stakeout",
+    "name": "Stakeout",
+    "fullname": "ability: Stakeout",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 198,
+    "gen": 7,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 4.5,
+    "suppressWeather": false,
+    "onModifyAtkPriority": 5,
+    "onModifySpAPriority": 5
+  },
+  "steamengine": {
+    "id": "steamengine",
+    "name": "Steam Engine",
+    "fullname": "ability: Steam Engine",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 243,
+    "gen": 8,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 2,
+    "suppressWeather": false
+  },
+  "steelworker": {
+    "id": "steelworker",
+    "name": "Steelworker",
+    "fullname": "ability: Steelworker",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 200,
+    "gen": 7,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 3.5,
+    "suppressWeather": false,
+    "onModifyAtkPriority": 5,
+    "onModifySpAPriority": 5
+  },
+  "steelyspirit": {
+    "id": "steelyspirit",
+    "name": "Steely Spirit",
+    "fullname": "ability: Steely Spirit",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 252,
+    "gen": 8,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 3.5,
+    "suppressWeather": false,
+    "onAllyBasePowerPriority": 22
+  },
+  "stormdrain": {
+    "id": "stormdrain",
+    "name": "Storm Drain",
+    "fullname": "ability: Storm Drain",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 114,
+    "gen": 4,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 3,
+    "suppressWeather": false,
+    "flags": {
+      "breakable": true
+    }
+  },
+  "suctioncups": {
+    "id": "suctioncups",
+    "name": "Suction Cups",
+    "fullname": "ability: Suction Cups",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 21,
+    "gen": 3,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 1,
+    "suppressWeather": false,
+    "flags": {
+      "breakable": true
+    },
+    "onDragOutPriority": 1
+  },
+  "swordofruin": {
+    "id": "swordofruin",
+    "name": "Sword of Ruin",
+    "fullname": "ability: Sword of Ruin",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 285,
+    "gen": 9,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 4.5,
+    "suppressWeather": false
+  },
+  "tabletsofruin": {
+    "id": "tabletsofruin",
+    "name": "Tablets of Ruin",
+    "fullname": "ability: Tablets of Ruin",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 284,
+    "gen": 9,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 4.5,
+    "suppressWeather": false
+  },
+  "tanglinghair": {
+    "id": "tanglinghair",
+    "name": "Tangling Hair",
+    "fullname": "ability: Tangling Hair",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 221,
+    "gen": 7,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 2,
+    "suppressWeather": false
+  },
+  "teraformzero": {
+    "id": "teraformzero",
+    "name": "Teraform Zero",
+    "fullname": "ability: Teraform Zero",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 309,
+    "gen": 9,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 3,
+    "suppressWeather": false,
+    "flags": {
+      "failroleplay": true,
+      "failskillswap": true,
+      "noentrain": true,
+      "noreceiver": true,
+      "notrace": true
+    }
+  },
+  "terashell": {
+    "id": "terashell",
+    "name": "Tera Shell",
+    "fullname": "ability: Tera Shell",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 308,
+    "gen": 9,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 3.5,
+    "suppressWeather": false,
+    "flags": {
+      "breakable": true,
+      "failroleplay": true,
+      "failskillswap": true,
+      "noentrain": true,
+      "noreceiver": true,
+      "notrace": true
+    }
+  },
+  "terashift": {
+    "id": "terashift",
+    "name": "Tera Shift",
+    "fullname": "ability: Tera Shift",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 307,
+    "gen": 9,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 3,
+    "suppressWeather": false,
+    "flags": {
+      "cantsuppress": true,
+      "failroleplay": true,
+      "failskillswap": true,
+      "noentrain": true,
+      "noreceiver": true,
+      "notrace": true,
+      "notransform": true
+    },
+    "onSwitchInPriority": 2
+  },
+  "teravolt": {
+    "id": "teravolt",
+    "name": "Teravolt",
+    "fullname": "ability: Teravolt",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 164,
+    "gen": 5,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 3,
+    "suppressWeather": false
+  },
+  "thermalexchange": {
+    "id": "thermalexchange",
+    "name": "Thermal Exchange",
+    "fullname": "ability: Thermal Exchange",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 270,
+    "gen": 9,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 2.5,
+    "suppressWeather": false,
+    "flags": {
+      "breakable": true
+    }
+  },
+  "tintedlens": {
+    "id": "tintedlens",
+    "name": "Tinted Lens",
+    "fullname": "ability: Tinted Lens",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 110,
+    "gen": 4,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 4,
+    "suppressWeather": false
+  },
+  "toxicboost": {
+    "id": "toxicboost",
+    "name": "Toxic Boost",
+    "fullname": "ability: Toxic Boost",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 137,
+    "gen": 5,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 3,
+    "suppressWeather": false,
+    "onBasePowerPriority": 19
+  },
+  "toxicchain": {
+    "id": "toxicchain",
+    "name": "Toxic Chain",
+    "fullname": "ability: Toxic Chain",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 305,
+    "gen": 9,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 4.5,
+    "suppressWeather": false
+  },
+  "transistor": {
+    "id": "transistor",
+    "name": "Transistor",
+    "fullname": "ability: Transistor",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 262,
+    "gen": 8,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 3.5,
+    "suppressWeather": false,
+    "onModifyAtkPriority": 5,
+    "onModifySpAPriority": 5
+  },
+  "triage": {
+    "id": "triage",
+    "name": "Triage",
+    "fullname": "ability: Triage",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 205,
+    "gen": 7,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 3.5,
+    "suppressWeather": false
+  },
+  "truant": {
+    "id": "truant",
+    "name": "Truant",
+    "fullname": "ability: Truant",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 54,
+    "gen": 3,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": -1,
+    "suppressWeather": false,
+    "onBeforeMovePriority": 9,
+    "condition": {}
+  },
+  "turboblaze": {
+    "id": "turboblaze",
+    "name": "Turboblaze",
+    "fullname": "ability: Turboblaze",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 163,
+    "gen": 5,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 3,
+    "suppressWeather": false
+  },
+  "vesselofruin": {
+    "id": "vesselofruin",
+    "name": "Vessel of Ruin",
+    "fullname": "ability: Vessel of Ruin",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 284,
+    "gen": 9,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 4.5,
+    "suppressWeather": false
+  },
+  "victorystar": {
+    "id": "victorystar",
+    "name": "Victory Star",
+    "fullname": "ability: Victory Star",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 162,
+    "gen": 5,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 2,
+    "suppressWeather": false,
+    "onAnyModifyAccuracyPriority": -1
+  },
+  "watercompaction": {
+    "id": "watercompaction",
+    "name": "Water Compaction",
+    "fullname": "ability: Water Compaction",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 195,
+    "gen": 7,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 1.5,
+    "suppressWeather": false
+  },
+  "waterveil": {
+    "id": "waterveil",
+    "name": "Water Veil",
+    "fullname": "ability: Water Veil",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 41,
+    "gen": 3,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 2,
+    "suppressWeather": false,
+    "flags": {
+      "breakable": true
+    }
+  },
+  "wellbakedbody": {
+    "id": "wellbakedbody",
+    "name": "Well-Baked Body",
+    "fullname": "ability: Well-Baked Body",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 273,
+    "gen": 9,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 3.5,
+    "suppressWeather": false,
+    "flags": {
+      "breakable": true
+    }
+  },
+  "wimpout": {
+    "id": "wimpout",
+    "name": "Wimp Out",
+    "fullname": "ability: Wimp Out",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 193,
+    "gen": 7,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 1,
+    "suppressWeather": false
+  },
+  "windpower": {
+    "id": "windpower",
+    "name": "Wind Power",
+    "fullname": "ability: Wind Power",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 277,
+    "gen": 9,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 1,
+    "suppressWeather": false,
+    "onDamagingHitOrder": 1
+  },
+  "windrider": {
+    "id": "windrider",
+    "name": "Wind Rider",
+    "fullname": "ability: Wind Rider",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 274,
+    "gen": 9,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 3.5,
+    "suppressWeather": false,
+    "flags": {
+      "breakable": true
+    }
+  },
+  "wonderguard": {
+    "id": "wonderguard",
+    "name": "Wonder Guard",
+    "fullname": "ability: Wonder Guard",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 25,
+    "gen": 3,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 5,
+    "suppressWeather": false,
+    "flags": {
+      "breakable": true,
+      "failroleplay": true,
+      "failskillswap": true,
+      "noentrain": true,
+      "noreceiver": true
+    }
+  },
+  "wonderskin": {
+    "id": "wonderskin",
+    "name": "Wonder Skin",
+    "fullname": "ability: Wonder Skin",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 147,
+    "gen": 5,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 2,
+    "suppressWeather": false,
+    "flags": {
+      "breakable": true
+    },
+    "onModifyAccuracyPriority": 10
+  },
+  "zenmode": {
+    "id": "zenmode",
+    "name": "Zen Mode",
+    "fullname": "ability: Zen Mode",
+    "effectType": "Ability",
+    "exists": true,
+    "num": 161,
+    "gen": 5,
+    "shortDesc": "",
+    "desc": "",
+    "isNonstandard": null,
+    "noCopy": false,
+    "affectsFainted": false,
+    "sourceEffect": "",
+    "rating": 0,
+    "suppressWeather": false,
+    "flags": {
+      "cantsuppress": true,
+      "failroleplay": true,
+      "failskillswap": true,
+      "noentrain": true,
+      "noreceiver": true,
+      "notrace": true
+    },
+    "onResidualOrder": 29,
+    "condition": {}
+  }
+}

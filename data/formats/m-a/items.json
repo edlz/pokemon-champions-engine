@@ -1,0 +1,6863 @@
+{
+  "abilityshield": {
+    "id": "abilityshield",
+    "name": "Ability Shield",
+    "num": 1881,
+    "spritenum": 746,
+    "fling": {
+      "basePower": 30
+    },
+    "ignoreKlutz": true,
+    "isNonstandard": "Past"
+  },
+  "abomasite": {
+    "id": "abomasite",
+    "name": "Abomasite",
+    "num": 674,
+    "spritenum": 575,
+    "fling": {
+      "basePower": 80
+    },
+    "megaStone": {
+      "Abomasnow": "Abomasnow-Mega"
+    },
+    "itemUser": [
+      "Abomasnow"
+    ]
+  },
+  "absolite": {
+    "id": "absolite",
+    "name": "Absolite",
+    "num": 677,
+    "spritenum": 576,
+    "fling": {
+      "basePower": 80
+    },
+    "megaStone": {
+      "Absol": "Absol-Mega"
+    },
+    "itemUser": [
+      "Absol"
+    ]
+  },
+  "absorbbulb": {
+    "id": "absorbbulb",
+    "name": "Absorb Bulb",
+    "num": 545,
+    "spritenum": 2,
+    "fling": {
+      "basePower": 30
+    },
+    "isNonstandard": "Past"
+  },
+  "adamantcrystal": {
+    "id": "adamantcrystal",
+    "name": "Adamant Crystal",
+    "num": 1777,
+    "spritenum": 741,
+    "forcedForme": "Dialga-Origin",
+    "itemUser": [
+      "Dialga-Origin"
+    ],
+    "isNonstandard": "Past"
+  },
+  "adamantorb": {
+    "id": "adamantorb",
+    "name": "Adamant Orb",
+    "num": 135,
+    "spritenum": 4,
+    "fling": {
+      "basePower": 60
+    },
+    "itemUser": [
+      "Dialga"
+    ],
+    "isNonstandard": "Past"
+  },
+  "adrenalineorb": {
+    "id": "adrenalineorb",
+    "name": "Adrenaline Orb",
+    "num": 846,
+    "spritenum": 660,
+    "fling": {
+      "basePower": 30
+    },
+    "isNonstandard": "Past"
+  },
+  "aerodactylite": {
+    "id": "aerodactylite",
+    "name": "Aerodactylite",
+    "num": 672,
+    "spritenum": 577,
+    "fling": {
+      "basePower": 80
+    },
+    "megaStone": {
+      "Aerodactyl": "Aerodactyl-Mega"
+    },
+    "itemUser": [
+      "Aerodactyl"
+    ]
+  },
+  "aggronite": {
+    "id": "aggronite",
+    "name": "Aggronite",
+    "num": 667,
+    "spritenum": 578,
+    "fling": {
+      "basePower": 80
+    },
+    "megaStone": {
+      "Aggron": "Aggron-Mega"
+    },
+    "itemUser": [
+      "Aggron"
+    ]
+  },
+  "aguavberry": {
+    "id": "aguavberry",
+    "name": "Aguav Berry",
+    "num": 162,
+    "spritenum": 5,
+    "fling": {
+      "basePower": 10
+    },
+    "naturalGift": {
+      "basePower": 80,
+      "type": "Dragon"
+    },
+    "isBerry": true,
+    "isNonstandard": "Past"
+  },
+  "airballoon": {
+    "id": "airballoon",
+    "name": "Air Balloon",
+    "num": 541,
+    "spritenum": 6,
+    "fling": {
+      "basePower": 10
+    },
+    "isNonstandard": "Past"
+  },
+  "alakazite": {
+    "id": "alakazite",
+    "name": "Alakazite",
+    "num": 679,
+    "spritenum": 579,
+    "fling": {
+      "basePower": 80
+    },
+    "megaStone": {
+      "Alakazam": "Alakazam-Mega"
+    },
+    "itemUser": [
+      "Alakazam"
+    ]
+  },
+  "altarianite": {
+    "id": "altarianite",
+    "name": "Altarianite",
+    "num": 755,
+    "spritenum": 615,
+    "fling": {
+      "basePower": 80
+    },
+    "megaStone": {
+      "Altaria": "Altaria-Mega"
+    },
+    "itemUser": [
+      "Altaria"
+    ]
+  },
+  "ampharosite": {
+    "id": "ampharosite",
+    "name": "Ampharosite",
+    "num": 658,
+    "spritenum": 580,
+    "fling": {
+      "basePower": 80
+    },
+    "megaStone": {
+      "Ampharos": "Ampharos-Mega"
+    },
+    "itemUser": [
+      "Ampharos"
+    ]
+  },
+  "apicotberry": {
+    "id": "apicotberry",
+    "name": "Apicot Berry",
+    "num": 205,
+    "spritenum": 10,
+    "fling": {
+      "basePower": 10
+    },
+    "naturalGift": {
+      "basePower": 100,
+      "type": "Ground"
+    },
+    "isBerry": true,
+    "isNonstandard": "Past"
+  },
+  "assaultvest": {
+    "id": "assaultvest",
+    "name": "Assault Vest",
+    "num": 640,
+    "spritenum": 581,
+    "fling": {
+      "basePower": 80
+    },
+    "isNonstandard": "Past"
+  },
+  "audinite": {
+    "id": "audinite",
+    "name": "Audinite",
+    "num": 757,
+    "spritenum": 617,
+    "fling": {
+      "basePower": 80
+    },
+    "megaStone": {
+      "Audino": "Audino-Mega"
+    },
+    "itemUser": [
+      "Audino"
+    ]
+  },
+  "auspiciousarmor": {
+    "id": "auspiciousarmor",
+    "name": "Auspicious Armor",
+    "num": 2344,
+    "spritenum": 753,
+    "fling": {
+      "basePower": 30
+    },
+    "isNonstandard": "Past"
+  },
+  "banettite": {
+    "id": "banettite",
+    "name": "Banettite",
+    "num": 668,
+    "spritenum": 582,
+    "fling": {
+      "basePower": 80
+    },
+    "megaStone": {
+      "Banette": "Banette-Mega"
+    },
+    "itemUser": [
+      "Banette"
+    ]
+  },
+  "beastball": {
+    "id": "beastball",
+    "name": "Beast Ball",
+    "num": 851,
+    "spritenum": 661,
+    "isPokeball": true,
+    "isNonstandard": "Past"
+  },
+  "beedrillite": {
+    "id": "beedrillite",
+    "name": "Beedrillite",
+    "num": 770,
+    "spritenum": 628,
+    "fling": {
+      "basePower": 80
+    },
+    "megaStone": {
+      "Beedrill": "Beedrill-Mega"
+    },
+    "itemUser": [
+      "Beedrill"
+    ]
+  },
+  "berrysweet": {
+    "id": "berrysweet",
+    "name": "Berry Sweet",
+    "num": 1111,
+    "spritenum": 706,
+    "fling": {
+      "basePower": 10
+    },
+    "isNonstandard": "Past"
+  },
+  "bignugget": {
+    "id": "bignugget",
+    "name": "Big Nugget",
+    "num": 581,
+    "spritenum": 27,
+    "fling": {
+      "basePower": 130
+    },
+    "isNonstandard": "Past"
+  },
+  "bigroot": {
+    "id": "bigroot",
+    "name": "Big Root",
+    "num": 296,
+    "spritenum": 29,
+    "fling": {
+      "basePower": 10
+    },
+    "isNonstandard": "Past"
+  },
+  "bindingband": {
+    "id": "bindingband",
+    "name": "Binding Band",
+    "num": 544,
+    "spritenum": 31,
+    "fling": {
+      "basePower": 30
+    },
+    "isNonstandard": "Past"
+  },
+  "blacksludge": {
+    "id": "blacksludge",
+    "name": "Black Sludge",
+    "num": 281,
+    "spritenum": 34,
+    "fling": {
+      "basePower": 30
+    },
+    "isNonstandard": "Past"
+  },
+  "blastoisinite": {
+    "id": "blastoisinite",
+    "name": "Blastoisinite",
+    "num": 661,
+    "spritenum": 583,
+    "fling": {
+      "basePower": 80
+    },
+    "megaStone": {
+      "Blastoise": "Blastoise-Mega"
+    },
+    "itemUser": [
+      "Blastoise"
+    ]
+  },
+  "blunderpolicy": {
+    "id": "blunderpolicy",
+    "name": "Blunder Policy",
+    "num": 1121,
+    "spritenum": 716,
+    "fling": {
+      "basePower": 80
+    },
+    "isNonstandard": "Past"
+  },
+  "boosterenergy": {
+    "id": "boosterenergy",
+    "name": "Booster Energy",
+    "num": 1880,
+    "spritenum": 745,
+    "fling": {
+      "basePower": 30
+    },
+    "isNonstandard": "Past"
+  },
+  "bottlecap": {
+    "id": "bottlecap",
+    "name": "Bottle Cap",
+    "num": 795,
+    "spritenum": 696,
+    "fling": {
+      "basePower": 30
+    },
+    "isNonstandard": "Past"
+  },
+  "cameruptite": {
+    "id": "cameruptite",
+    "name": "Cameruptite",
+    "num": 767,
+    "spritenum": 625,
+    "fling": {
+      "basePower": 80
+    },
+    "megaStone": {
+      "Camerupt": "Camerupt-Mega"
+    },
+    "itemUser": [
+      "Camerupt"
+    ]
+  },
+  "cellbattery": {
+    "id": "cellbattery",
+    "name": "Cell Battery",
+    "num": 546,
+    "spritenum": 60,
+    "fling": {
+      "basePower": 30
+    },
+    "isNonstandard": "Past"
+  },
+  "chandelurite": {
+    "id": "chandelurite",
+    "name": "Chandelurite",
+    "num": 2574,
+    "spritenum": 557,
+    "fling": {
+      "basePower": 80
+    },
+    "megaStone": {
+      "Chandelure": "Chandelure-Mega"
+    },
+    "itemUser": [
+      "Chandelure"
+    ]
+  },
+  "charizarditex": {
+    "id": "charizarditex",
+    "name": "Charizardite X",
+    "num": 660,
+    "spritenum": 585,
+    "fling": {
+      "basePower": 80
+    },
+    "megaStone": {
+      "Charizard": "Charizard-Mega-X"
+    },
+    "itemUser": [
+      "Charizard"
+    ]
+  },
+  "charizarditey": {
+    "id": "charizarditey",
+    "name": "Charizardite Y",
+    "num": 678,
+    "spritenum": 586,
+    "fling": {
+      "basePower": 80
+    },
+    "megaStone": {
+      "Charizard": "Charizard-Mega-Y"
+    },
+    "itemUser": [
+      "Charizard"
+    ]
+  },
+  "chesnaughtite": {
+    "id": "chesnaughtite",
+    "name": "Chesnaughtite",
+    "num": 2575,
+    "spritenum": 558,
+    "fling": {
+      "basePower": 80
+    },
+    "megaStone": {
+      "Chesnaught": "Chesnaught-Mega"
+    },
+    "itemUser": [
+      "Chesnaught"
+    ]
+  },
+  "chimechite": {
+    "id": "chimechite",
+    "name": "Chimechite",
+    "num": 2637,
+    "spritenum": 498,
+    "fling": {
+      "basePower": 80
+    },
+    "megaStone": {
+      "Chimecho": "Chimecho-Mega"
+    },
+    "itemUser": [
+      "Chimecho"
+    ]
+  },
+  "chippedpot": {
+    "id": "chippedpot",
+    "name": "Chipped Pot",
+    "num": 1254,
+    "spritenum": 720,
+    "fling": {
+      "basePower": 80
+    },
+    "isNonstandard": "Past"
+  },
+  "choiceband": {
+    "id": "choiceband",
+    "name": "Choice Band",
+    "num": 220,
+    "spritenum": 68,
+    "fling": {
+      "basePower": 10
+    },
+    "isChoice": true,
+    "isNonstandard": "Past"
+  },
+  "choicespecs": {
+    "id": "choicespecs",
+    "name": "Choice Specs",
+    "num": 297,
+    "spritenum": 70,
+    "fling": {
+      "basePower": 10
+    },
+    "isChoice": true,
+    "isNonstandard": "Past"
+  },
+  "clearamulet": {
+    "id": "clearamulet",
+    "name": "Clear Amulet",
+    "num": 1882,
+    "spritenum": 747,
+    "fling": {
+      "basePower": 30
+    },
+    "isNonstandard": "Past"
+  },
+  "clefablite": {
+    "id": "clefablite",
+    "name": "Clefablite",
+    "num": 2559,
+    "spritenum": 544,
+    "fling": {
+      "basePower": 80
+    },
+    "megaStone": {
+      "Clefable": "Clefable-Mega"
+    },
+    "itemUser": [
+      "Clefable"
+    ]
+  },
+  "cloversweet": {
+    "id": "cloversweet",
+    "name": "Clover Sweet",
+    "num": 1112,
+    "spritenum": 707,
+    "fling": {
+      "basePower": 10
+    },
+    "isNonstandard": "Past"
+  },
+  "cornerstonemask": {
+    "id": "cornerstonemask",
+    "name": "Cornerstone Mask",
+    "num": 2406,
+    "spritenum": 758,
+    "fling": {
+      "basePower": 60
+    },
+    "forcedForme": "Ogerpon-Cornerstone",
+    "itemUser": [
+      "Ogerpon-Cornerstone"
+    ],
+    "isNonstandard": "Past"
+  },
+  "covertcloak": {
+    "id": "covertcloak",
+    "name": "Covert Cloak",
+    "num": 1885,
+    "spritenum": 750,
+    "fling": {
+      "basePower": 30
+    },
+    "isNonstandard": "Past"
+  },
+  "crabominite": {
+    "id": "crabominite",
+    "name": "Crabominite",
+    "num": 2644,
+    "spritenum": 507,
+    "fling": {
+      "basePower": 80
+    },
+    "megaStone": {
+      "Crabominable": "Crabominable-Mega"
+    },
+    "itemUser": [
+      "Crabominable"
+    ]
+  },
+  "crackedpot": {
+    "id": "crackedpot",
+    "name": "Cracked Pot",
+    "num": 1253,
+    "spritenum": 719,
+    "fling": {
+      "basePower": 80
+    },
+    "isNonstandard": "Past"
+  },
+  "custapberry": {
+    "id": "custapberry",
+    "name": "Custap Berry",
+    "num": 210,
+    "spritenum": 86,
+    "fling": {
+      "basePower": 10
+    },
+    "naturalGift": {
+      "basePower": 100,
+      "type": "Ghost"
+    },
+    "isBerry": true,
+    "isNonstandard": "Past"
+  },
+  "damprock": {
+    "id": "damprock",
+    "name": "Damp Rock",
+    "num": 285,
+    "spritenum": 88,
+    "fling": {
+      "basePower": 60
+    },
+    "isNonstandard": "Past"
+  },
+  "darkranite": {
+    "id": "darkranite",
+    "name": "Darkranite",
+    "num": 2568,
+    "spritenum": 504,
+    "fling": {
+      "basePower": 80
+    },
+    "megaStone": {
+      "Darkrai": "Darkrai-Mega"
+    },
+    "itemUser": [
+      "Darkrai"
+    ],
+    "isNonstandard": "Past"
+  },
+  "dawnstone": {
+    "id": "dawnstone",
+    "name": "Dawn Stone",
+    "num": 109,
+    "spritenum": 92,
+    "fling": {
+      "basePower": 80
+    },
+    "isNonstandard": "Past"
+  },
+  "delphoxite": {
+    "id": "delphoxite",
+    "name": "Delphoxite",
+    "num": 2576,
+    "spritenum": 559,
+    "fling": {
+      "basePower": 80
+    },
+    "megaStone": {
+      "Delphox": "Delphox-Mega"
+    },
+    "itemUser": [
+      "Delphox"
+    ]
+  },
+  "destinyknot": {
+    "id": "destinyknot",
+    "name": "Destiny Knot",
+    "num": 280,
+    "spritenum": 95,
+    "fling": {
+      "basePower": 10
+    },
+    "isNonstandard": "Past"
+  },
+  "diveball": {
+    "id": "diveball",
+    "name": "Dive Ball",
+    "num": 7,
+    "spritenum": 101,
+    "isPokeball": true,
+    "isNonstandard": "Past"
+  },
+  "dracoplate": {
+    "id": "dracoplate",
+    "name": "Draco Plate",
+    "num": 311,
+    "spritenum": 105,
+    "fling": {
+      "basePower": 90
+    },
+    "onPlate": "Dragon",
+    "forcedForme": "Arceus-Dragon",
+    "isNonstandard": "Past"
+  },
+  "dragalgite": {
+    "id": "dragalgite",
+    "name": "Dragalgite",
+    "num": 2582,
+    "spritenum": 565,
+    "fling": {
+      "basePower": 80
+    },
+    "megaStone": {
+      "Dragalge": "Dragalge-Mega"
+    },
+    "itemUser": [
+      "Dragalge"
+    ],
+    "isNonstandard": "Past"
+  },
+  "dragoninite": {
+    "id": "dragoninite",
+    "name": "Dragoninite",
+    "num": 2562,
+    "spritenum": 547,
+    "fling": {
+      "basePower": 80
+    },
+    "megaStone": {
+      "Dragonite": "Dragonite-Mega"
+    },
+    "itemUser": [
+      "Dragonite"
+    ]
+  },
+  "dragonscale": {
+    "id": "dragonscale",
+    "name": "Dragon Scale",
+    "num": 235,
+    "spritenum": 108,
+    "fling": {
+      "basePower": 30
+    },
+    "isNonstandard": "Past"
+  },
+  "drampanite": {
+    "id": "drampanite",
+    "name": "Drampanite",
+    "num": 2585,
+    "spritenum": 569,
+    "fling": {
+      "basePower": 80
+    },
+    "megaStone": {
+      "Drampa": "Drampa-Mega"
+    },
+    "itemUser": [
+      "Drampa"
+    ]
+  },
+  "dreadplate": {
+    "id": "dreadplate",
+    "name": "Dread Plate",
+    "num": 312,
+    "spritenum": 110,
+    "fling": {
+      "basePower": 90
+    },
+    "onPlate": "Dark",
+    "forcedForme": "Arceus-Dark",
+    "isNonstandard": "Past"
+  },
+  "dreamball": {
+    "id": "dreamball",
+    "name": "Dream Ball",
+    "num": 576,
+    "spritenum": 111,
+    "isPokeball": true,
+    "isNonstandard": "Past"
+  },
+  "dubiousdisc": {
+    "id": "dubiousdisc",
+    "name": "Dubious Disc",
+    "num": 324,
+    "spritenum": 113,
+    "fling": {
+      "basePower": 50
+    },
+    "isNonstandard": "Past"
+  },
+  "duskball": {
+    "id": "duskball",
+    "name": "Dusk Ball",
+    "num": 13,
+    "spritenum": 115,
+    "isPokeball": true,
+    "isNonstandard": "Past"
+  },
+  "duskstone": {
+    "id": "duskstone",
+    "name": "Dusk Stone",
+    "num": 108,
+    "spritenum": 116,
+    "fling": {
+      "basePower": 80
+    },
+    "isNonstandard": "Past"
+  },
+  "earthplate": {
+    "id": "earthplate",
+    "name": "Earth Plate",
+    "num": 305,
+    "spritenum": 117,
+    "fling": {
+      "basePower": 90
+    },
+    "onPlate": "Ground",
+    "forcedForme": "Arceus-Ground",
+    "isNonstandard": "Past"
+  },
+  "eelektrossite": {
+    "id": "eelektrossite",
+    "name": "Eelektrossite",
+    "num": 2573,
+    "spritenum": 556,
+    "fling": {
+      "basePower": 80
+    },
+    "megaStone": {
+      "Eelektross": "Eelektross-Mega"
+    },
+    "itemUser": [
+      "Eelektross"
+    ],
+    "isNonstandard": "Past"
+  },
+  "ejectbutton": {
+    "id": "ejectbutton",
+    "name": "Eject Button",
+    "num": 547,
+    "spritenum": 118,
+    "fling": {
+      "basePower": 30
+    },
+    "isNonstandard": "Past"
+  },
+  "ejectpack": {
+    "id": "ejectpack",
+    "name": "Eject Pack",
+    "num": 1119,
+    "spritenum": 714,
+    "fling": {
+      "basePower": 50
+    },
+    "isNonstandard": "Past"
+  },
+  "electirizer": {
+    "id": "electirizer",
+    "name": "Electirizer",
+    "num": 322,
+    "spritenum": 119,
+    "fling": {
+      "basePower": 80
+    },
+    "isNonstandard": "Past"
+  },
+  "electricseed": {
+    "id": "electricseed",
+    "name": "Electric Seed",
+    "num": 881,
+    "spritenum": 664,
+    "fling": {
+      "basePower": 10
+    },
+    "isNonstandard": "Past"
+  },
+  "emboarite": {
+    "id": "emboarite",
+    "name": "Emboarite",
+    "num": 2569,
+    "spritenum": 552,
+    "fling": {
+      "basePower": 80
+    },
+    "megaStone": {
+      "Emboar": "Emboar-Mega"
+    },
+    "itemUser": [
+      "Emboar"
+    ]
+  },
+  "enigmaberry": {
+    "id": "enigmaberry",
+    "name": "Enigma Berry",
+    "num": 208,
+    "spritenum": 124,
+    "fling": {
+      "basePower": 10
+    },
+    "naturalGift": {
+      "basePower": 100,
+      "type": "Bug"
+    },
+    "isBerry": true,
+    "isNonstandard": "Past"
+  },
+  "eviolite": {
+    "id": "eviolite",
+    "name": "Eviolite",
+    "num": 538,
+    "spritenum": 130,
+    "fling": {
+      "basePower": 40
+    },
+    "isNonstandard": "Past"
+  },
+  "excadrite": {
+    "id": "excadrite",
+    "name": "Excadrite",
+    "num": 2570,
+    "spritenum": 553,
+    "fling": {
+      "basePower": 80
+    },
+    "megaStone": {
+      "Excadrill": "Excadrill-Mega"
+    },
+    "itemUser": [
+      "Excadrill"
+    ]
+  },
+  "expertbelt": {
+    "id": "expertbelt",
+    "name": "Expert Belt",
+    "num": 268,
+    "spritenum": 132,
+    "fling": {
+      "basePower": 10
+    },
+    "isNonstandard": "Past"
+  },
+  "falinksite": {
+    "id": "falinksite",
+    "name": "Falinksite",
+    "num": 2587,
+    "spritenum": 570,
+    "fling": {
+      "basePower": 80
+    },
+    "megaStone": {
+      "Falinks": "Falinks-Mega"
+    },
+    "itemUser": [
+      "Falinks"
+    ],
+    "isNonstandard": "Past"
+  },
+  "fastball": {
+    "id": "fastball",
+    "name": "Fast Ball",
+    "num": 492,
+    "spritenum": 137,
+    "isPokeball": true,
+    "isNonstandard": "Past"
+  },
+  "feraligite": {
+    "id": "feraligite",
+    "name": "Feraligite",
+    "num": 2564,
+    "spritenum": 549,
+    "fling": {
+      "basePower": 80
+    },
+    "megaStone": {
+      "Feraligatr": "Feraligatr-Mega"
+    },
+    "itemUser": [
+      "Feraligatr"
+    ]
+  },
+  "figyberry": {
+    "id": "figyberry",
+    "name": "Figy Berry",
+    "num": 159,
+    "spritenum": 140,
+    "fling": {
+      "basePower": 10
+    },
+    "naturalGift": {
+      "basePower": 80,
+      "type": "Bug"
+    },
+    "isBerry": true,
+    "isNonstandard": "Past"
+  },
+  "firestone": {
+    "id": "firestone",
+    "name": "Fire Stone",
+    "num": 82,
+    "spritenum": 142,
+    "fling": {
+      "basePower": 30
+    },
+    "isNonstandard": "Past"
+  },
+  "fistplate": {
+    "id": "fistplate",
+    "name": "Fist Plate",
+    "num": 303,
+    "spritenum": 143,
+    "fling": {
+      "basePower": 90
+    },
+    "onPlate": "Fighting",
+    "forcedForme": "Arceus-Fighting",
+    "isNonstandard": "Past"
+  },
+  "flameorb": {
+    "id": "flameorb",
+    "name": "Flame Orb",
+    "num": 273,
+    "spritenum": 145,
+    "fling": {
+      "basePower": 30,
+      "status": "brn"
+    },
+    "isNonstandard": "Past"
+  },
+  "flameplate": {
+    "id": "flameplate",
+    "name": "Flame Plate",
+    "num": 298,
+    "spritenum": 146,
+    "fling": {
+      "basePower": 90
+    },
+    "onPlate": "Fire",
+    "forcedForme": "Arceus-Fire",
+    "isNonstandard": "Past"
+  },
+  "floatstone": {
+    "id": "floatstone",
+    "name": "Float Stone",
+    "num": 539,
+    "spritenum": 147,
+    "fling": {
+      "basePower": 30
+    },
+    "isNonstandard": "Past"
+  },
+  "floettite": {
+    "id": "floettite",
+    "name": "Floettite",
+    "num": 2579,
+    "spritenum": 562,
+    "fling": {
+      "basePower": 80
+    },
+    "megaStone": {
+      "Floette-Eternal": "Floette-Mega"
+    },
+    "itemUser": [
+      "Floette-Eternal"
+    ]
+  },
+  "flowersweet": {
+    "id": "flowersweet",
+    "name": "Flower Sweet",
+    "num": 1113,
+    "spritenum": 708,
+    "fling": {
+      "basePower": 0
+    },
+    "isNonstandard": "Past"
+  },
+  "friendball": {
+    "id": "friendball",
+    "name": "Friend Ball",
+    "num": 497,
+    "spritenum": 153,
+    "isPokeball": true,
+    "isNonstandard": "Past"
+  },
+  "froslassite": {
+    "id": "froslassite",
+    "name": "Froslassite",
+    "num": 2566,
+    "spritenum": 551,
+    "fling": {
+      "basePower": 80
+    },
+    "megaStone": {
+      "Froslass": "Froslass-Mega"
+    },
+    "itemUser": [
+      "Froslass"
+    ]
+  },
+  "galaricacuff": {
+    "id": "galaricacuff",
+    "name": "Galarica Cuff",
+    "num": 1582,
+    "spritenum": 739,
+    "fling": {
+      "basePower": 30
+    },
+    "isNonstandard": "Past"
+  },
+  "galaricawreath": {
+    "id": "galaricawreath",
+    "name": "Galarica Wreath",
+    "num": 1592,
+    "spritenum": 740,
+    "fling": {
+      "basePower": 30
+    },
+    "isNonstandard": "Past"
+  },
+  "galladite": {
+    "id": "galladite",
+    "name": "Galladite",
+    "num": 756,
+    "spritenum": 616,
+    "fling": {
+      "basePower": 80
+    },
+    "megaStone": {
+      "Gallade": "Gallade-Mega"
+    },
+    "itemUser": [
+      "Gallade"
+    ]
+  },
+  "ganlonberry": {
+    "id": "ganlonberry",
+    "name": "Ganlon Berry",
+    "num": 202,
+    "spritenum": 158,
+    "fling": {
+      "basePower": 10
+    },
+    "naturalGift": {
+      "basePower": 100,
+      "type": "Ice"
+    },
+    "isBerry": true,
+    "isNonstandard": "Past"
+  },
+  "garchompite": {
+    "id": "garchompite",
+    "name": "Garchompite",
+    "num": 683,
+    "spritenum": 573,
+    "fling": {
+      "basePower": 80
+    },
+    "megaStone": {
+      "Garchomp": "Garchomp-Mega"
+    },
+    "itemUser": [
+      "Garchomp"
+    ]
+  },
+  "gardevoirite": {
+    "id": "gardevoirite",
+    "name": "Gardevoirite",
+    "num": 657,
+    "spritenum": 587,
+    "fling": {
+      "basePower": 80
+    },
+    "megaStone": {
+      "Gardevoir": "Gardevoir-Mega"
+    },
+    "itemUser": [
+      "Gardevoir"
+    ]
+  },
+  "gengarite": {
+    "id": "gengarite",
+    "name": "Gengarite",
+    "num": 656,
+    "spritenum": 588,
+    "fling": {
+      "basePower": 80
+    },
+    "megaStone": {
+      "Gengar": "Gengar-Mega"
+    },
+    "itemUser": [
+      "Gengar"
+    ]
+  },
+  "glalitite": {
+    "id": "glalitite",
+    "name": "Glalitite",
+    "num": 763,
+    "spritenum": 623,
+    "fling": {
+      "basePower": 80
+    },
+    "megaStone": {
+      "Glalie": "Glalie-Mega"
+    },
+    "itemUser": [
+      "Glalie"
+    ]
+  },
+  "glimmoranite": {
+    "id": "glimmoranite",
+    "name": "Glimmoranite",
+    "num": 2650,
+    "spritenum": 512,
+    "fling": {
+      "basePower": 80
+    },
+    "megaStone": {
+      "Glimmora": "Glimmora-Mega"
+    },
+    "itemUser": [
+      "Glimmora"
+    ]
+  },
+  "goldbottlecap": {
+    "id": "goldbottlecap",
+    "name": "Gold Bottle Cap",
+    "num": 796,
+    "spritenum": 697,
+    "fling": {
+      "basePower": 30
+    },
+    "isNonstandard": "Past"
+  },
+  "golisopite": {
+    "id": "golisopite",
+    "name": "Golisopite",
+    "num": 2645,
+    "spritenum": 508,
+    "fling": {
+      "basePower": 80
+    },
+    "megaStone": {
+      "Golisopod": "Golisopod-Mega"
+    },
+    "itemUser": [
+      "Golisopod"
+    ],
+    "isNonstandard": "Past"
+  },
+  "golurkite": {
+    "id": "golurkite",
+    "name": "Golurkite",
+    "num": 2642,
+    "spritenum": 505,
+    "fling": {
+      "basePower": 80
+    },
+    "megaStone": {
+      "Golurk": "Golurk-Mega"
+    },
+    "itemUser": [
+      "Golurk"
+    ]
+  },
+  "grassyseed": {
+    "id": "grassyseed",
+    "name": "Grassy Seed",
+    "num": 884,
+    "spritenum": 667,
+    "fling": {
+      "basePower": 10
+    },
+    "isNonstandard": "Past"
+  },
+  "greatball": {
+    "id": "greatball",
+    "name": "Great Ball",
+    "num": 3,
+    "spritenum": 174,
+    "isPokeball": true,
+    "isNonstandard": "Past"
+  },
+  "greninjite": {
+    "id": "greninjite",
+    "name": "Greninjite",
+    "num": 2577,
+    "spritenum": 560,
+    "fling": {
+      "basePower": 80
+    },
+    "megaStone": {
+      "Greninja": "Greninja-Mega"
+    },
+    "itemUser": [
+      "Greninja"
+    ]
+  },
+  "grepaberry": {
+    "id": "grepaberry",
+    "name": "Grepa Berry",
+    "num": 173,
+    "spritenum": 178,
+    "fling": {
+      "basePower": 10
+    },
+    "naturalGift": {
+      "basePower": 90,
+      "type": "Flying"
+    },
+    "isBerry": true,
+    "isNonstandard": "Past"
+  },
+  "gripclaw": {
+    "id": "gripclaw",
+    "name": "Grip Claw",
+    "num": 286,
+    "spritenum": 179,
+    "fling": {
+      "basePower": 90
+    },
+    "isNonstandard": "Past"
+  },
+  "griseouscore": {
+    "id": "griseouscore",
+    "name": "Griseous Core",
+    "num": 1779,
+    "spritenum": 743,
+    "forcedForme": "Giratina-Origin",
+    "itemUser": [
+      "Giratina-Origin"
+    ],
+    "isNonstandard": "Past"
+  },
+  "griseousorb": {
+    "id": "griseousorb",
+    "name": "Griseous Orb",
+    "num": 112,
+    "spritenum": 180,
+    "fling": {
+      "basePower": 60
+    },
+    "itemUser": [
+      "Giratina"
+    ],
+    "isNonstandard": "Past"
+  },
+  "gyaradosite": {
+    "id": "gyaradosite",
+    "name": "Gyaradosite",
+    "num": 676,
+    "spritenum": 589,
+    "fling": {
+      "basePower": 80
+    },
+    "megaStone": {
+      "Gyarados": "Gyarados-Mega"
+    },
+    "itemUser": [
+      "Gyarados"
+    ]
+  },
+  "hawluchanite": {
+    "id": "hawluchanite",
+    "name": "Hawluchanite",
+    "num": 2583,
+    "spritenum": 566,
+    "fling": {
+      "basePower": 80
+    },
+    "megaStone": {
+      "Hawlucha": "Hawlucha-Mega"
+    },
+    "itemUser": [
+      "Hawlucha"
+    ]
+  },
+  "healball": {
+    "id": "healball",
+    "name": "Heal Ball",
+    "num": 14,
+    "spritenum": 188,
+    "isPokeball": true,
+    "isNonstandard": "Past"
+  },
+  "hearthflamemask": {
+    "id": "hearthflamemask",
+    "name": "Hearthflame Mask",
+    "num": 2408,
+    "spritenum": 760,
+    "fling": {
+      "basePower": 60
+    },
+    "forcedForme": "Ogerpon-Hearthflame",
+    "itemUser": [
+      "Ogerpon-Hearthflame"
+    ],
+    "isNonstandard": "Past"
+  },
+  "heatranite": {
+    "id": "heatranite",
+    "name": "Heatranite",
+    "num": 2567,
+    "spritenum": 503,
+    "fling": {
+      "basePower": 80
+    },
+    "megaStone": {
+      "Heatran": "Heatran-Mega"
+    },
+    "itemUser": [
+      "Heatran"
+    ],
+    "isNonstandard": "Past"
+  },
+  "heatrock": {
+    "id": "heatrock",
+    "name": "Heat Rock",
+    "num": 284,
+    "spritenum": 193,
+    "fling": {
+      "basePower": 60
+    },
+    "isNonstandard": "Past"
+  },
+  "heavyball": {
+    "id": "heavyball",
+    "name": "Heavy Ball",
+    "num": 495,
+    "spritenum": 194,
+    "isPokeball": true,
+    "isNonstandard": "Past"
+  },
+  "heavydutyboots": {
+    "id": "heavydutyboots",
+    "name": "Heavy-Duty Boots",
+    "num": 1120,
+    "spritenum": 715,
+    "fling": {
+      "basePower": 80
+    },
+    "isNonstandard": "Past"
+  },
+  "heracronite": {
+    "id": "heracronite",
+    "name": "Heracronite",
+    "num": 680,
+    "spritenum": 590,
+    "fling": {
+      "basePower": 80
+    },
+    "megaStone": {
+      "Heracross": "Heracross-Mega"
+    },
+    "itemUser": [
+      "Heracross"
+    ]
+  },
+  "hondewberry": {
+    "id": "hondewberry",
+    "name": "Hondew Berry",
+    "num": 172,
+    "spritenum": 213,
+    "fling": {
+      "basePower": 10
+    },
+    "naturalGift": {
+      "basePower": 90,
+      "type": "Ground"
+    },
+    "isBerry": true,
+    "isNonstandard": "Past"
+  },
+  "houndoominite": {
+    "id": "houndoominite",
+    "name": "Houndoominite",
+    "num": 666,
+    "spritenum": 591,
+    "fling": {
+      "basePower": 80
+    },
+    "megaStone": {
+      "Houndoom": "Houndoom-Mega"
+    },
+    "itemUser": [
+      "Houndoom"
+    ]
+  },
+  "iapapaberry": {
+    "id": "iapapaberry",
+    "name": "Iapapa Berry",
+    "num": 163,
+    "spritenum": 217,
+    "fling": {
+      "basePower": 10
+    },
+    "naturalGift": {
+      "basePower": 80,
+      "type": "Dark"
+    },
+    "isBerry": true,
+    "isNonstandard": "Past"
+  },
+  "icestone": {
+    "id": "icestone",
+    "name": "Ice Stone",
+    "num": 849,
+    "spritenum": 693,
+    "fling": {
+      "basePower": 30
+    },
+    "isNonstandard": "Past"
+  },
+  "icicleplate": {
+    "id": "icicleplate",
+    "name": "Icicle Plate",
+    "num": 302,
+    "spritenum": 220,
+    "fling": {
+      "basePower": 90
+    },
+    "onPlate": "Ice",
+    "forcedForme": "Arceus-Ice",
+    "isNonstandard": "Past"
+  },
+  "icyrock": {
+    "id": "icyrock",
+    "name": "Icy Rock",
+    "num": 282,
+    "spritenum": 221,
+    "fling": {
+      "basePower": 40
+    },
+    "isNonstandard": "Past"
+  },
+  "insectplate": {
+    "id": "insectplate",
+    "name": "Insect Plate",
+    "num": 308,
+    "spritenum": 223,
+    "fling": {
+      "basePower": 90
+    },
+    "onPlate": "Bug",
+    "forcedForme": "Arceus-Bug",
+    "isNonstandard": "Past"
+  },
+  "ironball": {
+    "id": "ironball",
+    "name": "Iron Ball",
+    "num": 278,
+    "spritenum": 224,
+    "fling": {
+      "basePower": 130
+    },
+    "isNonstandard": "Past"
+  },
+  "ironplate": {
+    "id": "ironplate",
+    "name": "Iron Plate",
+    "num": 313,
+    "spritenum": 225,
+    "fling": {
+      "basePower": 90
+    },
+    "onPlate": "Steel",
+    "forcedForme": "Arceus-Steel",
+    "isNonstandard": "Past"
+  },
+  "jabocaberry": {
+    "id": "jabocaberry",
+    "name": "Jaboca Berry",
+    "num": 211,
+    "spritenum": 230,
+    "fling": {
+      "basePower": 10
+    },
+    "naturalGift": {
+      "basePower": 100,
+      "type": "Dragon"
+    },
+    "isBerry": true,
+    "isNonstandard": "Past"
+  },
+  "kangaskhanite": {
+    "id": "kangaskhanite",
+    "name": "Kangaskhanite",
+    "num": 675,
+    "spritenum": 592,
+    "fling": {
+      "basePower": 80
+    },
+    "megaStone": {
+      "Kangaskhan": "Kangaskhan-Mega"
+    },
+    "itemUser": [
+      "Kangaskhan"
+    ]
+  },
+  "keeberry": {
+    "id": "keeberry",
+    "name": "Kee Berry",
+    "num": 687,
+    "spritenum": 593,
+    "fling": {
+      "basePower": 10
+    },
+    "naturalGift": {
+      "basePower": 100,
+      "type": "Fairy"
+    },
+    "isBerry": true,
+    "isNonstandard": "Past"
+  },
+  "kelpsyberry": {
+    "id": "kelpsyberry",
+    "name": "Kelpsy Berry",
+    "num": 170,
+    "spritenum": 235,
+    "fling": {
+      "basePower": 10
+    },
+    "naturalGift": {
+      "basePower": 90,
+      "type": "Fighting"
+    },
+    "isBerry": true,
+    "isNonstandard": "Past"
+  },
+  "laggingtail": {
+    "id": "laggingtail",
+    "name": "Lagging Tail",
+    "num": 279,
+    "spritenum": 237,
+    "fling": {
+      "basePower": 10
+    },
+    "isNonstandard": "Past"
+  },
+  "lansatberry": {
+    "id": "lansatberry",
+    "name": "Lansat Berry",
+    "num": 206,
+    "spritenum": 238,
+    "fling": {
+      "basePower": 10
+    },
+    "naturalGift": {
+      "basePower": 100,
+      "type": "Flying"
+    },
+    "isBerry": true,
+    "isNonstandard": "Past"
+  },
+  "leafstone": {
+    "id": "leafstone",
+    "name": "Leaf Stone",
+    "num": 85,
+    "spritenum": 241,
+    "fling": {
+      "basePower": 30
+    },
+    "isNonstandard": "Past"
+  },
+  "levelball": {
+    "id": "levelball",
+    "name": "Level Ball",
+    "num": 493,
+    "spritenum": 246,
+    "isPokeball": true,
+    "isNonstandard": "Past"
+  },
+  "liechiberry": {
+    "id": "liechiberry",
+    "name": "Liechi Berry",
+    "num": 201,
+    "spritenum": 248,
+    "fling": {
+      "basePower": 10
+    },
+    "naturalGift": {
+      "basePower": 100,
+      "type": "Grass"
+    },
+    "isBerry": true,
+    "isNonstandard": "Past"
+  },
+  "lifeorb": {
+    "id": "lifeorb",
+    "name": "Life Orb",
+    "num": 270,
+    "spritenum": 249,
+    "fling": {
+      "basePower": 30
+    },
+    "isNonstandard": "Past"
+  },
+  "lightclay": {
+    "id": "lightclay",
+    "name": "Light Clay",
+    "num": 269,
+    "spritenum": 252,
+    "fling": {
+      "basePower": 30
+    },
+    "isNonstandard": "Past"
+  },
+  "loadeddice": {
+    "id": "loadeddice",
+    "name": "Loaded Dice",
+    "num": 1886,
+    "spritenum": 751,
+    "fling": {
+      "basePower": 30
+    },
+    "isNonstandard": "Past"
+  },
+  "lopunnite": {
+    "id": "lopunnite",
+    "name": "Lopunnite",
+    "num": 768,
+    "spritenum": 626,
+    "fling": {
+      "basePower": 80
+    },
+    "megaStone": {
+      "Lopunny": "Lopunny-Mega"
+    },
+    "itemUser": [
+      "Lopunny"
+    ]
+  },
+  "loveball": {
+    "id": "loveball",
+    "name": "Love Ball",
+    "num": 496,
+    "spritenum": 258,
+    "isPokeball": true,
+    "isNonstandard": "Past"
+  },
+  "lovesweet": {
+    "id": "lovesweet",
+    "name": "Love Sweet",
+    "num": 1110,
+    "spritenum": 705,
+    "fling": {
+      "basePower": 10
+    },
+    "isNonstandard": "Past"
+  },
+  "lucarionite": {
+    "id": "lucarionite",
+    "name": "Lucarionite",
+    "num": 673,
+    "spritenum": 594,
+    "fling": {
+      "basePower": 80
+    },
+    "megaStone": {
+      "Lucario": "Lucario-Mega"
+    },
+    "itemUser": [
+      "Lucario"
+    ]
+  },
+  "luminousmoss": {
+    "id": "luminousmoss",
+    "name": "Luminous Moss",
+    "num": 648,
+    "spritenum": 595,
+    "fling": {
+      "basePower": 30
+    },
+    "isNonstandard": "Past"
+  },
+  "lureball": {
+    "id": "lureball",
+    "name": "Lure Ball",
+    "num": 494,
+    "spritenum": 264,
+    "isPokeball": true,
+    "isNonstandard": "Past"
+  },
+  "lustrousglobe": {
+    "id": "lustrousglobe",
+    "name": "Lustrous Globe",
+    "num": 1778,
+    "spritenum": 742,
+    "forcedForme": "Palkia-Origin",
+    "itemUser": [
+      "Palkia-Origin"
+    ],
+    "isNonstandard": "Past"
+  },
+  "lustrousorb": {
+    "id": "lustrousorb",
+    "name": "Lustrous Orb",
+    "num": 136,
+    "spritenum": 265,
+    "fling": {
+      "basePower": 60
+    },
+    "itemUser": [
+      "Palkia"
+    ],
+    "isNonstandard": "Past"
+  },
+  "luxuryball": {
+    "id": "luxuryball",
+    "name": "Luxury Ball",
+    "num": 11,
+    "spritenum": 266,
+    "isPokeball": true,
+    "isNonstandard": "Past"
+  },
+  "magmarizer": {
+    "id": "magmarizer",
+    "name": "Magmarizer",
+    "num": 323,
+    "spritenum": 272,
+    "fling": {
+      "basePower": 80
+    },
+    "isNonstandard": "Past"
+  },
+  "magoberry": {
+    "id": "magoberry",
+    "name": "Mago Berry",
+    "num": 161,
+    "spritenum": 274,
+    "fling": {
+      "basePower": 10
+    },
+    "naturalGift": {
+      "basePower": 80,
+      "type": "Ghost"
+    },
+    "isBerry": true,
+    "isNonstandard": "Past"
+  },
+  "maliciousarmor": {
+    "id": "maliciousarmor",
+    "name": "Malicious Armor",
+    "num": 1861,
+    "spritenum": 744,
+    "fling": {
+      "basePower": 30
+    },
+    "isNonstandard": "Past"
+  },
+  "manectite": {
+    "id": "manectite",
+    "name": "Manectite",
+    "num": 682,
+    "spritenum": 596,
+    "fling": {
+      "basePower": 80
+    },
+    "megaStone": {
+      "Manectric": "Manectric-Mega"
+    },
+    "itemUser": [
+      "Manectric"
+    ]
+  },
+  "marangaberry": {
+    "id": "marangaberry",
+    "name": "Maranga Berry",
+    "num": 688,
+    "spritenum": 597,
+    "fling": {
+      "basePower": 10
+    },
+    "naturalGift": {
+      "basePower": 100,
+      "type": "Dark"
+    },
+    "isBerry": true,
+    "isNonstandard": "Past"
+  },
+  "masterball": {
+    "id": "masterball",
+    "name": "Master Ball",
+    "num": 1,
+    "spritenum": 276,
+    "isPokeball": true,
+    "isNonstandard": "Past"
+  },
+  "masterpieceteacup": {
+    "id": "masterpieceteacup",
+    "name": "Masterpiece Teacup",
+    "num": 2404,
+    "spritenum": 757,
+    "fling": {
+      "basePower": 80
+    },
+    "isNonstandard": "Past"
+  },
+  "meadowplate": {
+    "id": "meadowplate",
+    "name": "Meadow Plate",
+    "num": 301,
+    "spritenum": 282,
+    "fling": {
+      "basePower": 90
+    },
+    "onPlate": "Grass",
+    "forcedForme": "Arceus-Grass",
+    "isNonstandard": "Past"
+  },
+  "medichamite": {
+    "id": "medichamite",
+    "name": "Medichamite",
+    "num": 665,
+    "spritenum": 599,
+    "fling": {
+      "basePower": 80
+    },
+    "megaStone": {
+      "Medicham": "Medicham-Mega"
+    },
+    "itemUser": [
+      "Medicham"
+    ]
+  },
+  "meganiumite": {
+    "id": "meganiumite",
+    "name": "Meganiumite",
+    "num": 2563,
+    "spritenum": 548,
+    "fling": {
+      "basePower": 80
+    },
+    "megaStone": {
+      "Meganium": "Meganium-Mega"
+    },
+    "itemUser": [
+      "Meganium"
+    ]
+  },
+  "meowsticite": {
+    "id": "meowsticite",
+    "name": "Meowsticite",
+    "num": 2643,
+    "spritenum": 506,
+    "fling": {
+      "basePower": 80
+    },
+    "megaStone": {
+      "Meowstic": "Meowstic-M-Mega",
+      "Meowstic-F": "Meowstic-F-Mega"
+    },
+    "itemUser": [
+      "Meowstic",
+      "Meowstic-F"
+    ]
+  },
+  "metalalloy": {
+    "id": "metalalloy",
+    "name": "Metal Alloy",
+    "num": 2482,
+    "spritenum": 761,
+    "isNonstandard": "Past"
+  },
+  "metronome": {
+    "id": "metronome",
+    "name": "Metronome",
+    "num": 277,
+    "spritenum": 289,
+    "fling": {
+      "basePower": 30
+    },
+    "isNonstandard": "Past"
+  },
+  "micleberry": {
+    "id": "micleberry",
+    "name": "Micle Berry",
+    "num": 209,
+    "spritenum": 290,
+    "fling": {
+      "basePower": 10
+    },
+    "naturalGift": {
+      "basePower": 100,
+      "type": "Rock"
+    },
+    "isBerry": true,
+    "isNonstandard": "Past"
+  },
+  "mindplate": {
+    "id": "mindplate",
+    "name": "Mind Plate",
+    "num": 307,
+    "spritenum": 291,
+    "fling": {
+      "basePower": 90
+    },
+    "onPlate": "Psychic",
+    "forcedForme": "Arceus-Psychic",
+    "isNonstandard": "Past"
+  },
+  "mirrorherb": {
+    "id": "mirrorherb",
+    "name": "Mirror Herb",
+    "num": 1883,
+    "spritenum": 748,
+    "fling": {
+      "basePower": 30
+    },
+    "isNonstandard": "Past"
+  },
+  "mistyseed": {
+    "id": "mistyseed",
+    "name": "Misty Seed",
+    "num": 883,
+    "spritenum": 666,
+    "fling": {
+      "basePower": 10
+    },
+    "isNonstandard": "Past"
+  },
+  "moonball": {
+    "id": "moonball",
+    "name": "Moon Ball",
+    "num": 498,
+    "spritenum": 294,
+    "isPokeball": true,
+    "isNonstandard": "Past"
+  },
+  "moonstone": {
+    "id": "moonstone",
+    "name": "Moon Stone",
+    "num": 81,
+    "spritenum": 295,
+    "fling": {
+      "basePower": 30
+    },
+    "isNonstandard": "Past"
+  },
+  "muscleband": {
+    "id": "muscleband",
+    "name": "Muscle Band",
+    "num": 266,
+    "spritenum": 297,
+    "fling": {
+      "basePower": 10
+    },
+    "isNonstandard": "Past"
+  },
+  "nestball": {
+    "id": "nestball",
+    "name": "Nest Ball",
+    "num": 8,
+    "spritenum": 303,
+    "isPokeball": true,
+    "isNonstandard": "Past"
+  },
+  "netball": {
+    "id": "netball",
+    "name": "Net Ball",
+    "num": 6,
+    "spritenum": 304,
+    "isPokeball": true,
+    "isNonstandard": "Past"
+  },
+  "normalgem": {
+    "id": "normalgem",
+    "name": "Normal Gem",
+    "num": 564,
+    "spritenum": 307,
+    "isGem": true,
+    "isNonstandard": "Past"
+  },
+  "ovalstone": {
+    "id": "ovalstone",
+    "name": "Oval Stone",
+    "num": 110,
+    "spritenum": 321,
+    "fling": {
+      "basePower": 80
+    },
+    "isNonstandard": "Past"
+  },
+  "parkball": {
+    "id": "parkball",
+    "name": "Park Ball",
+    "num": 500,
+    "spritenum": 325,
+    "isPokeball": true,
+    "isNonstandard": "Past"
+  },
+  "petayaberry": {
+    "id": "petayaberry",
+    "name": "Petaya Berry",
+    "num": 204,
+    "spritenum": 335,
+    "fling": {
+      "basePower": 10
+    },
+    "naturalGift": {
+      "basePower": 100,
+      "type": "Poison"
+    },
+    "isBerry": true,
+    "isNonstandard": "Past"
+  },
+  "pidgeotite": {
+    "id": "pidgeotite",
+    "name": "Pidgeotite",
+    "num": 762,
+    "spritenum": 622,
+    "fling": {
+      "basePower": 80
+    },
+    "megaStone": {
+      "Pidgeot": "Pidgeot-Mega"
+    },
+    "itemUser": [
+      "Pidgeot"
+    ]
+  },
+  "pinsirite": {
+    "id": "pinsirite",
+    "name": "Pinsirite",
+    "num": 671,
+    "spritenum": 602,
+    "fling": {
+      "basePower": 80
+    },
+    "megaStone": {
+      "Pinsir": "Pinsir-Mega"
+    },
+    "itemUser": [
+      "Pinsir"
+    ]
+  },
+  "pixieplate": {
+    "id": "pixieplate",
+    "name": "Pixie Plate",
+    "num": 644,
+    "spritenum": 610,
+    "fling": {
+      "basePower": 90
+    },
+    "onPlate": "Fairy",
+    "forcedForme": "Arceus-Fairy",
+    "isNonstandard": "Past"
+  },
+  "pokeball": {
+    "id": "pokeball",
+    "name": "Poke Ball",
+    "num": 4,
+    "spritenum": 345,
+    "isPokeball": true,
+    "isNonstandard": "Past"
+  },
+  "pomegberry": {
+    "id": "pomegberry",
+    "name": "Pomeg Berry",
+    "num": 169,
+    "spritenum": 351,
+    "fling": {
+      "basePower": 10
+    },
+    "naturalGift": {
+      "basePower": 90,
+      "type": "Ice"
+    },
+    "isBerry": true,
+    "isNonstandard": "Past"
+  },
+  "poweranklet": {
+    "id": "poweranklet",
+    "name": "Power Anklet",
+    "num": 293,
+    "spritenum": 354,
+    "fling": {
+      "basePower": 70
+    },
+    "ignoreKlutz": true,
+    "isNonstandard": "Past"
+  },
+  "powerband": {
+    "id": "powerband",
+    "name": "Power Band",
+    "num": 292,
+    "spritenum": 355,
+    "fling": {
+      "basePower": 70
+    },
+    "ignoreKlutz": true,
+    "isNonstandard": "Past"
+  },
+  "powerbelt": {
+    "id": "powerbelt",
+    "name": "Power Belt",
+    "num": 290,
+    "spritenum": 356,
+    "fling": {
+      "basePower": 70
+    },
+    "ignoreKlutz": true,
+    "isNonstandard": "Past"
+  },
+  "powerbracer": {
+    "id": "powerbracer",
+    "name": "Power Bracer",
+    "num": 289,
+    "spritenum": 357,
+    "fling": {
+      "basePower": 70
+    },
+    "ignoreKlutz": true,
+    "isNonstandard": "Past"
+  },
+  "powerherb": {
+    "id": "powerherb",
+    "name": "Power Herb",
+    "num": 271,
+    "spritenum": 358,
+    "fling": {
+      "basePower": 10
+    },
+    "isNonstandard": "Past"
+  },
+  "powerlens": {
+    "id": "powerlens",
+    "name": "Power Lens",
+    "num": 291,
+    "spritenum": 359,
+    "fling": {
+      "basePower": 70
+    },
+    "ignoreKlutz": true,
+    "isNonstandard": "Past"
+  },
+  "powerweight": {
+    "id": "powerweight",
+    "name": "Power Weight",
+    "num": 294,
+    "spritenum": 360,
+    "fling": {
+      "basePower": 70
+    },
+    "ignoreKlutz": true,
+    "isNonstandard": "Past"
+  },
+  "premierball": {
+    "id": "premierball",
+    "name": "Premier Ball",
+    "num": 12,
+    "spritenum": 363,
+    "isPokeball": true,
+    "isNonstandard": "Past"
+  },
+  "prettyfeather": {
+    "id": "prettyfeather",
+    "name": "Pretty Feather",
+    "num": 571,
+    "spritenum": 1,
+    "fling": {
+      "basePower": 20
+    },
+    "isNonstandard": "Past"
+  },
+  "prismscale": {
+    "id": "prismscale",
+    "name": "Prism Scale",
+    "num": 537,
+    "spritenum": 365,
+    "fling": {
+      "basePower": 30
+    },
+    "isNonstandard": "Past"
+  },
+  "protectivepads": {
+    "id": "protectivepads",
+    "name": "Protective Pads",
+    "num": 880,
+    "spritenum": 663,
+    "fling": {
+      "basePower": 30
+    },
+    "isNonstandard": "Past"
+  },
+  "protector": {
+    "id": "protector",
+    "name": "Protector",
+    "num": 321,
+    "spritenum": 367,
+    "fling": {
+      "basePower": 80
+    },
+    "isNonstandard": "Past"
+  },
+  "psychicseed": {
+    "id": "psychicseed",
+    "name": "Psychic Seed",
+    "num": 882,
+    "spritenum": 665,
+    "fling": {
+      "basePower": 10
+    },
+    "isNonstandard": "Past"
+  },
+  "punchingglove": {
+    "id": "punchingglove",
+    "name": "Punching Glove",
+    "num": 1884,
+    "spritenum": 749,
+    "fling": {
+      "basePower": 30
+    },
+    "isNonstandard": "Past"
+  },
+  "qualotberry": {
+    "id": "qualotberry",
+    "name": "Qualot Berry",
+    "num": 171,
+    "spritenum": 371,
+    "fling": {
+      "basePower": 10
+    },
+    "naturalGift": {
+      "basePower": 90,
+      "type": "Poison"
+    },
+    "isBerry": true,
+    "isNonstandard": "Past"
+  },
+  "quickball": {
+    "id": "quickball",
+    "name": "Quick Ball",
+    "num": 15,
+    "spritenum": 372,
+    "isPokeball": true,
+    "isNonstandard": "Past"
+  },
+  "rarebone": {
+    "id": "rarebone",
+    "name": "Rare Bone",
+    "num": 106,
+    "spritenum": 379,
+    "fling": {
+      "basePower": 100
+    },
+    "isNonstandard": "Past"
+  },
+  "razorclaw": {
+    "id": "razorclaw",
+    "name": "Razor Claw",
+    "num": 326,
+    "spritenum": 382,
+    "fling": {
+      "basePower": 80
+    },
+    "isNonstandard": "Past"
+  },
+  "razorfang": {
+    "id": "razorfang",
+    "name": "Razor Fang",
+    "num": 327,
+    "spritenum": 383,
+    "fling": {
+      "basePower": 30,
+      "volatileStatus": "flinch"
+    },
+    "isNonstandard": "Past"
+  },
+  "reapercloth": {
+    "id": "reapercloth",
+    "name": "Reaper Cloth",
+    "num": 325,
+    "spritenum": 385,
+    "fling": {
+      "basePower": 10
+    },
+    "isNonstandard": "Past"
+  },
+  "redcard": {
+    "id": "redcard",
+    "name": "Red Card",
+    "num": 542,
+    "spritenum": 387,
+    "fling": {
+      "basePower": 10
+    },
+    "isNonstandard": "Past"
+  },
+  "repeatball": {
+    "id": "repeatball",
+    "name": "Repeat Ball",
+    "num": 9,
+    "spritenum": 401,
+    "isPokeball": true,
+    "isNonstandard": "Past"
+  },
+  "ribbonsweet": {
+    "id": "ribbonsweet",
+    "name": "Ribbon Sweet",
+    "num": 1115,
+    "spritenum": 710,
+    "fling": {
+      "basePower": 10
+    },
+    "isNonstandard": "Past"
+  },
+  "ringtarget": {
+    "id": "ringtarget",
+    "name": "Ring Target",
+    "num": 543,
+    "spritenum": 410,
+    "fling": {
+      "basePower": 10
+    },
+    "isNonstandard": "Past"
+  },
+  "rockyhelmet": {
+    "id": "rockyhelmet",
+    "name": "Rocky Helmet",
+    "num": 540,
+    "spritenum": 417,
+    "fling": {
+      "basePower": 60
+    },
+    "isNonstandard": "Past"
+  },
+  "roomservice": {
+    "id": "roomservice",
+    "name": "Room Service",
+    "num": 1122,
+    "spritenum": 717,
+    "fling": {
+      "basePower": 100
+    },
+    "isNonstandard": "Past"
+  },
+  "rowapberry": {
+    "id": "rowapberry",
+    "name": "Rowap Berry",
+    "num": 212,
+    "spritenum": 420,
+    "fling": {
+      "basePower": 10
+    },
+    "naturalGift": {
+      "basePower": 100,
+      "type": "Dark"
+    },
+    "isBerry": true,
+    "isNonstandard": "Past"
+  },
+  "rustedshield": {
+    "id": "rustedshield",
+    "name": "Rusted Shield",
+    "num": 1104,
+    "spritenum": 699,
+    "itemUser": [
+      "Zamazenta-Crowned"
+    ],
+    "isNonstandard": "Past"
+  },
+  "rustedsword": {
+    "id": "rustedsword",
+    "name": "Rusted Sword",
+    "num": 1103,
+    "spritenum": 698,
+    "itemUser": [
+      "Zacian-Crowned"
+    ],
+    "isNonstandard": "Past"
+  },
+  "sablenite": {
+    "id": "sablenite",
+    "name": "Sablenite",
+    "num": 754,
+    "spritenum": 614,
+    "fling": {
+      "basePower": 80
+    },
+    "megaStone": {
+      "Sableye": "Sableye-Mega"
+    },
+    "itemUser": [
+      "Sableye"
+    ]
+  },
+  "safariball": {
+    "id": "safariball",
+    "name": "Safari Ball",
+    "num": 5,
+    "spritenum": 425,
+    "isPokeball": true,
+    "isNonstandard": "Past"
+  },
+  "safetygoggles": {
+    "id": "safetygoggles",
+    "name": "Safety Goggles",
+    "num": 650,
+    "spritenum": 604,
+    "fling": {
+      "basePower": 80
+    },
+    "isNonstandard": "Past"
+  },
+  "salacberry": {
+    "id": "salacberry",
+    "name": "Salac Berry",
+    "num": 203,
+    "spritenum": 426,
+    "fling": {
+      "basePower": 10
+    },
+    "naturalGift": {
+      "basePower": 100,
+      "type": "Fighting"
+    },
+    "isBerry": true,
+    "isNonstandard": "Past"
+  },
+  "scizorite": {
+    "id": "scizorite",
+    "name": "Scizorite",
+    "num": 670,
+    "spritenum": 605,
+    "fling": {
+      "basePower": 80
+    },
+    "megaStone": {
+      "Scizor": "Scizor-Mega"
+    },
+    "itemUser": [
+      "Scizor"
+    ]
+  },
+  "scovillainite": {
+    "id": "scovillainite",
+    "name": "Scovillainite",
+    "num": 2647,
+    "spritenum": 511,
+    "fling": {
+      "basePower": 80
+    },
+    "megaStone": {
+      "Scovillain": "Scovillain-Mega"
+    },
+    "itemUser": [
+      "Scovillain"
+    ]
+  },
+  "sharpedonite": {
+    "id": "sharpedonite",
+    "name": "Sharpedonite",
+    "num": 759,
+    "spritenum": 619,
+    "fling": {
+      "basePower": 80
+    },
+    "megaStone": {
+      "Sharpedo": "Sharpedo-Mega"
+    },
+    "itemUser": [
+      "Sharpedo"
+    ]
+  },
+  "shedshell": {
+    "id": "shedshell",
+    "name": "Shed Shell",
+    "num": 295,
+    "spritenum": 437,
+    "fling": {
+      "basePower": 10
+    },
+    "isNonstandard": "Past"
+  },
+  "shinystone": {
+    "id": "shinystone",
+    "name": "Shiny Stone",
+    "num": 107,
+    "spritenum": 439,
+    "fling": {
+      "basePower": 80
+    },
+    "isNonstandard": "Past"
+  },
+  "skarmorite": {
+    "id": "skarmorite",
+    "name": "Skarmorite",
+    "num": 2565,
+    "spritenum": 550,
+    "fling": {
+      "basePower": 80
+    },
+    "megaStone": {
+      "Skarmory": "Skarmory-Mega"
+    },
+    "itemUser": [
+      "Skarmory"
+    ]
+  },
+  "skyplate": {
+    "id": "skyplate",
+    "name": "Sky Plate",
+    "num": 306,
+    "spritenum": 450,
+    "fling": {
+      "basePower": 90
+    },
+    "onPlate": "Flying",
+    "forcedForme": "Arceus-Flying",
+    "isNonstandard": "Past"
+  },
+  "slowbronite": {
+    "id": "slowbronite",
+    "name": "Slowbronite",
+    "num": 760,
+    "spritenum": 620,
+    "fling": {
+      "basePower": 80
+    },
+    "megaStone": {
+      "Slowbro": "Slowbro-Mega"
+    },
+    "itemUser": [
+      "Slowbro"
+    ]
+  },
+  "smoothrock": {
+    "id": "smoothrock",
+    "name": "Smooth Rock",
+    "num": 283,
+    "spritenum": 453,
+    "fling": {
+      "basePower": 10
+    },
+    "isNonstandard": "Past"
+  },
+  "snowball": {
+    "id": "snowball",
+    "name": "Snowball",
+    "num": 649,
+    "spritenum": 606,
+    "fling": {
+      "basePower": 30
+    },
+    "isNonstandard": "Past"
+  },
+  "souldew": {
+    "id": "souldew",
+    "name": "Soul Dew",
+    "num": 225,
+    "spritenum": 459,
+    "fling": {
+      "basePower": 30
+    },
+    "itemUser": [
+      "Latios",
+      "Latias"
+    ],
+    "isNonstandard": "Past"
+  },
+  "spelltag": {
+    "id": "spelltag",
+    "name": "Spell Tag",
+    "num": 247,
+    "spritenum": 461,
+    "fling": {
+      "basePower": 30
+    }
+  },
+  "splashplate": {
+    "id": "splashplate",
+    "name": "Splash Plate",
+    "num": 299,
+    "spritenum": 463,
+    "fling": {
+      "basePower": 90
+    },
+    "onPlate": "Water",
+    "forcedForme": "Arceus-Water",
+    "isNonstandard": "Past"
+  },
+  "spookyplate": {
+    "id": "spookyplate",
+    "name": "Spooky Plate",
+    "num": 310,
+    "spritenum": 464,
+    "fling": {
+      "basePower": 90
+    },
+    "onPlate": "Ghost",
+    "forcedForme": "Arceus-Ghost",
+    "isNonstandard": "Past"
+  },
+  "sportball": {
+    "id": "sportball",
+    "name": "Sport Ball",
+    "num": 499,
+    "spritenum": 465,
+    "isPokeball": true,
+    "isNonstandard": "Past"
+  },
+  "starfberry": {
+    "id": "starfberry",
+    "name": "Starf Berry",
+    "num": 207,
+    "spritenum": 472,
+    "fling": {
+      "basePower": 10
+    },
+    "naturalGift": {
+      "basePower": 100,
+      "type": "Psychic"
+    },
+    "isBerry": true,
+    "isNonstandard": "Past"
+  },
+  "starminite": {
+    "id": "starminite",
+    "name": "Starminite",
+    "num": 2561,
+    "spritenum": 546,
+    "fling": {
+      "basePower": 80
+    },
+    "megaStone": {
+      "Starmie": "Starmie-Mega"
+    },
+    "itemUser": [
+      "Starmie"
+    ]
+  },
+  "starsweet": {
+    "id": "starsweet",
+    "name": "Star Sweet",
+    "num": 1114,
+    "spritenum": 709,
+    "fling": {
+      "basePower": 10
+    },
+    "isNonstandard": "Past"
+  },
+  "steelixite": {
+    "id": "steelixite",
+    "name": "Steelixite",
+    "num": 761,
+    "spritenum": 621,
+    "fling": {
+      "basePower": 80
+    },
+    "megaStone": {
+      "Steelix": "Steelix-Mega"
+    },
+    "itemUser": [
+      "Steelix"
+    ]
+  },
+  "stickybarb": {
+    "id": "stickybarb",
+    "name": "Sticky Barb",
+    "num": 288,
+    "spritenum": 476,
+    "fling": {
+      "basePower": 80
+    },
+    "isNonstandard": "Past"
+  },
+  "stoneplate": {
+    "id": "stoneplate",
+    "name": "Stone Plate",
+    "num": 309,
+    "spritenum": 477,
+    "fling": {
+      "basePower": 90
+    },
+    "onPlate": "Rock",
+    "forcedForme": "Arceus-Rock",
+    "isNonstandard": "Past"
+  },
+  "strangeball": {
+    "id": "strangeball",
+    "name": "Strange Ball",
+    "num": 1785,
+    "spritenum": 308,
+    "isPokeball": true,
+    "isNonstandard": "Past"
+  },
+  "strawberrysweet": {
+    "id": "strawberrysweet",
+    "name": "Strawberry Sweet",
+    "num": 1109,
+    "spritenum": 704,
+    "fling": {
+      "basePower": 10
+    },
+    "isNonstandard": "Past"
+  },
+  "sunstone": {
+    "id": "sunstone",
+    "name": "Sun Stone",
+    "num": 80,
+    "spritenum": 480,
+    "fling": {
+      "basePower": 30
+    },
+    "isNonstandard": "Past"
+  },
+  "sweetapple": {
+    "id": "sweetapple",
+    "name": "Sweet Apple",
+    "num": 1116,
+    "spritenum": 711,
+    "fling": {
+      "basePower": 30
+    },
+    "isNonstandard": "Past"
+  },
+  "syrupyapple": {
+    "id": "syrupyapple",
+    "name": "Syrupy Apple",
+    "num": 2402,
+    "spritenum": 755,
+    "fling": {
+      "basePower": 30
+    },
+    "isNonstandard": "Past"
+  },
+  "tamatoberry": {
+    "id": "tamatoberry",
+    "name": "Tamato Berry",
+    "num": 174,
+    "spritenum": 486,
+    "fling": {
+      "basePower": 10
+    },
+    "naturalGift": {
+      "basePower": 90,
+      "type": "Psychic"
+    },
+    "isBerry": true,
+    "isNonstandard": "Past"
+  },
+  "tartapple": {
+    "id": "tartapple",
+    "name": "Tart Apple",
+    "num": 1117,
+    "spritenum": 712,
+    "fling": {
+      "basePower": 30
+    },
+    "isNonstandard": "Past"
+  },
+  "terrainextender": {
+    "id": "terrainextender",
+    "name": "Terrain Extender",
+    "num": 879,
+    "spritenum": 662,
+    "fling": {
+      "basePower": 60
+    },
+    "isNonstandard": "Past"
+  },
+  "throatspray": {
+    "id": "throatspray",
+    "name": "Throat Spray",
+    "num": 1118,
+    "spritenum": 713,
+    "fling": {
+      "basePower": 30
+    },
+    "isNonstandard": "Past"
+  },
+  "thunderstone": {
+    "id": "thunderstone",
+    "name": "Thunder Stone",
+    "num": 83,
+    "spritenum": 492,
+    "fling": {
+      "basePower": 30
+    },
+    "isNonstandard": "Past"
+  },
+  "timerball": {
+    "id": "timerball",
+    "name": "Timer Ball",
+    "num": 10,
+    "spritenum": 494,
+    "isPokeball": true,
+    "isNonstandard": "Past"
+  },
+  "toxicorb": {
+    "id": "toxicorb",
+    "name": "Toxic Orb",
+    "num": 272,
+    "spritenum": 515,
+    "fling": {
+      "basePower": 30,
+      "status": "tox"
+    },
+    "isNonstandard": "Past"
+  },
+  "toxicplate": {
+    "id": "toxicplate",
+    "name": "Toxic Plate",
+    "num": 304,
+    "spritenum": 516,
+    "fling": {
+      "basePower": 90
+    },
+    "onPlate": "Poison",
+    "forcedForme": "Arceus-Poison",
+    "isNonstandard": "Past"
+  },
+  "tyranitarite": {
+    "id": "tyranitarite",
+    "name": "Tyranitarite",
+    "num": 669,
+    "spritenum": 607,
+    "fling": {
+      "basePower": 80
+    },
+    "megaStone": {
+      "Tyranitar": "Tyranitar-Mega"
+    },
+    "itemUser": [
+      "Tyranitar"
+    ]
+  },
+  "ultraball": {
+    "id": "ultraball",
+    "name": "Ultra Ball",
+    "num": 2,
+    "spritenum": 521,
+    "isPokeball": true,
+    "isNonstandard": "Past"
+  },
+  "unremarkableteacup": {
+    "id": "unremarkableteacup",
+    "name": "Unremarkable Teacup",
+    "num": 2403,
+    "spritenum": 756,
+    "fling": {
+      "basePower": 80
+    },
+    "isNonstandard": "Past"
+  },
+  "upgrade": {
+    "id": "upgrade",
+    "name": "Up-Grade",
+    "num": 252,
+    "spritenum": 523,
+    "fling": {
+      "basePower": 30
+    },
+    "isNonstandard": "Past"
+  },
+  "utilityumbrella": {
+    "id": "utilityumbrella",
+    "name": "Utility Umbrella",
+    "num": 1123,
+    "spritenum": 718,
+    "fling": {
+      "basePower": 60
+    },
+    "isNonstandard": "Past"
+  },
+  "venusaurite": {
+    "id": "venusaurite",
+    "name": "Venusaurite",
+    "num": 659,
+    "spritenum": 608,
+    "fling": {
+      "basePower": 80
+    },
+    "megaStone": {
+      "Venusaur": "Venusaur-Mega"
+    },
+    "itemUser": [
+      "Venusaur"
+    ]
+  },
+  "victreebelite": {
+    "id": "victreebelite",
+    "name": "Victreebelite",
+    "num": 2560,
+    "spritenum": 545,
+    "fling": {
+      "basePower": 80
+    },
+    "megaStone": {
+      "Victreebel": "Victreebel-Mega"
+    },
+    "itemUser": [
+      "Victreebel"
+    ]
+  },
+  "waterstone": {
+    "id": "waterstone",
+    "name": "Water Stone",
+    "num": 84,
+    "spritenum": 529,
+    "fling": {
+      "basePower": 30
+    },
+    "isNonstandard": "Past"
+  },
+  "weaknesspolicy": {
+    "id": "weaknesspolicy",
+    "name": "Weakness Policy",
+    "num": 639,
+    "spritenum": 609,
+    "fling": {
+      "basePower": 80
+    },
+    "isNonstandard": "Past"
+  },
+  "wellspringmask": {
+    "id": "wellspringmask",
+    "name": "Wellspring Mask",
+    "num": 2407,
+    "spritenum": 759,
+    "fling": {
+      "basePower": 60
+    },
+    "forcedForme": "Ogerpon-Wellspring",
+    "itemUser": [
+      "Ogerpon-Wellspring"
+    ],
+    "isNonstandard": "Past"
+  },
+  "whiteherb": {
+    "id": "whiteherb",
+    "name": "White Herb",
+    "num": 214,
+    "spritenum": 535,
+    "fling": {
+      "basePower": 10
+    }
+  },
+  "widelens": {
+    "id": "widelens",
+    "name": "Wide Lens",
+    "num": 265,
+    "spritenum": 537,
+    "fling": {
+      "basePower": 10
+    },
+    "isNonstandard": "Past"
+  },
+  "wikiberry": {
+    "id": "wikiberry",
+    "name": "Wiki Berry",
+    "num": 160,
+    "spritenum": 538,
+    "fling": {
+      "basePower": 10
+    },
+    "naturalGift": {
+      "basePower": 80,
+      "type": "Rock"
+    },
+    "isBerry": true,
+    "isNonstandard": "Past"
+  },
+  "wiseglasses": {
+    "id": "wiseglasses",
+    "name": "Wise Glasses",
+    "num": 267,
+    "spritenum": 539,
+    "fling": {
+      "basePower": 10
+    },
+    "isNonstandard": "Past"
+  },
+  "zapplate": {
+    "id": "zapplate",
+    "name": "Zap Plate",
+    "num": 300,
+    "spritenum": 572,
+    "fling": {
+      "basePower": 90
+    },
+    "onPlate": "Electric",
+    "forcedForme": "Arceus-Electric",
+    "isNonstandard": "Past"
+  },
+  "zoomlens": {
+    "id": "zoomlens",
+    "name": "Zoom Lens",
+    "num": 276,
+    "spritenum": 574,
+    "fling": {
+      "basePower": 10
+    },
+    "isNonstandard": "Past"
+  },
+  "absolitez": {
+    "id": "absolitez",
+    "name": "Absolite Z",
+    "num": 2638,
+    "spritenum": 499,
+    "fling": {
+      "basePower": 80
+    },
+    "megaStone": {
+      "Absol": "Absol-Mega-Z"
+    },
+    "itemUser": [
+      "Absol"
+    ],
+    "isNonstandard": "Future"
+  },
+  "aloraichiumz": {
+    "id": "aloraichiumz",
+    "name": "Aloraichium Z",
+    "num": 803,
+    "spritenum": 655,
+    "zMove": "Stoked Sparksurfer",
+    "zMoveFrom": "Thunderbolt",
+    "itemUser": [
+      "Raichu-Alola"
+    ],
+    "isNonstandard": "Past"
+  },
+  "armorfossil": {
+    "id": "armorfossil",
+    "name": "Armor Fossil",
+    "num": 104,
+    "spritenum": 12,
+    "fling": {
+      "basePower": 100
+    },
+    "isNonstandard": "Past"
+  },
+  "aspearberry": {
+    "id": "aspearberry",
+    "name": "Aspear Berry",
+    "num": 153,
+    "spritenum": 13,
+    "fling": {
+      "basePower": 10
+    },
+    "naturalGift": {
+      "basePower": 80,
+      "type": "Ice"
+    },
+    "isBerry": true
+  },
+  "babiriberry": {
+    "id": "babiriberry",
+    "name": "Babiri Berry",
+    "num": 199,
+    "spritenum": 17,
+    "fling": {
+      "basePower": 10
+    },
+    "naturalGift": {
+      "basePower": 80,
+      "type": "Steel"
+    },
+    "isBerry": true
+  },
+  "barbaracite": {
+    "id": "barbaracite",
+    "name": "Barbaracite",
+    "num": 2581,
+    "spritenum": 564,
+    "fling": {
+      "basePower": 80
+    },
+    "megaStone": {
+      "Barbaracle": "Barbaracle-Mega"
+    },
+    "itemUser": [
+      "Barbaracle"
+    ],
+    "isNonstandard": "Future"
+  },
+  "baxcalibrite": {
+    "id": "baxcalibrite",
+    "name": "Baxcalibrite",
+    "num": 2648,
+    "spritenum": 514,
+    "fling": {
+      "basePower": 80
+    },
+    "megaStone": {
+      "Baxcalibur": "Baxcalibur-Mega"
+    },
+    "itemUser": [
+      "Baxcalibur"
+    ],
+    "isNonstandard": "Future"
+  },
+  "belueberry": {
+    "id": "belueberry",
+    "name": "Belue Berry",
+    "num": 183,
+    "spritenum": 21,
+    "fling": {
+      "basePower": 10
+    },
+    "naturalGift": {
+      "basePower": 100,
+      "type": "Electric"
+    },
+    "isBerry": true,
+    "isNonstandard": "Past"
+  },
+  "berryjuice": {
+    "id": "berryjuice",
+    "name": "Berry Juice",
+    "num": 43,
+    "spritenum": 22,
+    "fling": {
+      "basePower": 30
+    },
+    "isNonstandard": "Past"
+  },
+  "blackbelt": {
+    "id": "blackbelt",
+    "name": "Black Belt",
+    "num": 241,
+    "spritenum": 32,
+    "fling": {
+      "basePower": 30
+    }
+  },
+  "blackglasses": {
+    "id": "blackglasses",
+    "name": "Black Glasses",
+    "num": 240,
+    "spritenum": 35,
+    "fling": {
+      "basePower": 30
+    }
+  },
+  "blazikenite": {
+    "id": "blazikenite",
+    "name": "Blazikenite",
+    "num": 664,
+    "spritenum": 584,
+    "fling": {
+      "basePower": 80
+    },
+    "megaStone": {
+      "Blaziken": "Blaziken-Mega"
+    },
+    "itemUser": [
+      "Blaziken"
+    ],
+    "isNonstandard": "Past"
+  },
+  "blueorb": {
+    "id": "blueorb",
+    "name": "Blue Orb",
+    "num": 535,
+    "spritenum": 41,
+    "itemUser": [
+      "Kyogre"
+    ],
+    "isPrimalOrb": true,
+    "isNonstandard": "Past"
+  },
+  "blukberry": {
+    "id": "blukberry",
+    "name": "Bluk Berry",
+    "num": 165,
+    "spritenum": 44,
+    "fling": {
+      "basePower": 10
+    },
+    "naturalGift": {
+      "basePower": 90,
+      "type": "Fire"
+    },
+    "isBerry": true,
+    "isNonstandard": "Past"
+  },
+  "brightpowder": {
+    "id": "brightpowder",
+    "name": "Bright Powder",
+    "num": 213,
+    "spritenum": 51,
+    "fling": {
+      "basePower": 10
+    }
+  },
+  "buggem": {
+    "id": "buggem",
+    "name": "Bug Gem",
+    "num": 558,
+    "spritenum": 53,
+    "isGem": true,
+    "isNonstandard": "Past"
+  },
+  "buginiumz": {
+    "id": "buginiumz",
+    "name": "Buginium Z",
+    "num": 787,
+    "spritenum": 642,
+    "onPlate": "Bug",
+    "forcedForme": "Arceus-Bug",
+    "zMove": true,
+    "zMoveType": "Bug",
+    "isNonstandard": "Past"
+  },
+  "bugmemory": {
+    "id": "bugmemory",
+    "name": "Bug Memory",
+    "num": 909,
+    "spritenum": 673,
+    "fling": {
+      "basePower": 50
+    },
+    "onMemory": "Bug",
+    "forcedForme": "Silvally-Bug",
+    "itemUser": [
+      "Silvally-Bug"
+    ],
+    "isNonstandard": "Past"
+  },
+  "burndrive": {
+    "id": "burndrive",
+    "name": "Burn Drive",
+    "num": 118,
+    "spritenum": 54,
+    "fling": {
+      "basePower": 70
+    },
+    "onDrive": "Fire",
+    "forcedForme": "Genesect-Burn",
+    "itemUser": [
+      "Genesect-Burn"
+    ],
+    "isNonstandard": "Past"
+  },
+  "charcoal": {
+    "id": "charcoal",
+    "name": "Charcoal",
+    "num": 249,
+    "spritenum": 61,
+    "fling": {
+      "basePower": 30
+    }
+  },
+  "chartiberry": {
+    "id": "chartiberry",
+    "name": "Charti Berry",
+    "num": 195,
+    "spritenum": 62,
+    "fling": {
+      "basePower": 10
+    },
+    "naturalGift": {
+      "basePower": 80,
+      "type": "Rock"
+    },
+    "isBerry": true
+  },
+  "cheriberry": {
+    "id": "cheriberry",
+    "name": "Cheri Berry",
+    "num": 149,
+    "spritenum": 63,
+    "fling": {
+      "basePower": 10
+    },
+    "naturalGift": {
+      "basePower": 80,
+      "type": "Fire"
+    },
+    "isBerry": true
+  },
+  "cherishball": {
+    "id": "cherishball",
+    "name": "Cherish Ball",
+    "num": 16,
+    "spritenum": 64,
+    "isPokeball": true,
+    "isNonstandard": "Unobtainable"
+  },
+  "chestoberry": {
+    "id": "chestoberry",
+    "name": "Chesto Berry",
+    "num": 150,
+    "spritenum": 65,
+    "fling": {
+      "basePower": 10
+    },
+    "naturalGift": {
+      "basePower": 80,
+      "type": "Water"
+    },
+    "isBerry": true
+  },
+  "chilanberry": {
+    "id": "chilanberry",
+    "name": "Chilan Berry",
+    "num": 200,
+    "spritenum": 66,
+    "fling": {
+      "basePower": 10
+    },
+    "naturalGift": {
+      "basePower": 80,
+      "type": "Normal"
+    },
+    "isBerry": true
+  },
+  "chilldrive": {
+    "id": "chilldrive",
+    "name": "Chill Drive",
+    "num": 119,
+    "spritenum": 67,
+    "fling": {
+      "basePower": 70
+    },
+    "onDrive": "Ice",
+    "forcedForme": "Genesect-Chill",
+    "itemUser": [
+      "Genesect-Chill"
+    ],
+    "isNonstandard": "Past"
+  },
+  "choicescarf": {
+    "id": "choicescarf",
+    "name": "Choice Scarf",
+    "num": 287,
+    "spritenum": 69,
+    "fling": {
+      "basePower": 10
+    },
+    "isChoice": true
+  },
+  "chopleberry": {
+    "id": "chopleberry",
+    "name": "Chople Berry",
+    "num": 189,
+    "spritenum": 71,
+    "fling": {
+      "basePower": 10
+    },
+    "naturalGift": {
+      "basePower": 80,
+      "type": "Fighting"
+    },
+    "isBerry": true
+  },
+  "clawfossil": {
+    "id": "clawfossil",
+    "name": "Claw Fossil",
+    "num": 100,
+    "spritenum": 72,
+    "fling": {
+      "basePower": 100
+    },
+    "isNonstandard": "Past"
+  },
+  "cobaberry": {
+    "id": "cobaberry",
+    "name": "Coba Berry",
+    "num": 192,
+    "spritenum": 76,
+    "fling": {
+      "basePower": 10
+    },
+    "naturalGift": {
+      "basePower": 80,
+      "type": "Flying"
+    },
+    "isBerry": true
+  },
+  "colburberry": {
+    "id": "colburberry",
+    "name": "Colbur Berry",
+    "num": 198,
+    "spritenum": 78,
+    "fling": {
+      "basePower": 10
+    },
+    "naturalGift": {
+      "basePower": 80,
+      "type": "Dark"
+    },
+    "isBerry": true
+  },
+  "cornnberry": {
+    "id": "cornnberry",
+    "name": "Cornn Berry",
+    "num": 175,
+    "spritenum": 81,
+    "fling": {
+      "basePower": 10
+    },
+    "naturalGift": {
+      "basePower": 90,
+      "type": "Bug"
+    },
+    "isBerry": true,
+    "isNonstandard": "Past"
+  },
+  "coverfossil": {
+    "id": "coverfossil",
+    "name": "Cover Fossil",
+    "num": 572,
+    "spritenum": 85,
+    "fling": {
+      "basePower": 100
+    },
+    "isNonstandard": "Past"
+  },
+  "darkgem": {
+    "id": "darkgem",
+    "name": "Dark Gem",
+    "num": 562,
+    "spritenum": 89,
+    "isGem": true,
+    "isNonstandard": "Past"
+  },
+  "darkiniumz": {
+    "id": "darkiniumz",
+    "name": "Darkinium Z",
+    "num": 791,
+    "spritenum": 646,
+    "onPlate": "Dark",
+    "forcedForme": "Arceus-Dark",
+    "zMove": true,
+    "zMoveType": "Dark",
+    "isNonstandard": "Past"
+  },
+  "darkmemory": {
+    "id": "darkmemory",
+    "name": "Dark Memory",
+    "num": 919,
+    "spritenum": 683,
+    "fling": {
+      "basePower": 50
+    },
+    "onMemory": "Dark",
+    "forcedForme": "Silvally-Dark",
+    "itemUser": [
+      "Silvally-Dark"
+    ],
+    "isNonstandard": "Past"
+  },
+  "decidiumz": {
+    "id": "decidiumz",
+    "name": "Decidium Z",
+    "num": 798,
+    "spritenum": 650,
+    "zMove": "Sinister Arrow Raid",
+    "zMoveFrom": "Spirit Shackle",
+    "itemUser": [
+      "Decidueye"
+    ],
+    "isNonstandard": "Past"
+  },
+  "deepseascale": {
+    "id": "deepseascale",
+    "name": "Deep Sea Scale",
+    "num": 227,
+    "spritenum": 93,
+    "fling": {
+      "basePower": 30
+    },
+    "itemUser": [
+      "Clamperl"
+    ],
+    "isNonstandard": "Past"
+  },
+  "deepseatooth": {
+    "id": "deepseatooth",
+    "name": "Deep Sea Tooth",
+    "num": 226,
+    "spritenum": 94,
+    "fling": {
+      "basePower": 90
+    },
+    "itemUser": [
+      "Clamperl"
+    ],
+    "isNonstandard": "Past"
+  },
+  "diancite": {
+    "id": "diancite",
+    "name": "Diancite",
+    "num": 764,
+    "spritenum": 624,
+    "fling": {
+      "basePower": 80
+    },
+    "megaStone": {
+      "Diancie": "Diancie-Mega"
+    },
+    "itemUser": [
+      "Diancie"
+    ],
+    "isNonstandard": "Past"
+  },
+  "domefossil": {
+    "id": "domefossil",
+    "name": "Dome Fossil",
+    "num": 102,
+    "spritenum": 102,
+    "fling": {
+      "basePower": 100
+    },
+    "isNonstandard": "Past"
+  },
+  "dousedrive": {
+    "id": "dousedrive",
+    "name": "Douse Drive",
+    "num": 116,
+    "spritenum": 103,
+    "fling": {
+      "basePower": 70
+    },
+    "onDrive": "Water",
+    "forcedForme": "Genesect-Douse",
+    "itemUser": [
+      "Genesect-Douse"
+    ],
+    "isNonstandard": "Past"
+  },
+  "dragonfang": {
+    "id": "dragonfang",
+    "name": "Dragon Fang",
+    "num": 250,
+    "spritenum": 106,
+    "fling": {
+      "basePower": 70
+    }
+  },
+  "dragongem": {
+    "id": "dragongem",
+    "name": "Dragon Gem",
+    "num": 561,
+    "spritenum": 107,
+    "isGem": true,
+    "isNonstandard": "Past"
+  },
+  "dragoniumz": {
+    "id": "dragoniumz",
+    "name": "Dragonium Z",
+    "num": 790,
+    "spritenum": 645,
+    "onPlate": "Dragon",
+    "forcedForme": "Arceus-Dragon",
+    "zMove": true,
+    "zMoveType": "Dragon",
+    "isNonstandard": "Past"
+  },
+  "dragonmemory": {
+    "id": "dragonmemory",
+    "name": "Dragon Memory",
+    "num": 918,
+    "spritenum": 682,
+    "fling": {
+      "basePower": 50
+    },
+    "onMemory": "Dragon",
+    "forcedForme": "Silvally-Dragon",
+    "itemUser": [
+      "Silvally-Dragon"
+    ],
+    "isNonstandard": "Past"
+  },
+  "durinberry": {
+    "id": "durinberry",
+    "name": "Durin Berry",
+    "num": 182,
+    "spritenum": 114,
+    "fling": {
+      "basePower": 10
+    },
+    "naturalGift": {
+      "basePower": 100,
+      "type": "Water"
+    },
+    "isBerry": true,
+    "isNonstandard": "Past"
+  },
+  "eeviumz": {
+    "id": "eeviumz",
+    "name": "Eevium Z",
+    "num": 805,
+    "spritenum": 657,
+    "zMove": "Extreme Evoboost",
+    "zMoveFrom": "Last Resort",
+    "itemUser": [
+      "Eevee"
+    ],
+    "isNonstandard": "Past"
+  },
+  "electricgem": {
+    "id": "electricgem",
+    "name": "Electric Gem",
+    "num": 550,
+    "spritenum": 120,
+    "isGem": true,
+    "isNonstandard": "Past"
+  },
+  "electricmemory": {
+    "id": "electricmemory",
+    "name": "Electric Memory",
+    "num": 915,
+    "spritenum": 679,
+    "fling": {
+      "basePower": 50
+    },
+    "onMemory": "Electric",
+    "forcedForme": "Silvally-Electric",
+    "itemUser": [
+      "Silvally-Electric"
+    ],
+    "isNonstandard": "Past"
+  },
+  "electriumz": {
+    "id": "electriumz",
+    "name": "Electrium Z",
+    "num": 779,
+    "spritenum": 634,
+    "onPlate": "Electric",
+    "forcedForme": "Arceus-Electric",
+    "zMove": true,
+    "zMoveType": "Electric",
+    "isNonstandard": "Past"
+  },
+  "fairiumz": {
+    "id": "fairiumz",
+    "name": "Fairium Z",
+    "num": 793,
+    "spritenum": 648,
+    "onPlate": "Fairy",
+    "forcedForme": "Arceus-Fairy",
+    "zMove": true,
+    "zMoveType": "Fairy",
+    "isNonstandard": "Past"
+  },
+  "fairyfeather": {
+    "id": "fairyfeather",
+    "name": "Fairy Feather",
+    "num": 2401,
+    "spritenum": 754,
+    "fling": {
+      "basePower": 10
+    }
+  },
+  "fairygem": {
+    "id": "fairygem",
+    "name": "Fairy Gem",
+    "num": 715,
+    "spritenum": 611,
+    "isGem": true,
+    "isNonstandard": "Past"
+  },
+  "fairymemory": {
+    "id": "fairymemory",
+    "name": "Fairy Memory",
+    "num": 920,
+    "spritenum": 684,
+    "fling": {
+      "basePower": 50
+    },
+    "onMemory": "Fairy",
+    "forcedForme": "Silvally-Fairy",
+    "itemUser": [
+      "Silvally-Fairy"
+    ],
+    "isNonstandard": "Past"
+  },
+  "fightinggem": {
+    "id": "fightinggem",
+    "name": "Fighting Gem",
+    "num": 553,
+    "spritenum": 139,
+    "isGem": true,
+    "isNonstandard": "Past"
+  },
+  "fightingmemory": {
+    "id": "fightingmemory",
+    "name": "Fighting Memory",
+    "num": 904,
+    "spritenum": 668,
+    "fling": {
+      "basePower": 50
+    },
+    "onMemory": "Fighting",
+    "forcedForme": "Silvally-Fighting",
+    "itemUser": [
+      "Silvally-Fighting"
+    ],
+    "isNonstandard": "Past"
+  },
+  "fightiniumz": {
+    "id": "fightiniumz",
+    "name": "Fightinium Z",
+    "num": 782,
+    "spritenum": 637,
+    "onPlate": "Fighting",
+    "forcedForme": "Arceus-Fighting",
+    "zMove": true,
+    "zMoveType": "Fighting",
+    "isNonstandard": "Past"
+  },
+  "firegem": {
+    "id": "firegem",
+    "name": "Fire Gem",
+    "num": 548,
+    "spritenum": 141,
+    "isGem": true,
+    "isNonstandard": "Past"
+  },
+  "firememory": {
+    "id": "firememory",
+    "name": "Fire Memory",
+    "num": 912,
+    "spritenum": 676,
+    "fling": {
+      "basePower": 50
+    },
+    "onMemory": "Fire",
+    "forcedForme": "Silvally-Fire",
+    "itemUser": [
+      "Silvally-Fire"
+    ],
+    "isNonstandard": "Past"
+  },
+  "firiumz": {
+    "id": "firiumz",
+    "name": "Firium Z",
+    "num": 777,
+    "spritenum": 632,
+    "onPlate": "Fire",
+    "forcedForme": "Arceus-Fire",
+    "zMove": true,
+    "zMoveType": "Fire",
+    "isNonstandard": "Past"
+  },
+  "flyinggem": {
+    "id": "flyinggem",
+    "name": "Flying Gem",
+    "num": 556,
+    "spritenum": 149,
+    "isGem": true,
+    "isNonstandard": "Past"
+  },
+  "flyingmemory": {
+    "id": "flyingmemory",
+    "name": "Flying Memory",
+    "num": 905,
+    "spritenum": 669,
+    "fling": {
+      "basePower": 50
+    },
+    "onMemory": "Flying",
+    "forcedForme": "Silvally-Flying",
+    "itemUser": [
+      "Silvally-Flying"
+    ],
+    "isNonstandard": "Past"
+  },
+  "flyiniumz": {
+    "id": "flyiniumz",
+    "name": "Flyinium Z",
+    "num": 785,
+    "spritenum": 640,
+    "onPlate": "Flying",
+    "forcedForme": "Arceus-Flying",
+    "zMove": true,
+    "zMoveType": "Flying",
+    "isNonstandard": "Past"
+  },
+  "focusband": {
+    "id": "focusband",
+    "name": "Focus Band",
+    "num": 230,
+    "spritenum": 150,
+    "fling": {
+      "basePower": 10
+    }
+  },
+  "focussash": {
+    "id": "focussash",
+    "name": "Focus Sash",
+    "num": 275,
+    "spritenum": 151,
+    "fling": {
+      "basePower": 10
+    }
+  },
+  "fossilizedbird": {
+    "id": "fossilizedbird",
+    "name": "Fossilized Bird",
+    "num": 1105,
+    "spritenum": 700,
+    "fling": {
+      "basePower": 100
+    },
+    "isNonstandard": "Past"
+  },
+  "fossilizeddino": {
+    "id": "fossilizeddino",
+    "name": "Fossilized Dino",
+    "num": 1108,
+    "spritenum": 703,
+    "fling": {
+      "basePower": 100
+    },
+    "isNonstandard": "Past"
+  },
+  "fossilizeddrake": {
+    "id": "fossilizeddrake",
+    "name": "Fossilized Drake",
+    "num": 1107,
+    "spritenum": 702,
+    "fling": {
+      "basePower": 100
+    },
+    "isNonstandard": "Past"
+  },
+  "fossilizedfish": {
+    "id": "fossilizedfish",
+    "name": "Fossilized Fish",
+    "num": 1106,
+    "spritenum": 701,
+    "fling": {
+      "basePower": 100
+    },
+    "isNonstandard": "Past"
+  },
+  "fullincense": {
+    "id": "fullincense",
+    "name": "Full Incense",
+    "num": 316,
+    "spritenum": 155,
+    "fling": {
+      "basePower": 10
+    },
+    "isNonstandard": "Past"
+  },
+  "garchompitez": {
+    "id": "garchompitez",
+    "name": "Garchompite Z",
+    "num": 2640,
+    "spritenum": 501,
+    "fling": {
+      "basePower": 80
+    },
+    "megaStone": {
+      "Garchomp": "Garchomp-Mega-Z"
+    },
+    "itemUser": [
+      "Garchomp"
+    ],
+    "isNonstandard": "Future"
+  },
+  "ghostgem": {
+    "id": "ghostgem",
+    "name": "Ghost Gem",
+    "num": 560,
+    "spritenum": 161,
+    "isGem": true,
+    "isNonstandard": "Past"
+  },
+  "ghostiumz": {
+    "id": "ghostiumz",
+    "name": "Ghostium Z",
+    "num": 789,
+    "spritenum": 644,
+    "onPlate": "Ghost",
+    "forcedForme": "Arceus-Ghost",
+    "zMove": true,
+    "zMoveType": "Ghost",
+    "isNonstandard": "Past"
+  },
+  "ghostmemory": {
+    "id": "ghostmemory",
+    "name": "Ghost Memory",
+    "num": 910,
+    "spritenum": 674,
+    "fling": {
+      "basePower": 50
+    },
+    "onMemory": "Ghost",
+    "forcedForme": "Silvally-Ghost",
+    "itemUser": [
+      "Silvally-Ghost"
+    ],
+    "isNonstandard": "Past"
+  },
+  "grassgem": {
+    "id": "grassgem",
+    "name": "Grass Gem",
+    "num": 551,
+    "spritenum": 172,
+    "isGem": true,
+    "isNonstandard": "Past"
+  },
+  "grassiumz": {
+    "id": "grassiumz",
+    "name": "Grassium Z",
+    "num": 780,
+    "spritenum": 635,
+    "onPlate": "Grass",
+    "forcedForme": "Arceus-Grass",
+    "zMove": true,
+    "zMoveType": "Grass",
+    "isNonstandard": "Past"
+  },
+  "grassmemory": {
+    "id": "grassmemory",
+    "name": "Grass Memory",
+    "num": 914,
+    "spritenum": 678,
+    "fling": {
+      "basePower": 50
+    },
+    "onMemory": "Grass",
+    "forcedForme": "Silvally-Grass",
+    "itemUser": [
+      "Silvally-Grass"
+    ],
+    "isNonstandard": "Past"
+  },
+  "groundgem": {
+    "id": "groundgem",
+    "name": "Ground Gem",
+    "num": 555,
+    "spritenum": 182,
+    "isGem": true,
+    "isNonstandard": "Past"
+  },
+  "groundiumz": {
+    "id": "groundiumz",
+    "name": "Groundium Z",
+    "num": 784,
+    "spritenum": 639,
+    "onPlate": "Ground",
+    "forcedForme": "Arceus-Ground",
+    "zMove": true,
+    "zMoveType": "Ground",
+    "isNonstandard": "Past"
+  },
+  "groundmemory": {
+    "id": "groundmemory",
+    "name": "Ground Memory",
+    "num": 907,
+    "spritenum": 671,
+    "fling": {
+      "basePower": 50
+    },
+    "onMemory": "Ground",
+    "forcedForme": "Silvally-Ground",
+    "itemUser": [
+      "Silvally-Ground"
+    ],
+    "isNonstandard": "Past"
+  },
+  "habanberry": {
+    "id": "habanberry",
+    "name": "Haban Berry",
+    "num": 197,
+    "spritenum": 185,
+    "fling": {
+      "basePower": 10
+    },
+    "naturalGift": {
+      "basePower": 80,
+      "type": "Dragon"
+    },
+    "isBerry": true
+  },
+  "hardstone": {
+    "id": "hardstone",
+    "name": "Hard Stone",
+    "num": 238,
+    "spritenum": 187,
+    "fling": {
+      "basePower": 100
+    }
+  },
+  "helixfossil": {
+    "id": "helixfossil",
+    "name": "Helix Fossil",
+    "num": 101,
+    "spritenum": 195,
+    "fling": {
+      "basePower": 100
+    },
+    "isNonstandard": "Past"
+  },
+  "icegem": {
+    "id": "icegem",
+    "name": "Ice Gem",
+    "num": 552,
+    "spritenum": 218,
+    "isGem": true,
+    "isNonstandard": "Past"
+  },
+  "icememory": {
+    "id": "icememory",
+    "name": "Ice Memory",
+    "num": 917,
+    "spritenum": 681,
+    "fling": {
+      "basePower": 50
+    },
+    "onMemory": "Ice",
+    "forcedForme": "Silvally-Ice",
+    "itemUser": [
+      "Silvally-Ice"
+    ],
+    "isNonstandard": "Past"
+  },
+  "iciumz": {
+    "id": "iciumz",
+    "name": "Icium Z",
+    "num": 781,
+    "spritenum": 636,
+    "onPlate": "Ice",
+    "forcedForme": "Arceus-Ice",
+    "zMove": true,
+    "zMoveType": "Ice",
+    "isNonstandard": "Past"
+  },
+  "inciniumz": {
+    "id": "inciniumz",
+    "name": "Incinium Z",
+    "num": 799,
+    "spritenum": 651,
+    "zMove": "Malicious Moonsault",
+    "zMoveFrom": "Darkest Lariat",
+    "itemUser": [
+      "Incineroar"
+    ],
+    "isNonstandard": "Past"
+  },
+  "jawfossil": {
+    "id": "jawfossil",
+    "name": "Jaw Fossil",
+    "num": 710,
+    "spritenum": 694,
+    "fling": {
+      "basePower": 100
+    },
+    "isNonstandard": "Past"
+  },
+  "kasibberry": {
+    "id": "kasibberry",
+    "name": "Kasib Berry",
+    "num": 196,
+    "spritenum": 233,
+    "fling": {
+      "basePower": 10
+    },
+    "naturalGift": {
+      "basePower": 80,
+      "type": "Ghost"
+    },
+    "isBerry": true
+  },
+  "kebiaberry": {
+    "id": "kebiaberry",
+    "name": "Kebia Berry",
+    "num": 190,
+    "spritenum": 234,
+    "fling": {
+      "basePower": 10
+    },
+    "naturalGift": {
+      "basePower": 80,
+      "type": "Poison"
+    },
+    "isBerry": true
+  },
+  "kingsrock": {
+    "id": "kingsrock",
+    "name": "King's Rock",
+    "num": 221,
+    "spritenum": 236,
+    "fling": {
+      "basePower": 30,
+      "volatileStatus": "flinch"
+    }
+  },
+  "kommoniumz": {
+    "id": "kommoniumz",
+    "name": "Kommonium Z",
+    "num": 926,
+    "spritenum": 690,
+    "zMove": "Clangorous Soulblaze",
+    "zMoveFrom": "Clanging Scales",
+    "itemUser": [
+      "Kommo-o",
+      "Kommo-o-Totem"
+    ],
+    "isNonstandard": "Past"
+  },
+  "latiasite": {
+    "id": "latiasite",
+    "name": "Latiasite",
+    "num": 684,
+    "spritenum": 629,
+    "fling": {
+      "basePower": 80
+    },
+    "megaStone": {
+      "Latias": "Latias-Mega"
+    },
+    "itemUser": [
+      "Latias"
+    ],
+    "isNonstandard": "Past"
+  },
+  "latiosite": {
+    "id": "latiosite",
+    "name": "Latiosite",
+    "num": 685,
+    "spritenum": 630,
+    "fling": {
+      "basePower": 80
+    },
+    "megaStone": {
+      "Latios": "Latios-Mega"
+    },
+    "itemUser": [
+      "Latios"
+    ],
+    "isNonstandard": "Past"
+  },
+  "laxincense": {
+    "id": "laxincense",
+    "name": "Lax Incense",
+    "num": 255,
+    "spritenum": 240,
+    "fling": {
+      "basePower": 10
+    },
+    "isNonstandard": "Past"
+  },
+  "leek": {
+    "id": "leek",
+    "name": "Leek",
+    "num": 259,
+    "spritenum": 475,
+    "fling": {
+      "basePower": 60
+    },
+    "itemUser": [
+      "Farfetch’d",
+      "Farfetch’d-Galar",
+      "Sirfetch’d"
+    ],
+    "isNonstandard": "Past"
+  },
+  "leftovers": {
+    "id": "leftovers",
+    "name": "Leftovers",
+    "num": 234,
+    "spritenum": 242,
+    "fling": {
+      "basePower": 10
+    }
+  },
+  "leppaberry": {
+    "id": "leppaberry",
+    "name": "Leppa Berry",
+    "num": 154,
+    "spritenum": 244,
+    "fling": {
+      "basePower": 10
+    },
+    "naturalGift": {
+      "basePower": 80,
+      "type": "Fighting"
+    },
+    "isBerry": true
+  },
+  "lightball": {
+    "id": "lightball",
+    "name": "Light Ball",
+    "num": 236,
+    "spritenum": 251,
+    "fling": {
+      "basePower": 30,
+      "status": "par"
+    },
+    "itemUser": [
+      "Pikachu",
+      "Pikachu-Cosplay",
+      "Pikachu-Rock-Star",
+      "Pikachu-Belle",
+      "Pikachu-Pop-Star",
+      "Pikachu-PhD",
+      "Pikachu-Libre",
+      "Pikachu-Original",
+      "Pikachu-Hoenn",
+      "Pikachu-Sinnoh",
+      "Pikachu-Unova",
+      "Pikachu-Kalos",
+      "Pikachu-Alola",
+      "Pikachu-Partner",
+      "Pikachu-Starter",
+      "Pikachu-World"
+    ]
+  },
+  "lucarionitez": {
+    "id": "lucarionitez",
+    "name": "Lucarionite Z",
+    "num": 2641,
+    "spritenum": 502,
+    "fling": {
+      "basePower": 80
+    },
+    "megaStone": {
+      "Lucario": "Lucario-Mega-Z"
+    },
+    "itemUser": [
+      "Lucario"
+    ],
+    "isNonstandard": "Future"
+  },
+  "luckypunch": {
+    "id": "luckypunch",
+    "name": "Lucky Punch",
+    "num": 256,
+    "spritenum": 261,
+    "fling": {
+      "basePower": 40
+    },
+    "itemUser": [
+      "Chansey"
+    ],
+    "isNonstandard": "Past"
+  },
+  "lumberry": {
+    "id": "lumberry",
+    "name": "Lum Berry",
+    "num": 157,
+    "spritenum": 262,
+    "fling": {
+      "basePower": 10
+    },
+    "naturalGift": {
+      "basePower": 80,
+      "type": "Flying"
+    },
+    "isBerry": true
+  },
+  "lunaliumz": {
+    "id": "lunaliumz",
+    "name": "Lunalium Z",
+    "num": 922,
+    "spritenum": 686,
+    "zMove": "Menacing Moonraze Maelstrom",
+    "zMoveFrom": "Moongeist Beam",
+    "itemUser": [
+      "Lunala",
+      "Necrozma-Dawn-Wings"
+    ],
+    "isNonstandard": "Past"
+  },
+  "lycaniumz": {
+    "id": "lycaniumz",
+    "name": "Lycanium Z",
+    "num": 925,
+    "spritenum": 689,
+    "zMove": "Splintered Stormshards",
+    "zMoveFrom": "Stone Edge",
+    "itemUser": [
+      "Lycanroc",
+      "Lycanroc-Midnight",
+      "Lycanroc-Dusk"
+    ],
+    "isNonstandard": "Past"
+  },
+  "machobrace": {
+    "id": "machobrace",
+    "name": "Macho Brace",
+    "num": 215,
+    "spritenum": 269,
+    "fling": {
+      "basePower": 60
+    },
+    "ignoreKlutz": true,
+    "isNonstandard": "Past"
+  },
+  "magearnite": {
+    "id": "magearnite",
+    "name": "Magearnite",
+    "num": 2646,
+    "spritenum": 509,
+    "fling": {
+      "basePower": 80
+    },
+    "megaStone": {
+      "Magearna": "Magearna-Mega",
+      "Magearna-Original": "Magearna-Original-Mega"
+    },
+    "itemUser": [
+      "Magearna",
+      "Magearna-Original"
+    ],
+    "isNonstandard": "Future"
+  },
+  "magnet": {
+    "id": "magnet",
+    "name": "Magnet",
+    "num": 242,
+    "spritenum": 273,
+    "fling": {
+      "basePower": 30
+    }
+  },
+  "magostberry": {
+    "id": "magostberry",
+    "name": "Magost Berry",
+    "num": 176,
+    "spritenum": 275,
+    "fling": {
+      "basePower": 10
+    },
+    "naturalGift": {
+      "basePower": 90,
+      "type": "Rock"
+    },
+    "isBerry": true,
+    "isNonstandard": "Past"
+  },
+  "mail": {
+    "id": "mail",
+    "name": "Mail",
+    "num": 137,
+    "spritenum": 403,
+    "isNonstandard": "Past"
+  },
+  "malamarite": {
+    "id": "malamarite",
+    "name": "Malamarite",
+    "num": 2580,
+    "spritenum": 563,
+    "fling": {
+      "basePower": 80
+    },
+    "megaStone": {
+      "Malamar": "Malamar-Mega"
+    },
+    "itemUser": [
+      "Malamar"
+    ],
+    "isNonstandard": "Future"
+  },
+  "marshadiumz": {
+    "id": "marshadiumz",
+    "name": "Marshadium Z",
+    "num": 802,
+    "spritenum": 654,
+    "zMove": "Soul-Stealing 7-Star Strike",
+    "zMoveFrom": "Spectral Thief",
+    "itemUser": [
+      "Marshadow"
+    ],
+    "isNonstandard": "Past"
+  },
+  "mawilite": {
+    "id": "mawilite",
+    "name": "Mawilite",
+    "num": 681,
+    "spritenum": 598,
+    "fling": {
+      "basePower": 80
+    },
+    "megaStone": {
+      "Mawile": "Mawile-Mega"
+    },
+    "itemUser": [
+      "Mawile"
+    ],
+    "isNonstandard": "Past"
+  },
+  "mentalherb": {
+    "id": "mentalherb",
+    "name": "Mental Herb",
+    "num": 219,
+    "spritenum": 285,
+    "fling": {
+      "basePower": 10
+    }
+  },
+  "metagrossite": {
+    "id": "metagrossite",
+    "name": "Metagrossite",
+    "num": 758,
+    "spritenum": 618,
+    "fling": {
+      "basePower": 80
+    },
+    "megaStone": {
+      "Metagross": "Metagross-Mega"
+    },
+    "itemUser": [
+      "Metagross"
+    ],
+    "isNonstandard": "Past"
+  },
+  "metalcoat": {
+    "id": "metalcoat",
+    "name": "Metal Coat",
+    "num": 233,
+    "spritenum": 286,
+    "fling": {
+      "basePower": 30
+    }
+  },
+  "metalpowder": {
+    "id": "metalpowder",
+    "name": "Metal Powder",
+    "num": 257,
+    "spritenum": 287,
+    "fling": {
+      "basePower": 10
+    },
+    "itemUser": [
+      "Ditto"
+    ],
+    "isNonstandard": "Past"
+  },
+  "mewniumz": {
+    "id": "mewniumz",
+    "name": "Mewnium Z",
+    "num": 806,
+    "spritenum": 658,
+    "zMove": "Genesis Supernova",
+    "zMoveFrom": "Psychic",
+    "itemUser": [
+      "Mew"
+    ],
+    "isNonstandard": "Past"
+  },
+  "mewtwonitex": {
+    "id": "mewtwonitex",
+    "name": "Mewtwonite X",
+    "num": 662,
+    "spritenum": 600,
+    "fling": {
+      "basePower": 80
+    },
+    "megaStone": {
+      "Mewtwo": "Mewtwo-Mega-X"
+    },
+    "itemUser": [
+      "Mewtwo"
+    ],
+    "isNonstandard": "Past"
+  },
+  "mewtwonitey": {
+    "id": "mewtwonitey",
+    "name": "Mewtwonite Y",
+    "num": 663,
+    "spritenum": 601,
+    "fling": {
+      "basePower": 80
+    },
+    "megaStone": {
+      "Mewtwo": "Mewtwo-Mega-Y"
+    },
+    "itemUser": [
+      "Mewtwo"
+    ],
+    "isNonstandard": "Past"
+  },
+  "mimikiumz": {
+    "id": "mimikiumz",
+    "name": "Mimikium Z",
+    "num": 924,
+    "spritenum": 688,
+    "zMove": "Let's Snuggle Forever",
+    "zMoveFrom": "Play Rough",
+    "itemUser": [
+      "Mimikyu",
+      "Mimikyu-Busted",
+      "Mimikyu-Totem",
+      "Mimikyu-Busted-Totem"
+    ],
+    "isNonstandard": "Past"
+  },
+  "miracleseed": {
+    "id": "miracleseed",
+    "name": "Miracle Seed",
+    "num": 239,
+    "spritenum": 292,
+    "fling": {
+      "basePower": 30
+    }
+  },
+  "mysticwater": {
+    "id": "mysticwater",
+    "name": "Mystic Water",
+    "num": 243,
+    "spritenum": 300,
+    "fling": {
+      "basePower": 30
+    }
+  },
+  "nanabberry": {
+    "id": "nanabberry",
+    "name": "Nanab Berry",
+    "num": 166,
+    "spritenum": 302,
+    "fling": {
+      "basePower": 10
+    },
+    "naturalGift": {
+      "basePower": 90,
+      "type": "Water"
+    },
+    "isBerry": true,
+    "isNonstandard": "Past"
+  },
+  "nevermeltice": {
+    "id": "nevermeltice",
+    "name": "Never-Melt Ice",
+    "num": 246,
+    "spritenum": 305,
+    "fling": {
+      "basePower": 30
+    }
+  },
+  "nomelberry": {
+    "id": "nomelberry",
+    "name": "Nomel Berry",
+    "num": 178,
+    "spritenum": 306,
+    "fling": {
+      "basePower": 10
+    },
+    "naturalGift": {
+      "basePower": 90,
+      "type": "Dragon"
+    },
+    "isBerry": true,
+    "isNonstandard": "Past"
+  },
+  "normaliumz": {
+    "id": "normaliumz",
+    "name": "Normalium Z",
+    "num": 776,
+    "spritenum": 631,
+    "zMove": true,
+    "zMoveType": "Normal",
+    "isNonstandard": "Past"
+  },
+  "occaberry": {
+    "id": "occaberry",
+    "name": "Occa Berry",
+    "num": 184,
+    "spritenum": 311,
+    "fling": {
+      "basePower": 10
+    },
+    "naturalGift": {
+      "basePower": 80,
+      "type": "Fire"
+    },
+    "isBerry": true
+  },
+  "oddincense": {
+    "id": "oddincense",
+    "name": "Odd Incense",
+    "num": 314,
+    "spritenum": 312,
+    "fling": {
+      "basePower": 10
+    },
+    "isNonstandard": "Past"
+  },
+  "oldamber": {
+    "id": "oldamber",
+    "name": "Old Amber",
+    "num": 103,
+    "spritenum": 314,
+    "fling": {
+      "basePower": 100
+    },
+    "isNonstandard": "Past"
+  },
+  "oranberry": {
+    "id": "oranberry",
+    "name": "Oran Berry",
+    "num": 155,
+    "spritenum": 319,
+    "fling": {
+      "basePower": 10
+    },
+    "naturalGift": {
+      "basePower": 80,
+      "type": "Poison"
+    },
+    "isBerry": true
+  },
+  "pamtreberry": {
+    "id": "pamtreberry",
+    "name": "Pamtre Berry",
+    "num": 180,
+    "spritenum": 323,
+    "fling": {
+      "basePower": 10
+    },
+    "naturalGift": {
+      "basePower": 90,
+      "type": "Steel"
+    },
+    "isBerry": true,
+    "isNonstandard": "Past"
+  },
+  "passhoberry": {
+    "id": "passhoberry",
+    "name": "Passho Berry",
+    "num": 185,
+    "spritenum": 329,
+    "fling": {
+      "basePower": 10
+    },
+    "naturalGift": {
+      "basePower": 80,
+      "type": "Water"
+    },
+    "isBerry": true
+  },
+  "payapaberry": {
+    "id": "payapaberry",
+    "name": "Payapa Berry",
+    "num": 193,
+    "spritenum": 330,
+    "fling": {
+      "basePower": 10
+    },
+    "naturalGift": {
+      "basePower": 80,
+      "type": "Psychic"
+    },
+    "isBerry": true
+  },
+  "pechaberry": {
+    "id": "pechaberry",
+    "name": "Pecha Berry",
+    "num": 151,
+    "spritenum": 333,
+    "fling": {
+      "basePower": 10
+    },
+    "naturalGift": {
+      "basePower": 80,
+      "type": "Electric"
+    },
+    "isBerry": true
+  },
+  "persimberry": {
+    "id": "persimberry",
+    "name": "Persim Berry",
+    "num": 156,
+    "spritenum": 334,
+    "fling": {
+      "basePower": 10
+    },
+    "naturalGift": {
+      "basePower": 80,
+      "type": "Ground"
+    },
+    "isBerry": true
+  },
+  "pikaniumz": {
+    "id": "pikaniumz",
+    "name": "Pikanium Z",
+    "num": 794,
+    "spritenum": 649,
+    "zMove": "Catastropika",
+    "zMoveFrom": "Volt Tackle",
+    "itemUser": [
+      "Pikachu"
+    ],
+    "isNonstandard": "Past"
+  },
+  "pikashuniumz": {
+    "id": "pikashuniumz",
+    "name": "Pikashunium Z",
+    "num": 836,
+    "spritenum": 659,
+    "zMove": "10,000,000 Volt Thunderbolt",
+    "zMoveFrom": "Thunderbolt",
+    "itemUser": [
+      "Pikachu-Original",
+      "Pikachu-Hoenn",
+      "Pikachu-Sinnoh",
+      "Pikachu-Unova",
+      "Pikachu-Kalos",
+      "Pikachu-Alola",
+      "Pikachu-Partner"
+    ],
+    "isNonstandard": "Past"
+  },
+  "pinapberry": {
+    "id": "pinapberry",
+    "name": "Pinap Berry",
+    "num": 168,
+    "spritenum": 337,
+    "fling": {
+      "basePower": 10
+    },
+    "naturalGift": {
+      "basePower": 90,
+      "type": "Grass"
+    },
+    "isBerry": true,
+    "isNonstandard": "Past"
+  },
+  "plumefossil": {
+    "id": "plumefossil",
+    "name": "Plume Fossil",
+    "num": 573,
+    "spritenum": 339,
+    "fling": {
+      "basePower": 100
+    },
+    "isNonstandard": "Past"
+  },
+  "poisonbarb": {
+    "id": "poisonbarb",
+    "name": "Poison Barb",
+    "num": 245,
+    "spritenum": 343,
+    "fling": {
+      "basePower": 70,
+      "status": "psn"
+    }
+  },
+  "poisongem": {
+    "id": "poisongem",
+    "name": "Poison Gem",
+    "num": 554,
+    "spritenum": 344,
+    "isGem": true,
+    "isNonstandard": "Past"
+  },
+  "poisoniumz": {
+    "id": "poisoniumz",
+    "name": "Poisonium Z",
+    "num": 783,
+    "spritenum": 638,
+    "onPlate": "Poison",
+    "forcedForme": "Arceus-Poison",
+    "zMove": true,
+    "zMoveType": "Poison",
+    "isNonstandard": "Past"
+  },
+  "poisonmemory": {
+    "id": "poisonmemory",
+    "name": "Poison Memory",
+    "num": 906,
+    "spritenum": 670,
+    "fling": {
+      "basePower": 50
+    },
+    "onMemory": "Poison",
+    "forcedForme": "Silvally-Poison",
+    "itemUser": [
+      "Silvally-Poison"
+    ],
+    "isNonstandard": "Past"
+  },
+  "primariumz": {
+    "id": "primariumz",
+    "name": "Primarium Z",
+    "num": 800,
+    "spritenum": 652,
+    "zMove": "Oceanic Operetta",
+    "zMoveFrom": "Sparkling Aria",
+    "itemUser": [
+      "Primarina"
+    ],
+    "isNonstandard": "Past"
+  },
+  "psychicgem": {
+    "id": "psychicgem",
+    "name": "Psychic Gem",
+    "num": 557,
+    "spritenum": 369,
+    "isGem": true,
+    "isNonstandard": "Past"
+  },
+  "psychicmemory": {
+    "id": "psychicmemory",
+    "name": "Psychic Memory",
+    "num": 916,
+    "spritenum": 680,
+    "fling": {
+      "basePower": 50
+    },
+    "onMemory": "Psychic",
+    "forcedForme": "Silvally-Psychic",
+    "itemUser": [
+      "Silvally-Psychic"
+    ],
+    "isNonstandard": "Past"
+  },
+  "psychiumz": {
+    "id": "psychiumz",
+    "name": "Psychium Z",
+    "num": 786,
+    "spritenum": 641,
+    "onPlate": "Psychic",
+    "forcedForme": "Arceus-Psychic",
+    "zMove": true,
+    "zMoveType": "Psychic",
+    "isNonstandard": "Past"
+  },
+  "pyroarite": {
+    "id": "pyroarite",
+    "name": "Pyroarite",
+    "num": 2578,
+    "spritenum": 561,
+    "fling": {
+      "basePower": 80
+    },
+    "megaStone": {
+      "Pyroar": "Pyroar-Mega"
+    },
+    "itemUser": [
+      "Pyroar"
+    ],
+    "isNonstandard": "Future"
+  },
+  "quickclaw": {
+    "id": "quickclaw",
+    "name": "Quick Claw",
+    "num": 217,
+    "spritenum": 373,
+    "fling": {
+      "basePower": 80
+    }
+  },
+  "quickpowder": {
+    "id": "quickpowder",
+    "name": "Quick Powder",
+    "num": 274,
+    "spritenum": 374,
+    "fling": {
+      "basePower": 10
+    },
+    "itemUser": [
+      "Ditto"
+    ],
+    "isNonstandard": "Past"
+  },
+  "rabutaberry": {
+    "id": "rabutaberry",
+    "name": "Rabuta Berry",
+    "num": 177,
+    "spritenum": 375,
+    "fling": {
+      "basePower": 10
+    },
+    "naturalGift": {
+      "basePower": 90,
+      "type": "Ghost"
+    },
+    "isBerry": true,
+    "isNonstandard": "Past"
+  },
+  "raichunitex": {
+    "id": "raichunitex",
+    "name": "Raichunite X",
+    "num": 2635,
+    "spritenum": 496,
+    "fling": {
+      "basePower": 80
+    },
+    "megaStone": {
+      "Raichu": "Raichu-Mega-X"
+    },
+    "itemUser": [
+      "Raichu"
+    ],
+    "isNonstandard": "Future"
+  },
+  "raichunitey": {
+    "id": "raichunitey",
+    "name": "Raichunite Y",
+    "num": 2636,
+    "spritenum": 497,
+    "fling": {
+      "basePower": 80
+    },
+    "megaStone": {
+      "Raichu": "Raichu-Mega-Y"
+    },
+    "itemUser": [
+      "Raichu"
+    ],
+    "isNonstandard": "Future"
+  },
+  "rawstberry": {
+    "id": "rawstberry",
+    "name": "Rawst Berry",
+    "num": 152,
+    "spritenum": 381,
+    "fling": {
+      "basePower": 10
+    },
+    "naturalGift": {
+      "basePower": 80,
+      "type": "Grass"
+    },
+    "isBerry": true
+  },
+  "razzberry": {
+    "id": "razzberry",
+    "name": "Razz Berry",
+    "num": 164,
+    "spritenum": 384,
+    "fling": {
+      "basePower": 10
+    },
+    "naturalGift": {
+      "basePower": 80,
+      "type": "Steel"
+    },
+    "isBerry": true,
+    "isNonstandard": "Past"
+  },
+  "redorb": {
+    "id": "redorb",
+    "name": "Red Orb",
+    "num": 534,
+    "spritenum": 390,
+    "itemUser": [
+      "Groudon"
+    ],
+    "isPrimalOrb": true,
+    "isNonstandard": "Past"
+  },
+  "rindoberry": {
+    "id": "rindoberry",
+    "name": "Rindo Berry",
+    "num": 187,
+    "spritenum": 409,
+    "fling": {
+      "basePower": 10
+    },
+    "naturalGift": {
+      "basePower": 80,
+      "type": "Grass"
+    },
+    "isBerry": true
+  },
+  "rockgem": {
+    "id": "rockgem",
+    "name": "Rock Gem",
+    "num": 559,
+    "spritenum": 415,
+    "isGem": true,
+    "isNonstandard": "Past"
+  },
+  "rockincense": {
+    "id": "rockincense",
+    "name": "Rock Incense",
+    "num": 315,
+    "spritenum": 416,
+    "fling": {
+      "basePower": 10
+    },
+    "isNonstandard": "Past"
+  },
+  "rockiumz": {
+    "id": "rockiumz",
+    "name": "Rockium Z",
+    "num": 788,
+    "spritenum": 643,
+    "onPlate": "Rock",
+    "forcedForme": "Arceus-Rock",
+    "zMove": true,
+    "zMoveType": "Rock",
+    "isNonstandard": "Past"
+  },
+  "rockmemory": {
+    "id": "rockmemory",
+    "name": "Rock Memory",
+    "num": 908,
+    "spritenum": 672,
+    "fling": {
+      "basePower": 50
+    },
+    "onMemory": "Rock",
+    "forcedForme": "Silvally-Rock",
+    "itemUser": [
+      "Silvally-Rock"
+    ],
+    "isNonstandard": "Past"
+  },
+  "rootfossil": {
+    "id": "rootfossil",
+    "name": "Root Fossil",
+    "num": 99,
+    "spritenum": 418,
+    "fling": {
+      "basePower": 100
+    },
+    "isNonstandard": "Past"
+  },
+  "roseincense": {
+    "id": "roseincense",
+    "name": "Rose Incense",
+    "num": 318,
+    "spritenum": 419,
+    "fling": {
+      "basePower": 10
+    },
+    "isNonstandard": "Past"
+  },
+  "roseliberry": {
+    "id": "roseliberry",
+    "name": "Roseli Berry",
+    "num": 686,
+    "spritenum": 603,
+    "fling": {
+      "basePower": 10
+    },
+    "naturalGift": {
+      "basePower": 80,
+      "type": "Fairy"
+    },
+    "isBerry": true
+  },
+  "sachet": {
+    "id": "sachet",
+    "name": "Sachet",
+    "num": 647,
+    "spritenum": 691,
+    "fling": {
+      "basePower": 80
+    },
+    "isNonstandard": "Past"
+  },
+  "sailfossil": {
+    "id": "sailfossil",
+    "name": "Sail Fossil",
+    "num": 711,
+    "spritenum": 695,
+    "fling": {
+      "basePower": 100
+    },
+    "isNonstandard": "Past"
+  },
+  "salamencite": {
+    "id": "salamencite",
+    "name": "Salamencite",
+    "num": 769,
+    "spritenum": 627,
+    "fling": {
+      "basePower": 80
+    },
+    "megaStone": {
+      "Salamence": "Salamence-Mega"
+    },
+    "itemUser": [
+      "Salamence"
+    ],
+    "isNonstandard": "Past"
+  },
+  "sceptilite": {
+    "id": "sceptilite",
+    "name": "Sceptilite",
+    "num": 753,
+    "spritenum": 613,
+    "fling": {
+      "basePower": 80
+    },
+    "megaStone": {
+      "Sceptile": "Sceptile-Mega"
+    },
+    "itemUser": [
+      "Sceptile"
+    ],
+    "isNonstandard": "Past"
+  },
+  "scolipite": {
+    "id": "scolipite",
+    "name": "Scolipite",
+    "num": 2571,
+    "spritenum": 554,
+    "fling": {
+      "basePower": 80
+    },
+    "megaStone": {
+      "Scolipede": "Scolipede-Mega"
+    },
+    "itemUser": [
+      "Scolipede"
+    ],
+    "isNonstandard": "Future"
+  },
+  "scopelens": {
+    "id": "scopelens",
+    "name": "Scope Lens",
+    "num": 232,
+    "spritenum": 429,
+    "fling": {
+      "basePower": 30
+    }
+  },
+  "scraftinite": {
+    "id": "scraftinite",
+    "name": "Scraftinite",
+    "num": 2572,
+    "spritenum": 555,
+    "fling": {
+      "basePower": 80
+    },
+    "megaStone": {
+      "Scrafty": "Scrafty-Mega"
+    },
+    "itemUser": [
+      "Scrafty"
+    ],
+    "isNonstandard": "Future"
+  },
+  "seaincense": {
+    "id": "seaincense",
+    "name": "Sea Incense",
+    "num": 254,
+    "spritenum": 430,
+    "fling": {
+      "basePower": 10
+    },
+    "isNonstandard": "Past"
+  },
+  "sharpbeak": {
+    "id": "sharpbeak",
+    "name": "Sharp Beak",
+    "num": 244,
+    "spritenum": 436,
+    "fling": {
+      "basePower": 50
+    }
+  },
+  "shellbell": {
+    "id": "shellbell",
+    "name": "Shell Bell",
+    "num": 253,
+    "spritenum": 438,
+    "fling": {
+      "basePower": 30
+    }
+  },
+  "shockdrive": {
+    "id": "shockdrive",
+    "name": "Shock Drive",
+    "num": 117,
+    "spritenum": 442,
+    "fling": {
+      "basePower": 70
+    },
+    "onDrive": "Electric",
+    "forcedForme": "Genesect-Shock",
+    "itemUser": [
+      "Genesect-Shock"
+    ],
+    "isNonstandard": "Past"
+  },
+  "shucaberry": {
+    "id": "shucaberry",
+    "name": "Shuca Berry",
+    "num": 191,
+    "spritenum": 443,
+    "fling": {
+      "basePower": 10
+    },
+    "naturalGift": {
+      "basePower": 80,
+      "type": "Ground"
+    },
+    "isBerry": true
+  },
+  "silkscarf": {
+    "id": "silkscarf",
+    "name": "Silk Scarf",
+    "num": 251,
+    "spritenum": 444,
+    "fling": {
+      "basePower": 10
+    }
+  },
+  "silverpowder": {
+    "id": "silverpowder",
+    "name": "Silver Powder",
+    "num": 222,
+    "spritenum": 447,
+    "fling": {
+      "basePower": 10
+    }
+  },
+  "sitrusberry": {
+    "id": "sitrusberry",
+    "name": "Sitrus Berry",
+    "num": 158,
+    "spritenum": 448,
+    "fling": {
+      "basePower": 10
+    },
+    "naturalGift": {
+      "basePower": 80,
+      "type": "Psychic"
+    },
+    "isBerry": true
+  },
+  "skullfossil": {
+    "id": "skullfossil",
+    "name": "Skull Fossil",
+    "num": 105,
+    "spritenum": 449,
+    "fling": {
+      "basePower": 100
+    },
+    "isNonstandard": "Past"
+  },
+  "snorliumz": {
+    "id": "snorliumz",
+    "name": "Snorlium Z",
+    "num": 804,
+    "spritenum": 656,
+    "zMove": "Pulverizing Pancake",
+    "zMoveFrom": "Giga Impact",
+    "itemUser": [
+      "Snorlax"
+    ],
+    "isNonstandard": "Past"
+  },
+  "softsand": {
+    "id": "softsand",
+    "name": "Soft Sand",
+    "num": 237,
+    "spritenum": 456,
+    "fling": {
+      "basePower": 10
+    }
+  },
+  "solganiumz": {
+    "id": "solganiumz",
+    "name": "Solganium Z",
+    "num": 921,
+    "spritenum": 685,
+    "zMove": "Searing Sunraze Smash",
+    "zMoveFrom": "Sunsteel Strike",
+    "itemUser": [
+      "Solgaleo",
+      "Necrozma-Dusk-Mane"
+    ],
+    "isNonstandard": "Past"
+  },
+  "spelonberry": {
+    "id": "spelonberry",
+    "name": "Spelon Berry",
+    "num": 179,
+    "spritenum": 462,
+    "fling": {
+      "basePower": 10
+    },
+    "naturalGift": {
+      "basePower": 90,
+      "type": "Dark"
+    },
+    "isBerry": true,
+    "isNonstandard": "Past"
+  },
+  "staraptite": {
+    "id": "staraptite",
+    "name": "Staraptite",
+    "num": 2639,
+    "spritenum": 500,
+    "fling": {
+      "basePower": 80
+    },
+    "megaStone": {
+      "Staraptor": "Staraptor-Mega"
+    },
+    "itemUser": [
+      "Staraptor"
+    ],
+    "isNonstandard": "Future"
+  },
+  "steelgem": {
+    "id": "steelgem",
+    "name": "Steel Gem",
+    "num": 563,
+    "spritenum": 473,
+    "isGem": true,
+    "isNonstandard": "Past"
+  },
+  "steeliumz": {
+    "id": "steeliumz",
+    "name": "Steelium Z",
+    "num": 792,
+    "spritenum": 647,
+    "onPlate": "Steel",
+    "forcedForme": "Arceus-Steel",
+    "zMove": true,
+    "zMoveType": "Steel",
+    "isNonstandard": "Past"
+  },
+  "steelmemory": {
+    "id": "steelmemory",
+    "name": "Steel Memory",
+    "num": 911,
+    "spritenum": 675,
+    "fling": {
+      "basePower": 50
+    },
+    "onMemory": "Steel",
+    "forcedForme": "Silvally-Steel",
+    "itemUser": [
+      "Silvally-Steel"
+    ],
+    "isNonstandard": "Past"
+  },
+  "stick": {
+    "id": "stick",
+    "name": "Stick",
+    "num": 259,
+    "spritenum": 475,
+    "fling": {
+      "basePower": 60
+    },
+    "itemUser": [
+      "Farfetch’d"
+    ],
+    "isNonstandard": "Past"
+  },
+  "swampertite": {
+    "id": "swampertite",
+    "name": "Swampertite",
+    "num": 752,
+    "spritenum": 612,
+    "fling": {
+      "basePower": 80
+    },
+    "megaStone": {
+      "Swampert": "Swampert-Mega"
+    },
+    "itemUser": [
+      "Swampert"
+    ],
+    "isNonstandard": "Past"
+  },
+  "tangaberry": {
+    "id": "tangaberry",
+    "name": "Tanga Berry",
+    "num": 194,
+    "spritenum": 487,
+    "fling": {
+      "basePower": 10
+    },
+    "naturalGift": {
+      "basePower": 80,
+      "type": "Bug"
+    },
+    "isBerry": true
+  },
+  "tapuniumz": {
+    "id": "tapuniumz",
+    "name": "Tapunium Z",
+    "num": 801,
+    "spritenum": 653,
+    "zMove": "Guardian of Alola",
+    "zMoveFrom": "Nature's Madness",
+    "itemUser": [
+      "Tapu Koko",
+      "Tapu Lele",
+      "Tapu Bulu",
+      "Tapu Fini"
+    ],
+    "isNonstandard": "Past"
+  },
+  "tatsugirinite": {
+    "id": "tatsugirinite",
+    "name": "Tatsugirinite",
+    "num": 2649,
+    "spritenum": 513,
+    "fling": {
+      "basePower": 80
+    },
+    "megaStone": {
+      "Tatsugiri": "Tatsugiri-Curly-Mega",
+      "Tatsugiri-Droopy": "Tatsugiri-Droopy-Mega",
+      "Tatsugiri-Stretchy": "Tatsugiri-Stretchy-Mega"
+    },
+    "itemUser": [
+      "Tatsugiri",
+      "Tatsugiri-Droopy",
+      "Tatsugiri-Stretchy"
+    ],
+    "isNonstandard": "Future"
+  },
+  "thickclub": {
+    "id": "thickclub",
+    "name": "Thick Club",
+    "num": 258,
+    "spritenum": 491,
+    "fling": {
+      "basePower": 90
+    },
+    "itemUser": [
+      "Marowak",
+      "Marowak-Alola",
+      "Marowak-Alola-Totem",
+      "Cubone"
+    ],
+    "isNonstandard": "Past"
+  },
+  "tr00": {
+    "id": "tr00",
+    "name": "TR00",
+    "num": 1130,
+    "spritenum": 721,
+    "fling": {
+      "basePower": 10
+    },
+    "isNonstandard": "Past"
+  },
+  "tr01": {
+    "id": "tr01",
+    "name": "TR01",
+    "num": 1131,
+    "spritenum": 721,
+    "fling": {
+      "basePower": 85
+    },
+    "isNonstandard": "Past"
+  },
+  "tr02": {
+    "id": "tr02",
+    "name": "TR02",
+    "num": 1132,
+    "spritenum": 730,
+    "fling": {
+      "basePower": 90
+    },
+    "isNonstandard": "Past"
+  },
+  "tr03": {
+    "id": "tr03",
+    "name": "TR03",
+    "num": 1133,
+    "spritenum": 731,
+    "fling": {
+      "basePower": 110
+    },
+    "isNonstandard": "Past"
+  },
+  "tr04": {
+    "id": "tr04",
+    "name": "TR04",
+    "num": 1134,
+    "spritenum": 731,
+    "fling": {
+      "basePower": 90
+    },
+    "isNonstandard": "Past"
+  },
+  "tr05": {
+    "id": "tr05",
+    "name": "TR05",
+    "num": 1135,
+    "spritenum": 735,
+    "fling": {
+      "basePower": 90
+    },
+    "isNonstandard": "Past"
+  },
+  "tr06": {
+    "id": "tr06",
+    "name": "TR06",
+    "num": 1136,
+    "spritenum": 735,
+    "fling": {
+      "basePower": 110
+    },
+    "isNonstandard": "Past"
+  },
+  "tr07": {
+    "id": "tr07",
+    "name": "TR07",
+    "num": 1137,
+    "spritenum": 722,
+    "fling": {
+      "basePower": 10
+    },
+    "isNonstandard": "Past"
+  },
+  "tr08": {
+    "id": "tr08",
+    "name": "TR08",
+    "num": 1138,
+    "spritenum": 733,
+    "fling": {
+      "basePower": 90
+    },
+    "isNonstandard": "Past"
+  },
+  "tr09": {
+    "id": "tr09",
+    "name": "TR09",
+    "num": 1139,
+    "spritenum": 733,
+    "fling": {
+      "basePower": 110
+    },
+    "isNonstandard": "Past"
+  },
+  "tr10": {
+    "id": "tr10",
+    "name": "TR10",
+    "num": 1140,
+    "spritenum": 725,
+    "fling": {
+      "basePower": 100
+    },
+    "isNonstandard": "Past"
+  },
+  "tr11": {
+    "id": "tr11",
+    "name": "TR11",
+    "num": 1141,
+    "spritenum": 734,
+    "fling": {
+      "basePower": 90
+    },
+    "isNonstandard": "Past"
+  },
+  "tr12": {
+    "id": "tr12",
+    "name": "TR12",
+    "num": 1142,
+    "spritenum": 734,
+    "fling": {
+      "basePower": 10
+    },
+    "isNonstandard": "Past"
+  },
+  "tr13": {
+    "id": "tr13",
+    "name": "TR13",
+    "num": 1143,
+    "spritenum": 721,
+    "fling": {
+      "basePower": 10
+    },
+    "isNonstandard": "Past"
+  },
+  "tr14": {
+    "id": "tr14",
+    "name": "TR14",
+    "num": 1144,
+    "spritenum": 721,
+    "fling": {
+      "basePower": 10
+    },
+    "isNonstandard": "Past"
+  },
+  "tr15": {
+    "id": "tr15",
+    "name": "TR15",
+    "num": 1145,
+    "spritenum": 730,
+    "fling": {
+      "basePower": 110
+    },
+    "isNonstandard": "Past"
+  },
+  "tr16": {
+    "id": "tr16",
+    "name": "TR16",
+    "num": 1146,
+    "spritenum": 731,
+    "fling": {
+      "basePower": 80
+    },
+    "isNonstandard": "Past"
+  },
+  "tr17": {
+    "id": "tr17",
+    "name": "TR17",
+    "num": 1147,
+    "spritenum": 734,
+    "fling": {
+      "basePower": 10
+    },
+    "isNonstandard": "Past"
+  },
+  "tr18": {
+    "id": "tr18",
+    "name": "TR18",
+    "num": 1148,
+    "spritenum": 727,
+    "fling": {
+      "basePower": 80
+    },
+    "isNonstandard": "Past"
+  },
+  "tr19": {
+    "id": "tr19",
+    "name": "TR19",
+    "num": 1149,
+    "spritenum": 721,
+    "fling": {
+      "basePower": 80
+    },
+    "isNonstandard": "Past"
+  },
+  "tr20": {
+    "id": "tr20",
+    "name": "TR20",
+    "num": 1150,
+    "spritenum": 721,
+    "fling": {
+      "basePower": 10
+    },
+    "isNonstandard": "Past"
+  },
+  "tr21": {
+    "id": "tr21",
+    "name": "TR21",
+    "num": 1151,
+    "spritenum": 722,
+    "fling": {
+      "basePower": 10
+    },
+    "isNonstandard": "Past"
+  },
+  "tr22": {
+    "id": "tr22",
+    "name": "TR22",
+    "num": 1152,
+    "spritenum": 724,
+    "fling": {
+      "basePower": 90
+    },
+    "isNonstandard": "Past"
+  },
+  "tr23": {
+    "id": "tr23",
+    "name": "TR23",
+    "num": 1153,
+    "spritenum": 725,
+    "fling": {
+      "basePower": 10
+    },
+    "isNonstandard": "Past"
+  },
+  "tr24": {
+    "id": "tr24",
+    "name": "TR24",
+    "num": 1154,
+    "spritenum": 736,
+    "fling": {
+      "basePower": 120
+    },
+    "isNonstandard": "Past"
+  },
+  "tr25": {
+    "id": "tr25",
+    "name": "TR25",
+    "num": 1155,
+    "spritenum": 734,
+    "fling": {
+      "basePower": 80
+    },
+    "isNonstandard": "Past"
+  },
+  "tr26": {
+    "id": "tr26",
+    "name": "TR26",
+    "num": 1156,
+    "spritenum": 721,
+    "fling": {
+      "basePower": 10
+    },
+    "isNonstandard": "Past"
+  },
+  "tr27": {
+    "id": "tr27",
+    "name": "TR27",
+    "num": 1157,
+    "spritenum": 721,
+    "fling": {
+      "basePower": 10
+    },
+    "isNonstandard": "Past"
+  },
+  "tr28": {
+    "id": "tr28",
+    "name": "TR28",
+    "num": 1158,
+    "spritenum": 727,
+    "fling": {
+      "basePower": 120
+    },
+    "isNonstandard": "Past"
+  },
+  "tr29": {
+    "id": "tr29",
+    "name": "TR29",
+    "num": 1159,
+    "spritenum": 721,
+    "fling": {
+      "basePower": 10
+    },
+    "isNonstandard": "Past"
+  },
+  "tr30": {
+    "id": "tr30",
+    "name": "TR30",
+    "num": 1160,
+    "spritenum": 721,
+    "fling": {
+      "basePower": 10
+    },
+    "isNonstandard": "Past"
+  },
+  "tr31": {
+    "id": "tr31",
+    "name": "TR31",
+    "num": 1161,
+    "spritenum": 729,
+    "fling": {
+      "basePower": 100
+    },
+    "isNonstandard": "Past"
+  },
+  "tr32": {
+    "id": "tr32",
+    "name": "TR32",
+    "num": 1162,
+    "spritenum": 737,
+    "fling": {
+      "basePower": 80
+    },
+    "isNonstandard": "Past"
+  },
+  "tr33": {
+    "id": "tr33",
+    "name": "TR33",
+    "num": 1163,
+    "spritenum": 728,
+    "fling": {
+      "basePower": 80
+    },
+    "isNonstandard": "Past"
+  },
+  "tr34": {
+    "id": "tr34",
+    "name": "TR34",
+    "num": 1164,
+    "spritenum": 734,
+    "fling": {
+      "basePower": 120
+    },
+    "isNonstandard": "Past"
+  },
+  "tr35": {
+    "id": "tr35",
+    "name": "TR35",
+    "num": 1165,
+    "spritenum": 721,
+    "fling": {
+      "basePower": 90
+    },
+    "isNonstandard": "Past"
+  },
+  "tr36": {
+    "id": "tr36",
+    "name": "TR36",
+    "num": 1166,
+    "spritenum": 730,
+    "fling": {
+      "basePower": 95
+    },
+    "isNonstandard": "Past"
+  },
+  "tr37": {
+    "id": "tr37",
+    "name": "TR37",
+    "num": 1167,
+    "spritenum": 737,
+    "fling": {
+      "basePower": 10
+    },
+    "isNonstandard": "Past"
+  },
+  "tr38": {
+    "id": "tr38",
+    "name": "TR38",
+    "num": 1168,
+    "spritenum": 734,
+    "fling": {
+      "basePower": 10
+    },
+    "isNonstandard": "Past"
+  },
+  "tr39": {
+    "id": "tr39",
+    "name": "TR39",
+    "num": 1169,
+    "spritenum": 722,
+    "fling": {
+      "basePower": 120
+    },
+    "isNonstandard": "Past"
+  },
+  "tr40": {
+    "id": "tr40",
+    "name": "TR40",
+    "num": 1170,
+    "spritenum": 734,
+    "fling": {
+      "basePower": 10
+    },
+    "isNonstandard": "Past"
+  },
+  "tr41": {
+    "id": "tr41",
+    "name": "TR41",
+    "num": 1171,
+    "spritenum": 730,
+    "fling": {
+      "basePower": 85
+    },
+    "isNonstandard": "Past"
+  },
+  "tr42": {
+    "id": "tr42",
+    "name": "TR42",
+    "num": 1172,
+    "spritenum": 721,
+    "fling": {
+      "basePower": 90
+    },
+    "isNonstandard": "Past"
+  },
+  "tr43": {
+    "id": "tr43",
+    "name": "TR43",
+    "num": 1173,
+    "spritenum": 730,
+    "fling": {
+      "basePower": 130
+    },
+    "isNonstandard": "Past"
+  },
+  "tr44": {
+    "id": "tr44",
+    "name": "TR44",
+    "num": 1174,
+    "spritenum": 734,
+    "fling": {
+      "basePower": 10
+    },
+    "isNonstandard": "Past"
+  },
+  "tr45": {
+    "id": "tr45",
+    "name": "TR45",
+    "num": 1175,
+    "spritenum": 731,
+    "fling": {
+      "basePower": 90
+    },
+    "isNonstandard": "Past"
+  },
+  "tr46": {
+    "id": "tr46",
+    "name": "TR46",
+    "num": 1176,
+    "spritenum": 729,
+    "fling": {
+      "basePower": 10
+    },
+    "isNonstandard": "Past"
+  },
+  "tr47": {
+    "id": "tr47",
+    "name": "TR47",
+    "num": 1177,
+    "spritenum": 736,
+    "fling": {
+      "basePower": 80
+    },
+    "isNonstandard": "Past"
+  },
+  "tr48": {
+    "id": "tr48",
+    "name": "TR48",
+    "num": 1178,
+    "spritenum": 722,
+    "fling": {
+      "basePower": 10
+    },
+    "isNonstandard": "Past"
+  },
+  "tr49": {
+    "id": "tr49",
+    "name": "TR49",
+    "num": 1179,
+    "spritenum": 734,
+    "fling": {
+      "basePower": 10
+    },
+    "isNonstandard": "Past"
+  },
+  "tr50": {
+    "id": "tr50",
+    "name": "TR50",
+    "num": 1180,
+    "spritenum": 732,
+    "fling": {
+      "basePower": 90
+    },
+    "isNonstandard": "Past"
+  },
+  "tr51": {
+    "id": "tr51",
+    "name": "TR51",
+    "num": 1181,
+    "spritenum": 736,
+    "fling": {
+      "basePower": 10
+    },
+    "isNonstandard": "Past"
+  },
+  "tr52": {
+    "id": "tr52",
+    "name": "TR52",
+    "num": 1182,
+    "spritenum": 729,
+    "fling": {
+      "basePower": 10
+    },
+    "isNonstandard": "Past"
+  },
+  "tr53": {
+    "id": "tr53",
+    "name": "TR53",
+    "num": 1183,
+    "spritenum": 722,
+    "fling": {
+      "basePower": 120
+    },
+    "isNonstandard": "Past"
+  },
+  "tr54": {
+    "id": "tr54",
+    "name": "TR54",
+    "num": 1184,
+    "spritenum": 724,
+    "fling": {
+      "basePower": 10
+    },
+    "isNonstandard": "Past"
+  },
+  "tr55": {
+    "id": "tr55",
+    "name": "TR55",
+    "num": 1185,
+    "spritenum": 730,
+    "fling": {
+      "basePower": 120
+    },
+    "isNonstandard": "Past"
+  },
+  "tr56": {
+    "id": "tr56",
+    "name": "TR56",
+    "num": 1186,
+    "spritenum": 722,
+    "fling": {
+      "basePower": 80
+    },
+    "isNonstandard": "Past"
+  },
+  "tr57": {
+    "id": "tr57",
+    "name": "TR57",
+    "num": 1187,
+    "spritenum": 724,
+    "fling": {
+      "basePower": 80
+    },
+    "isNonstandard": "Past"
+  },
+  "tr58": {
+    "id": "tr58",
+    "name": "TR58",
+    "num": 1188,
+    "spritenum": 737,
+    "fling": {
+      "basePower": 80
+    },
+    "isNonstandard": "Past"
+  },
+  "tr59": {
+    "id": "tr59",
+    "name": "TR59",
+    "num": 1189,
+    "spritenum": 732,
+    "fling": {
+      "basePower": 80
+    },
+    "isNonstandard": "Past"
+  },
+  "tr60": {
+    "id": "tr60",
+    "name": "TR60",
+    "num": 1190,
+    "spritenum": 727,
+    "fling": {
+      "basePower": 80
+    },
+    "isNonstandard": "Past"
+  },
+  "tr61": {
+    "id": "tr61",
+    "name": "TR61",
+    "num": 1191,
+    "spritenum": 727,
+    "fling": {
+      "basePower": 90
+    },
+    "isNonstandard": "Past"
+  },
+  "tr62": {
+    "id": "tr62",
+    "name": "TR62",
+    "num": 1192,
+    "spritenum": 736,
+    "fling": {
+      "basePower": 85
+    },
+    "isNonstandard": "Past"
+  },
+  "tr63": {
+    "id": "tr63",
+    "name": "TR63",
+    "num": 1193,
+    "spritenum": 726,
+    "fling": {
+      "basePower": 80
+    },
+    "isNonstandard": "Past"
+  },
+  "tr64": {
+    "id": "tr64",
+    "name": "TR64",
+    "num": 1194,
+    "spritenum": 722,
+    "fling": {
+      "basePower": 120
+    },
+    "isNonstandard": "Past"
+  },
+  "tr65": {
+    "id": "tr65",
+    "name": "TR65",
+    "num": 1195,
+    "spritenum": 732,
+    "fling": {
+      "basePower": 90
+    },
+    "isNonstandard": "Past"
+  },
+  "tr66": {
+    "id": "tr66",
+    "name": "TR66",
+    "num": 1196,
+    "spritenum": 723,
+    "fling": {
+      "basePower": 120
+    },
+    "isNonstandard": "Past"
+  },
+  "tr67": {
+    "id": "tr67",
+    "name": "TR67",
+    "num": 1197,
+    "spritenum": 725,
+    "fling": {
+      "basePower": 90
+    },
+    "isNonstandard": "Past"
+  },
+  "tr68": {
+    "id": "tr68",
+    "name": "TR68",
+    "num": 1198,
+    "spritenum": 737,
+    "fling": {
+      "basePower": 10
+    },
+    "isNonstandard": "Past"
+  },
+  "tr69": {
+    "id": "tr69",
+    "name": "TR69",
+    "num": 1199,
+    "spritenum": 734,
+    "fling": {
+      "basePower": 80
+    },
+    "isNonstandard": "Past"
+  },
+  "tr70": {
+    "id": "tr70",
+    "name": "TR70",
+    "num": 1200,
+    "spritenum": 729,
+    "fling": {
+      "basePower": 80
+    },
+    "isNonstandard": "Past"
+  },
+  "tr71": {
+    "id": "tr71",
+    "name": "TR71",
+    "num": 1201,
+    "spritenum": 732,
+    "fling": {
+      "basePower": 130
+    },
+    "isNonstandard": "Past"
+  },
+  "tr72": {
+    "id": "tr72",
+    "name": "TR72",
+    "num": 1202,
+    "spritenum": 732,
+    "fling": {
+      "basePower": 120
+    },
+    "isNonstandard": "Past"
+  },
+  "tr73": {
+    "id": "tr73",
+    "name": "TR73",
+    "num": 1203,
+    "spritenum": 724,
+    "fling": {
+      "basePower": 120
+    },
+    "isNonstandard": "Past"
+  },
+  "tr74": {
+    "id": "tr74",
+    "name": "TR74",
+    "num": 1204,
+    "spritenum": 729,
+    "fling": {
+      "basePower": 80
+    },
+    "isNonstandard": "Past"
+  },
+  "tr75": {
+    "id": "tr75",
+    "name": "TR75",
+    "num": 1205,
+    "spritenum": 726,
+    "fling": {
+      "basePower": 100
+    },
+    "isNonstandard": "Past"
+  },
+  "tr76": {
+    "id": "tr76",
+    "name": "TR76",
+    "num": 1206,
+    "spritenum": 726,
+    "fling": {
+      "basePower": 10
+    },
+    "isNonstandard": "Past"
+  },
+  "tr77": {
+    "id": "tr77",
+    "name": "TR77",
+    "num": 1207,
+    "spritenum": 732,
+    "fling": {
+      "basePower": 10
+    },
+    "isNonstandard": "Past"
+  },
+  "tr78": {
+    "id": "tr78",
+    "name": "TR78",
+    "num": 1208,
+    "spritenum": 724,
+    "fling": {
+      "basePower": 95
+    },
+    "isNonstandard": "Past"
+  },
+  "tr79": {
+    "id": "tr79",
+    "name": "TR79",
+    "num": 1209,
+    "spritenum": 729,
+    "fling": {
+      "basePower": 10
+    },
+    "isNonstandard": "Past"
+  },
+  "tr80": {
+    "id": "tr80",
+    "name": "TR80",
+    "num": 1210,
+    "spritenum": 733,
+    "fling": {
+      "basePower": 10
+    },
+    "isNonstandard": "Past"
+  },
+  "tr81": {
+    "id": "tr81",
+    "name": "TR81",
+    "num": 1211,
+    "spritenum": 737,
+    "fling": {
+      "basePower": 95
+    },
+    "isNonstandard": "Past"
+  },
+  "tr82": {
+    "id": "tr82",
+    "name": "TR82",
+    "num": 1212,
+    "spritenum": 734,
+    "fling": {
+      "basePower": 20
+    },
+    "isNonstandard": "Past"
+  },
+  "tr83": {
+    "id": "tr83",
+    "name": "TR83",
+    "num": 1213,
+    "spritenum": 734,
+    "fling": {
+      "basePower": 10
+    },
+    "isNonstandard": "Past"
+  },
+  "tr84": {
+    "id": "tr84",
+    "name": "TR84",
+    "num": 1214,
+    "spritenum": 731,
+    "fling": {
+      "basePower": 80
+    },
+    "isNonstandard": "Past"
+  },
+  "tr85": {
+    "id": "tr85",
+    "name": "TR85",
+    "num": 1215,
+    "spritenum": 721,
+    "fling": {
+      "basePower": 10
+    },
+    "isNonstandard": "Past"
+  },
+  "tr86": {
+    "id": "tr86",
+    "name": "TR86",
+    "num": 1216,
+    "spritenum": 733,
+    "fling": {
+      "basePower": 90
+    },
+    "isNonstandard": "Past"
+  },
+  "tr87": {
+    "id": "tr87",
+    "name": "TR87",
+    "num": 1217,
+    "spritenum": 725,
+    "fling": {
+      "basePower": 80
+    },
+    "isNonstandard": "Past"
+  },
+  "tr88": {
+    "id": "tr88",
+    "name": "TR88",
+    "num": 1218,
+    "spritenum": 730,
+    "fling": {
+      "basePower": 10
+    },
+    "isNonstandard": "Past"
+  },
+  "tr89": {
+    "id": "tr89",
+    "name": "TR89",
+    "num": 1219,
+    "spritenum": 723,
+    "fling": {
+      "basePower": 110
+    },
+    "isNonstandard": "Past"
+  },
+  "tr90": {
+    "id": "tr90",
+    "name": "TR90",
+    "num": 1220,
+    "spritenum": 738,
+    "fling": {
+      "basePower": 90
+    },
+    "isNonstandard": "Past"
+  },
+  "tr91": {
+    "id": "tr91",
+    "name": "TR91",
+    "num": 1221,
+    "spritenum": 724,
+    "fling": {
+      "basePower": 10
+    },
+    "isNonstandard": "Past"
+  },
+  "tr92": {
+    "id": "tr92",
+    "name": "TR92",
+    "num": 1222,
+    "spritenum": 738,
+    "fling": {
+      "basePower": 80
+    },
+    "isNonstandard": "Past"
+  },
+  "tr93": {
+    "id": "tr93",
+    "name": "TR93",
+    "num": 1223,
+    "spritenum": 737,
+    "fling": {
+      "basePower": 85
+    },
+    "isNonstandard": "Past"
+  },
+  "tr94": {
+    "id": "tr94",
+    "name": "TR94",
+    "num": 1224,
+    "spritenum": 725,
+    "fling": {
+      "basePower": 95
+    },
+    "isNonstandard": "Past"
+  },
+  "tr95": {
+    "id": "tr95",
+    "name": "TR95",
+    "num": 1225,
+    "spritenum": 737,
+    "fling": {
+      "basePower": 80
+    },
+    "isNonstandard": "Past"
+  },
+  "tr96": {
+    "id": "tr96",
+    "name": "TR96",
+    "num": 1226,
+    "spritenum": 727,
+    "fling": {
+      "basePower": 90
+    },
+    "isNonstandard": "Past"
+  },
+  "tr97": {
+    "id": "tr97",
+    "name": "TR97",
+    "num": 1227,
+    "spritenum": 734,
+    "fling": {
+      "basePower": 85
+    },
+    "isNonstandard": "Past"
+  },
+  "tr98": {
+    "id": "tr98",
+    "name": "TR98",
+    "num": 1228,
+    "spritenum": 731,
+    "fling": {
+      "basePower": 85
+    },
+    "isNonstandard": "Past"
+  },
+  "tr99": {
+    "id": "tr99",
+    "name": "TR99",
+    "num": 1229,
+    "spritenum": 722,
+    "fling": {
+      "basePower": 80
+    },
+    "isNonstandard": "Past"
+  },
+  "twistedspoon": {
+    "id": "twistedspoon",
+    "name": "Twisted Spoon",
+    "num": 248,
+    "spritenum": 520,
+    "fling": {
+      "basePower": 30
+    }
+  },
+  "ultranecroziumz": {
+    "id": "ultranecroziumz",
+    "name": "Ultranecrozium Z",
+    "num": 923,
+    "spritenum": 687,
+    "zMove": "Light That Burns the Sky",
+    "zMoveFrom": "Photon Geyser",
+    "itemUser": [
+      "Necrozma-Ultra"
+    ],
+    "isNonstandard": "Past"
+  },
+  "wacanberry": {
+    "id": "wacanberry",
+    "name": "Wacan Berry",
+    "num": 186,
+    "spritenum": 526,
+    "fling": {
+      "basePower": 10
+    },
+    "naturalGift": {
+      "basePower": 80,
+      "type": "Electric"
+    },
+    "isBerry": true
+  },
+  "watergem": {
+    "id": "watergem",
+    "name": "Water Gem",
+    "num": 549,
+    "spritenum": 528,
+    "isGem": true,
+    "isNonstandard": "Past"
+  },
+  "wateriumz": {
+    "id": "wateriumz",
+    "name": "Waterium Z",
+    "num": 778,
+    "spritenum": 633,
+    "onPlate": "Water",
+    "forcedForme": "Arceus-Water",
+    "zMove": true,
+    "zMoveType": "Water",
+    "isNonstandard": "Past"
+  },
+  "watermemory": {
+    "id": "watermemory",
+    "name": "Water Memory",
+    "num": 913,
+    "spritenum": 677,
+    "fling": {
+      "basePower": 50
+    },
+    "onMemory": "Water",
+    "forcedForme": "Silvally-Water",
+    "itemUser": [
+      "Silvally-Water"
+    ],
+    "isNonstandard": "Past"
+  },
+  "watmelberry": {
+    "id": "watmelberry",
+    "name": "Watmel Berry",
+    "num": 181,
+    "spritenum": 530,
+    "fling": {
+      "basePower": 10
+    },
+    "naturalGift": {
+      "basePower": 100,
+      "type": "Fire"
+    },
+    "isBerry": true,
+    "isNonstandard": "Past"
+  },
+  "waveincense": {
+    "id": "waveincense",
+    "name": "Wave Incense",
+    "num": 317,
+    "spritenum": 531,
+    "fling": {
+      "basePower": 10
+    },
+    "isNonstandard": "Past"
+  },
+  "wepearberry": {
+    "id": "wepearberry",
+    "name": "Wepear Berry",
+    "num": 167,
+    "spritenum": 533,
+    "fling": {
+      "basePower": 10
+    },
+    "naturalGift": {
+      "basePower": 90,
+      "type": "Electric"
+    },
+    "isBerry": true,
+    "isNonstandard": "Past"
+  },
+  "whippeddream": {
+    "id": "whippeddream",
+    "name": "Whipped Dream",
+    "num": 646,
+    "spritenum": 692,
+    "fling": {
+      "basePower": 80
+    },
+    "isNonstandard": "Past"
+  },
+  "yacheberry": {
+    "id": "yacheberry",
+    "name": "Yache Berry",
+    "num": 188,
+    "spritenum": 567,
+    "fling": {
+      "basePower": 10
+    },
+    "naturalGift": {
+      "basePower": 80,
+      "type": "Ice"
+    },
+    "isBerry": true
+  },
+  "zeraorite": {
+    "id": "zeraorite",
+    "name": "Zeraorite",
+    "num": 2586,
+    "spritenum": 510,
+    "fling": {
+      "basePower": 80
+    },
+    "megaStone": {
+      "Zeraora": "Zeraora-Mega"
+    },
+    "itemUser": [
+      "Zeraora"
+    ],
+    "isNonstandard": "Future"
+  },
+  "zygardite": {
+    "id": "zygardite",
+    "name": "Zygardite",
+    "num": 2584,
+    "spritenum": 568,
+    "fling": {
+      "basePower": 80
+    },
+    "megaStone": {
+      "Zygarde-Complete": "Zygarde-Mega"
+    },
+    "itemUser": [
+      "Zygarde-Complete"
+    ],
+    "isNonstandard": "Future"
+  },
+  "berry": {
+    "id": "berry",
+    "name": "Berry",
+    "num": 155,
+    "spritenum": 319,
+    "fling": {
+      "basePower": 10
+    },
+    "naturalGift": {
+      "basePower": 80,
+      "type": "Poison"
+    },
+    "isBerry": true,
+    "isNonstandard": "Past"
+  },
+  "berserkgene": {
+    "id": "berserkgene",
+    "name": "Berserk Gene",
+    "num": 0,
+    "spritenum": 388,
+    "isNonstandard": "Past"
+  },
+  "bitterberry": {
+    "id": "bitterberry",
+    "name": "Bitter Berry",
+    "num": 156,
+    "spritenum": 334,
+    "fling": {
+      "basePower": 10
+    },
+    "naturalGift": {
+      "basePower": 80,
+      "type": "Ground"
+    },
+    "isBerry": true,
+    "isNonstandard": "Past"
+  },
+  "burntberry": {
+    "id": "burntberry",
+    "name": "Burnt Berry",
+    "num": 153,
+    "spritenum": 13,
+    "fling": {
+      "basePower": 10
+    },
+    "naturalGift": {
+      "basePower": 80,
+      "type": "Ice"
+    },
+    "isBerry": true,
+    "isNonstandard": "Past"
+  },
+  "goldberry": {
+    "id": "goldberry",
+    "name": "Gold Berry",
+    "num": 158,
+    "spritenum": 448,
+    "fling": {
+      "basePower": 10
+    },
+    "naturalGift": {
+      "basePower": 80,
+      "type": "Psychic"
+    },
+    "isBerry": true,
+    "isNonstandard": "Past"
+  },
+  "iceberry": {
+    "id": "iceberry",
+    "name": "Ice Berry",
+    "num": 152,
+    "spritenum": 381,
+    "fling": {
+      "basePower": 10
+    },
+    "naturalGift": {
+      "basePower": 80,
+      "type": "Grass"
+    },
+    "isBerry": true,
+    "isNonstandard": "Past"
+  },
+  "mintberry": {
+    "id": "mintberry",
+    "name": "Mint Berry",
+    "num": 150,
+    "spritenum": 65,
+    "fling": {
+      "basePower": 10
+    },
+    "naturalGift": {
+      "basePower": 80,
+      "type": "Water"
+    },
+    "isBerry": true,
+    "isNonstandard": "Past"
+  },
+  "miracleberry": {
+    "id": "miracleberry",
+    "name": "Miracle Berry",
+    "num": 157,
+    "spritenum": 262,
+    "fling": {
+      "basePower": 10
+    },
+    "naturalGift": {
+      "basePower": 80,
+      "type": "Flying"
+    },
+    "isBerry": true,
+    "isNonstandard": "Past"
+  },
+  "mysteryberry": {
+    "id": "mysteryberry",
+    "name": "Mystery Berry",
+    "num": 154,
+    "spritenum": 244,
+    "fling": {
+      "basePower": 10
+    },
+    "naturalGift": {
+      "basePower": 80,
+      "type": "Fighting"
+    },
+    "isBerry": true,
+    "isNonstandard": "Past"
+  },
+  "pinkbow": {
+    "id": "pinkbow",
+    "name": "Pink Bow",
+    "num": 251,
+    "spritenum": 444,
+    "isNonstandard": "Past"
+  },
+  "polkadotbow": {
+    "id": "polkadotbow",
+    "name": "Polkadot Bow",
+    "num": 251,
+    "spritenum": 444,
+    "isNonstandard": "Past"
+  },
+  "przcureberry": {
+    "id": "przcureberry",
+    "name": "PRZ Cure Berry",
+    "num": 149,
+    "spritenum": 63,
+    "fling": {
+      "basePower": 10
+    },
+    "naturalGift": {
+      "basePower": 80,
+      "type": "Fire"
+    },
+    "isBerry": true,
+    "isNonstandard": "Past"
+  },
+  "psncureberry": {
+    "id": "psncureberry",
+    "name": "PSN Cure Berry",
+    "num": 151,
+    "spritenum": 333,
+    "fling": {
+      "basePower": 10
+    },
+    "naturalGift": {
+      "basePower": 80,
+      "type": "Electric"
+    },
+    "isBerry": true,
+    "isNonstandard": "Past"
+  },
+  "crucibellite": {
+    "id": "crucibellite",
+    "name": "Crucibellite",
+    "num": -1,
+    "spritenum": 577,
+    "fling": {
+      "basePower": 80
+    },
+    "megaStone": {
+      "Crucibelle": "Crucibelle-Mega"
+    },
+    "itemUser": [
+      "Crucibelle"
+    ],
+    "isNonstandard": "CAP"
+  },
+  "vilevial": {
+    "id": "vilevial",
+    "name": "Vile Vial",
+    "num": -2,
+    "spritenum": 752,
+    "fling": {
+      "basePower": 60
+    },
+    "forcedForme": "Venomicon-Epilogue",
+    "itemUser": [
+      "Venomicon-Epilogue"
+    ],
+    "isNonstandard": "CAP"
+  }
+}

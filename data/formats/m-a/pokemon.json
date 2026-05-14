@@ -1,0 +1,7677 @@
+{
+  "venusaur": {
+    "id": "venusaur",
+    "name": "Venusaur",
+    "num": 3,
+    "types": [
+      "Grass",
+      "Poison"
+    ],
+    "baseStats": {
+      "hp": 80,
+      "atk": 82,
+      "def": 83,
+      "spa": 100,
+      "spd": 100,
+      "spe": 80
+    },
+    "abilities": {
+      "0": "Overgrow",
+      "H": "Chlorophyll"
+    },
+    "heightm": 2,
+    "weightkg": 100,
+    "tier": "OU"
+  },
+  "venusaurmega": {
+    "id": "venusaurmega",
+    "name": "Venusaur-Mega",
+    "num": 3,
+    "types": [
+      "Grass",
+      "Poison"
+    ],
+    "baseStats": {
+      "hp": 80,
+      "atk": 100,
+      "def": 123,
+      "spa": 122,
+      "spd": 120,
+      "spe": 80
+    },
+    "abilities": {
+      "0": "Thick Fat"
+    },
+    "heightm": 2.4,
+    "weightkg": 155.5,
+    "tier": "OU",
+    "baseSpecies": "Venusaur",
+    "forme": "Mega"
+  },
+  "charizard": {
+    "id": "charizard",
+    "name": "Charizard",
+    "num": 6,
+    "types": [
+      "Fire",
+      "Flying"
+    ],
+    "baseStats": {
+      "hp": 78,
+      "atk": 84,
+      "def": 78,
+      "spa": 109,
+      "spd": 85,
+      "spe": 100
+    },
+    "abilities": {
+      "0": "Blaze",
+      "H": "Solar Power"
+    },
+    "heightm": 1.7,
+    "weightkg": 90.5,
+    "tier": "OU"
+  },
+  "charizardmegax": {
+    "id": "charizardmegax",
+    "name": "Charizard-Mega-X",
+    "num": 6,
+    "types": [
+      "Fire",
+      "Dragon"
+    ],
+    "baseStats": {
+      "hp": 78,
+      "atk": 130,
+      "def": 111,
+      "spa": 130,
+      "spd": 85,
+      "spe": 100
+    },
+    "abilities": {
+      "0": "Tough Claws"
+    },
+    "heightm": 1.7,
+    "weightkg": 110.5,
+    "tier": "OU",
+    "baseSpecies": "Charizard",
+    "forme": "Mega-X"
+  },
+  "charizardmegay": {
+    "id": "charizardmegay",
+    "name": "Charizard-Mega-Y",
+    "num": 6,
+    "types": [
+      "Fire",
+      "Flying"
+    ],
+    "baseStats": {
+      "hp": 78,
+      "atk": 104,
+      "def": 78,
+      "spa": 159,
+      "spd": 115,
+      "spe": 100
+    },
+    "abilities": {
+      "0": "Drought"
+    },
+    "heightm": 1.7,
+    "weightkg": 100.5,
+    "tier": "OU",
+    "baseSpecies": "Charizard",
+    "forme": "Mega-Y"
+  },
+  "blastoise": {
+    "id": "blastoise",
+    "name": "Blastoise",
+    "num": 9,
+    "types": [
+      "Water"
+    ],
+    "baseStats": {
+      "hp": 79,
+      "atk": 83,
+      "def": 100,
+      "spa": 85,
+      "spd": 105,
+      "spe": 78
+    },
+    "abilities": {
+      "0": "Torrent",
+      "H": "Rain Dish"
+    },
+    "heightm": 1.6,
+    "weightkg": 85.5,
+    "tier": "OU"
+  },
+  "blastoisemega": {
+    "id": "blastoisemega",
+    "name": "Blastoise-Mega",
+    "num": 9,
+    "types": [
+      "Water"
+    ],
+    "baseStats": {
+      "hp": 79,
+      "atk": 103,
+      "def": 120,
+      "spa": 135,
+      "spd": 115,
+      "spe": 78
+    },
+    "abilities": {
+      "0": "Mega Launcher"
+    },
+    "heightm": 1.6,
+    "weightkg": 101.1,
+    "tier": "OU",
+    "baseSpecies": "Blastoise",
+    "forme": "Mega"
+  },
+  "beedrill": {
+    "id": "beedrill",
+    "name": "Beedrill",
+    "num": 15,
+    "types": [
+      "Bug",
+      "Poison"
+    ],
+    "baseStats": {
+      "hp": 65,
+      "atk": 90,
+      "def": 40,
+      "spa": 45,
+      "spd": 80,
+      "spe": 75
+    },
+    "abilities": {
+      "0": "Swarm",
+      "H": "Sniper"
+    },
+    "heightm": 1,
+    "weightkg": 29.5,
+    "tier": "OU"
+  },
+  "beedrillmega": {
+    "id": "beedrillmega",
+    "name": "Beedrill-Mega",
+    "num": 15,
+    "types": [
+      "Bug",
+      "Poison"
+    ],
+    "baseStats": {
+      "hp": 65,
+      "atk": 150,
+      "def": 40,
+      "spa": 15,
+      "spd": 80,
+      "spe": 145
+    },
+    "abilities": {
+      "0": "Adaptability"
+    },
+    "heightm": 1.4,
+    "weightkg": 40.5,
+    "tier": "OU",
+    "baseSpecies": "Beedrill",
+    "forme": "Mega"
+  },
+  "pidgeot": {
+    "id": "pidgeot",
+    "name": "Pidgeot",
+    "num": 18,
+    "types": [
+      "Normal",
+      "Flying"
+    ],
+    "baseStats": {
+      "hp": 83,
+      "atk": 80,
+      "def": 75,
+      "spa": 70,
+      "spd": 70,
+      "spe": 101
+    },
+    "abilities": {
+      "0": "Keen Eye",
+      "1": "Tangled Feet",
+      "H": "Big Pecks"
+    },
+    "heightm": 1.5,
+    "weightkg": 39.5,
+    "tier": "OU"
+  },
+  "pidgeotmega": {
+    "id": "pidgeotmega",
+    "name": "Pidgeot-Mega",
+    "num": 18,
+    "types": [
+      "Normal",
+      "Flying"
+    ],
+    "baseStats": {
+      "hp": 83,
+      "atk": 80,
+      "def": 80,
+      "spa": 135,
+      "spd": 80,
+      "spe": 121
+    },
+    "abilities": {
+      "0": "No Guard"
+    },
+    "heightm": 2.2,
+    "weightkg": 50.5,
+    "tier": "OU",
+    "baseSpecies": "Pidgeot",
+    "forme": "Mega"
+  },
+  "arbok": {
+    "id": "arbok",
+    "name": "Arbok",
+    "num": 24,
+    "types": [
+      "Poison"
+    ],
+    "baseStats": {
+      "hp": 60,
+      "atk": 95,
+      "def": 69,
+      "spa": 65,
+      "spd": 79,
+      "spe": 80
+    },
+    "abilities": {
+      "0": "Intimidate",
+      "1": "Shed Skin",
+      "H": "Unnerve"
+    },
+    "heightm": 3.5,
+    "weightkg": 65,
+    "tier": "OU"
+  },
+  "pikachu": {
+    "id": "pikachu",
+    "name": "Pikachu",
+    "num": 25,
+    "types": [
+      "Electric"
+    ],
+    "baseStats": {
+      "hp": 35,
+      "atk": 55,
+      "def": 40,
+      "spa": 50,
+      "spd": 50,
+      "spe": 90
+    },
+    "abilities": {
+      "0": "Static",
+      "H": "Lightning Rod"
+    },
+    "heightm": 0.4,
+    "weightkg": 6,
+    "tier": "NFE"
+  },
+  "raichu": {
+    "id": "raichu",
+    "name": "Raichu",
+    "num": 26,
+    "types": [
+      "Electric"
+    ],
+    "baseStats": {
+      "hp": 60,
+      "atk": 90,
+      "def": 55,
+      "spa": 90,
+      "spd": 80,
+      "spe": 110
+    },
+    "abilities": {
+      "0": "Static",
+      "H": "Lightning Rod"
+    },
+    "heightm": 0.8,
+    "weightkg": 30,
+    "tier": "OU"
+  },
+  "raichualola": {
+    "id": "raichualola",
+    "name": "Raichu-Alola",
+    "num": 26,
+    "types": [
+      "Electric",
+      "Psychic"
+    ],
+    "baseStats": {
+      "hp": 60,
+      "atk": 85,
+      "def": 50,
+      "spa": 95,
+      "spd": 85,
+      "spe": 110
+    },
+    "abilities": {
+      "0": "Surge Surfer"
+    },
+    "heightm": 0.7,
+    "weightkg": 21,
+    "tier": "OU",
+    "baseSpecies": "Raichu",
+    "forme": "Alola"
+  },
+  "clefable": {
+    "id": "clefable",
+    "name": "Clefable",
+    "num": 36,
+    "types": [
+      "Fairy"
+    ],
+    "baseStats": {
+      "hp": 95,
+      "atk": 70,
+      "def": 73,
+      "spa": 95,
+      "spd": 90,
+      "spe": 60
+    },
+    "abilities": {
+      "0": "Cute Charm",
+      "1": "Magic Guard",
+      "H": "Unaware"
+    },
+    "heightm": 1.3,
+    "weightkg": 40,
+    "tier": "OU"
+  },
+  "clefablemega": {
+    "id": "clefablemega",
+    "name": "Clefable-Mega",
+    "num": 36,
+    "types": [
+      "Fairy",
+      "Flying"
+    ],
+    "baseStats": {
+      "hp": 95,
+      "atk": 80,
+      "def": 93,
+      "spa": 135,
+      "spd": 110,
+      "spe": 70
+    },
+    "abilities": {
+      "0": "Magic Bounce"
+    },
+    "heightm": 1.7,
+    "weightkg": 42.3,
+    "tier": "OU",
+    "baseSpecies": "Clefable",
+    "forme": "Mega"
+  },
+  "ninetales": {
+    "id": "ninetales",
+    "name": "Ninetales",
+    "num": 38,
+    "types": [
+      "Fire"
+    ],
+    "baseStats": {
+      "hp": 73,
+      "atk": 76,
+      "def": 75,
+      "spa": 81,
+      "spd": 100,
+      "spe": 100
+    },
+    "abilities": {
+      "0": "Flash Fire",
+      "H": "Drought"
+    },
+    "heightm": 1.1,
+    "weightkg": 19.9,
+    "tier": "OU"
+  },
+  "ninetalesalola": {
+    "id": "ninetalesalola",
+    "name": "Ninetales-Alola",
+    "num": 38,
+    "types": [
+      "Ice",
+      "Fairy"
+    ],
+    "baseStats": {
+      "hp": 73,
+      "atk": 67,
+      "def": 75,
+      "spa": 81,
+      "spd": 100,
+      "spe": 109
+    },
+    "abilities": {
+      "0": "Snow Cloak",
+      "H": "Snow Warning"
+    },
+    "heightm": 1.1,
+    "weightkg": 19.9,
+    "tier": "OU",
+    "baseSpecies": "Ninetales",
+    "forme": "Alola"
+  },
+  "arcanine": {
+    "id": "arcanine",
+    "name": "Arcanine",
+    "num": 59,
+    "types": [
+      "Fire"
+    ],
+    "baseStats": {
+      "hp": 90,
+      "atk": 110,
+      "def": 80,
+      "spa": 100,
+      "spd": 80,
+      "spe": 95
+    },
+    "abilities": {
+      "0": "Intimidate",
+      "1": "Flash Fire",
+      "H": "Justified"
+    },
+    "heightm": 1.9,
+    "weightkg": 155,
+    "tier": "OU"
+  },
+  "arcaninehisui": {
+    "id": "arcaninehisui",
+    "name": "Arcanine-Hisui",
+    "num": 59,
+    "types": [
+      "Fire",
+      "Rock"
+    ],
+    "baseStats": {
+      "hp": 95,
+      "atk": 115,
+      "def": 80,
+      "spa": 95,
+      "spd": 80,
+      "spe": 90
+    },
+    "abilities": {
+      "0": "Intimidate",
+      "1": "Flash Fire",
+      "H": "Rock Head"
+    },
+    "heightm": 2,
+    "weightkg": 168,
+    "tier": "OU",
+    "baseSpecies": "Arcanine",
+    "forme": "Hisui"
+  },
+  "alakazam": {
+    "id": "alakazam",
+    "name": "Alakazam",
+    "num": 65,
+    "types": [
+      "Psychic"
+    ],
+    "baseStats": {
+      "hp": 55,
+      "atk": 50,
+      "def": 45,
+      "spa": 135,
+      "spd": 95,
+      "spe": 120
+    },
+    "abilities": {
+      "0": "Synchronize",
+      "1": "Inner Focus",
+      "H": "Magic Guard"
+    },
+    "heightm": 1.5,
+    "weightkg": 48,
+    "tier": "OU"
+  },
+  "alakazammega": {
+    "id": "alakazammega",
+    "name": "Alakazam-Mega",
+    "num": 65,
+    "types": [
+      "Psychic"
+    ],
+    "baseStats": {
+      "hp": 55,
+      "atk": 50,
+      "def": 65,
+      "spa": 175,
+      "spd": 105,
+      "spe": 150
+    },
+    "abilities": {
+      "0": "Trace"
+    },
+    "heightm": 1.2,
+    "weightkg": 48,
+    "tier": "OU",
+    "baseSpecies": "Alakazam",
+    "forme": "Mega"
+  },
+  "machamp": {
+    "id": "machamp",
+    "name": "Machamp",
+    "num": 68,
+    "types": [
+      "Fighting"
+    ],
+    "baseStats": {
+      "hp": 90,
+      "atk": 130,
+      "def": 80,
+      "spa": 65,
+      "spd": 85,
+      "spe": 55
+    },
+    "abilities": {
+      "0": "Guts",
+      "1": "No Guard",
+      "H": "Steadfast"
+    },
+    "heightm": 1.6,
+    "weightkg": 130,
+    "tier": "OU"
+  },
+  "victreebel": {
+    "id": "victreebel",
+    "name": "Victreebel",
+    "num": 71,
+    "types": [
+      "Grass",
+      "Poison"
+    ],
+    "baseStats": {
+      "hp": 80,
+      "atk": 105,
+      "def": 65,
+      "spa": 100,
+      "spd": 70,
+      "spe": 70
+    },
+    "abilities": {
+      "0": "Chlorophyll",
+      "H": "Gluttony"
+    },
+    "heightm": 1.7,
+    "weightkg": 15.5,
+    "tier": "OU"
+  },
+  "victreebelmega": {
+    "id": "victreebelmega",
+    "name": "Victreebel-Mega",
+    "num": 71,
+    "types": [
+      "Grass",
+      "Poison"
+    ],
+    "baseStats": {
+      "hp": 80,
+      "atk": 125,
+      "def": 85,
+      "spa": 135,
+      "spd": 95,
+      "spe": 70
+    },
+    "abilities": {
+      "0": "Innards Out"
+    },
+    "heightm": 4.5,
+    "weightkg": 125.5,
+    "tier": "OU",
+    "baseSpecies": "Victreebel",
+    "forme": "Mega"
+  },
+  "slowbro": {
+    "id": "slowbro",
+    "name": "Slowbro",
+    "num": 80,
+    "types": [
+      "Water",
+      "Psychic"
+    ],
+    "baseStats": {
+      "hp": 95,
+      "atk": 75,
+      "def": 110,
+      "spa": 100,
+      "spd": 80,
+      "spe": 30
+    },
+    "abilities": {
+      "0": "Oblivious",
+      "1": "Own Tempo",
+      "H": "Regenerator"
+    },
+    "heightm": 1.6,
+    "weightkg": 78.5,
+    "tier": "OU"
+  },
+  "slowbromega": {
+    "id": "slowbromega",
+    "name": "Slowbro-Mega",
+    "num": 80,
+    "types": [
+      "Water",
+      "Psychic"
+    ],
+    "baseStats": {
+      "hp": 95,
+      "atk": 75,
+      "def": 180,
+      "spa": 130,
+      "spd": 80,
+      "spe": 30
+    },
+    "abilities": {
+      "0": "Shell Armor"
+    },
+    "heightm": 2,
+    "weightkg": 120,
+    "tier": "OU",
+    "baseSpecies": "Slowbro",
+    "forme": "Mega"
+  },
+  "slowbrogalar": {
+    "id": "slowbrogalar",
+    "name": "Slowbro-Galar",
+    "num": 80,
+    "types": [
+      "Poison",
+      "Psychic"
+    ],
+    "baseStats": {
+      "hp": 95,
+      "atk": 100,
+      "def": 95,
+      "spa": 100,
+      "spd": 70,
+      "spe": 30
+    },
+    "abilities": {
+      "0": "Quick Draw",
+      "1": "Own Tempo",
+      "H": "Regenerator"
+    },
+    "heightm": 1.6,
+    "weightkg": 70.5,
+    "tier": "OU",
+    "baseSpecies": "Slowbro",
+    "forme": "Galar"
+  },
+  "gengar": {
+    "id": "gengar",
+    "name": "Gengar",
+    "num": 94,
+    "types": [
+      "Ghost",
+      "Poison"
+    ],
+    "baseStats": {
+      "hp": 60,
+      "atk": 65,
+      "def": 60,
+      "spa": 130,
+      "spd": 75,
+      "spe": 110
+    },
+    "abilities": {
+      "0": "Cursed Body"
+    },
+    "heightm": 1.5,
+    "weightkg": 40.5,
+    "tier": "OU"
+  },
+  "gengarmega": {
+    "id": "gengarmega",
+    "name": "Gengar-Mega",
+    "num": 94,
+    "types": [
+      "Ghost",
+      "Poison"
+    ],
+    "baseStats": {
+      "hp": 60,
+      "atk": 65,
+      "def": 80,
+      "spa": 170,
+      "spd": 95,
+      "spe": 130
+    },
+    "abilities": {
+      "0": "Shadow Tag"
+    },
+    "heightm": 1.4,
+    "weightkg": 40.5,
+    "tier": "OU",
+    "baseSpecies": "Gengar",
+    "forme": "Mega"
+  },
+  "kangaskhan": {
+    "id": "kangaskhan",
+    "name": "Kangaskhan",
+    "num": 115,
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 105,
+      "atk": 95,
+      "def": 80,
+      "spa": 40,
+      "spd": 80,
+      "spe": 90
+    },
+    "abilities": {
+      "0": "Early Bird",
+      "1": "Scrappy",
+      "H": "Inner Focus"
+    },
+    "heightm": 2.2,
+    "weightkg": 80,
+    "tier": "OU"
+  },
+  "kangaskhanmega": {
+    "id": "kangaskhanmega",
+    "name": "Kangaskhan-Mega",
+    "num": 115,
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 105,
+      "atk": 125,
+      "def": 100,
+      "spa": 60,
+      "spd": 100,
+      "spe": 100
+    },
+    "abilities": {
+      "0": "Parental Bond"
+    },
+    "heightm": 2.2,
+    "weightkg": 100,
+    "tier": "OU",
+    "baseSpecies": "Kangaskhan",
+    "forme": "Mega"
+  },
+  "starmie": {
+    "id": "starmie",
+    "name": "Starmie",
+    "num": 121,
+    "types": [
+      "Water",
+      "Psychic"
+    ],
+    "baseStats": {
+      "hp": 60,
+      "atk": 75,
+      "def": 85,
+      "spa": 100,
+      "spd": 85,
+      "spe": 115
+    },
+    "abilities": {
+      "0": "Illuminate",
+      "1": "Natural Cure",
+      "H": "Analytic"
+    },
+    "heightm": 1.1,
+    "weightkg": 80,
+    "tier": "OU"
+  },
+  "starmiemega": {
+    "id": "starmiemega",
+    "name": "Starmie-Mega",
+    "num": 121,
+    "types": [
+      "Water",
+      "Psychic"
+    ],
+    "baseStats": {
+      "hp": 60,
+      "atk": 100,
+      "def": 105,
+      "spa": 130,
+      "spd": 105,
+      "spe": 120
+    },
+    "abilities": {
+      "0": "Huge Power"
+    },
+    "heightm": 2.3,
+    "weightkg": 80,
+    "tier": "OU",
+    "baseSpecies": "Starmie",
+    "forme": "Mega"
+  },
+  "pinsir": {
+    "id": "pinsir",
+    "name": "Pinsir",
+    "num": 127,
+    "types": [
+      "Bug"
+    ],
+    "baseStats": {
+      "hp": 65,
+      "atk": 125,
+      "def": 100,
+      "spa": 55,
+      "spd": 70,
+      "spe": 85
+    },
+    "abilities": {
+      "0": "Hyper Cutter",
+      "1": "Mold Breaker",
+      "H": "Moxie"
+    },
+    "heightm": 1.5,
+    "weightkg": 55,
+    "tier": "OU"
+  },
+  "pinsirmega": {
+    "id": "pinsirmega",
+    "name": "Pinsir-Mega",
+    "num": 127,
+    "types": [
+      "Bug",
+      "Flying"
+    ],
+    "baseStats": {
+      "hp": 65,
+      "atk": 155,
+      "def": 120,
+      "spa": 65,
+      "spd": 90,
+      "spe": 105
+    },
+    "abilities": {
+      "0": "Aerilate"
+    },
+    "heightm": 1.7,
+    "weightkg": 59,
+    "tier": "OU",
+    "baseSpecies": "Pinsir",
+    "forme": "Mega"
+  },
+  "tauros": {
+    "id": "tauros",
+    "name": "Tauros",
+    "num": 128,
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 75,
+      "atk": 100,
+      "def": 95,
+      "spa": 40,
+      "spd": 70,
+      "spe": 110
+    },
+    "abilities": {
+      "0": "Intimidate",
+      "1": "Anger Point",
+      "H": "Sheer Force"
+    },
+    "heightm": 1.4,
+    "weightkg": 88.4,
+    "tier": "OU"
+  },
+  "taurospaldeacombat": {
+    "id": "taurospaldeacombat",
+    "name": "Tauros-Paldea-Combat",
+    "num": 128,
+    "types": [
+      "Fighting"
+    ],
+    "baseStats": {
+      "hp": 75,
+      "atk": 110,
+      "def": 105,
+      "spa": 30,
+      "spd": 70,
+      "spe": 100
+    },
+    "abilities": {
+      "0": "Intimidate",
+      "1": "Anger Point",
+      "H": "Cud Chew"
+    },
+    "heightm": 1.4,
+    "weightkg": 115,
+    "tier": "OU",
+    "baseSpecies": "Tauros",
+    "forme": "Paldea-Combat"
+  },
+  "taurospaldeablaze": {
+    "id": "taurospaldeablaze",
+    "name": "Tauros-Paldea-Blaze",
+    "num": 128,
+    "types": [
+      "Fighting",
+      "Fire"
+    ],
+    "baseStats": {
+      "hp": 75,
+      "atk": 110,
+      "def": 105,
+      "spa": 30,
+      "spd": 70,
+      "spe": 100
+    },
+    "abilities": {
+      "0": "Intimidate",
+      "1": "Anger Point",
+      "H": "Cud Chew"
+    },
+    "heightm": 1.4,
+    "weightkg": 85,
+    "tier": "OU",
+    "baseSpecies": "Tauros",
+    "forme": "Paldea-Blaze"
+  },
+  "taurospaldeaaqua": {
+    "id": "taurospaldeaaqua",
+    "name": "Tauros-Paldea-Aqua",
+    "num": 128,
+    "types": [
+      "Fighting",
+      "Water"
+    ],
+    "baseStats": {
+      "hp": 75,
+      "atk": 110,
+      "def": 105,
+      "spa": 30,
+      "spd": 70,
+      "spe": 100
+    },
+    "abilities": {
+      "0": "Intimidate",
+      "1": "Anger Point",
+      "H": "Cud Chew"
+    },
+    "heightm": 1.4,
+    "weightkg": 110,
+    "tier": "OU",
+    "baseSpecies": "Tauros",
+    "forme": "Paldea-Aqua"
+  },
+  "gyarados": {
+    "id": "gyarados",
+    "name": "Gyarados",
+    "num": 130,
+    "types": [
+      "Water",
+      "Flying"
+    ],
+    "baseStats": {
+      "hp": 95,
+      "atk": 125,
+      "def": 79,
+      "spa": 60,
+      "spd": 100,
+      "spe": 81
+    },
+    "abilities": {
+      "0": "Intimidate",
+      "H": "Moxie"
+    },
+    "heightm": 6.5,
+    "weightkg": 235,
+    "tier": "OU"
+  },
+  "gyaradosmega": {
+    "id": "gyaradosmega",
+    "name": "Gyarados-Mega",
+    "num": 130,
+    "types": [
+      "Water",
+      "Dark"
+    ],
+    "baseStats": {
+      "hp": 95,
+      "atk": 155,
+      "def": 109,
+      "spa": 70,
+      "spd": 130,
+      "spe": 81
+    },
+    "abilities": {
+      "0": "Mold Breaker"
+    },
+    "heightm": 6.5,
+    "weightkg": 305,
+    "tier": "OU",
+    "baseSpecies": "Gyarados",
+    "forme": "Mega"
+  },
+  "ditto": {
+    "id": "ditto",
+    "name": "Ditto",
+    "num": 132,
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 48,
+      "atk": 48,
+      "def": 48,
+      "spa": 48,
+      "spd": 48,
+      "spe": 48
+    },
+    "abilities": {
+      "0": "Limber",
+      "H": "Imposter"
+    },
+    "heightm": 0.3,
+    "weightkg": 4,
+    "tier": "OU"
+  },
+  "vaporeon": {
+    "id": "vaporeon",
+    "name": "Vaporeon",
+    "num": 134,
+    "types": [
+      "Water"
+    ],
+    "baseStats": {
+      "hp": 130,
+      "atk": 65,
+      "def": 60,
+      "spa": 110,
+      "spd": 95,
+      "spe": 65
+    },
+    "abilities": {
+      "0": "Water Absorb",
+      "H": "Hydration"
+    },
+    "heightm": 1,
+    "weightkg": 29,
+    "tier": "OU"
+  },
+  "jolteon": {
+    "id": "jolteon",
+    "name": "Jolteon",
+    "num": 135,
+    "types": [
+      "Electric"
+    ],
+    "baseStats": {
+      "hp": 65,
+      "atk": 65,
+      "def": 60,
+      "spa": 110,
+      "spd": 95,
+      "spe": 130
+    },
+    "abilities": {
+      "0": "Volt Absorb",
+      "H": "Quick Feet"
+    },
+    "heightm": 0.8,
+    "weightkg": 24.5,
+    "tier": "OU"
+  },
+  "flareon": {
+    "id": "flareon",
+    "name": "Flareon",
+    "num": 136,
+    "types": [
+      "Fire"
+    ],
+    "baseStats": {
+      "hp": 65,
+      "atk": 130,
+      "def": 60,
+      "spa": 95,
+      "spd": 110,
+      "spe": 65
+    },
+    "abilities": {
+      "0": "Flash Fire",
+      "H": "Guts"
+    },
+    "heightm": 0.9,
+    "weightkg": 25,
+    "tier": "OU"
+  },
+  "aerodactyl": {
+    "id": "aerodactyl",
+    "name": "Aerodactyl",
+    "num": 142,
+    "types": [
+      "Rock",
+      "Flying"
+    ],
+    "baseStats": {
+      "hp": 80,
+      "atk": 105,
+      "def": 65,
+      "spa": 60,
+      "spd": 75,
+      "spe": 130
+    },
+    "abilities": {
+      "0": "Rock Head",
+      "1": "Pressure",
+      "H": "Unnerve"
+    },
+    "heightm": 1.8,
+    "weightkg": 59,
+    "tier": "OU"
+  },
+  "aerodactylmega": {
+    "id": "aerodactylmega",
+    "name": "Aerodactyl-Mega",
+    "num": 142,
+    "types": [
+      "Rock",
+      "Flying"
+    ],
+    "baseStats": {
+      "hp": 80,
+      "atk": 135,
+      "def": 85,
+      "spa": 70,
+      "spd": 95,
+      "spe": 150
+    },
+    "abilities": {
+      "0": "Tough Claws"
+    },
+    "heightm": 2.1,
+    "weightkg": 79,
+    "tier": "OU",
+    "baseSpecies": "Aerodactyl",
+    "forme": "Mega"
+  },
+  "snorlax": {
+    "id": "snorlax",
+    "name": "Snorlax",
+    "num": 143,
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 160,
+      "atk": 110,
+      "def": 65,
+      "spa": 65,
+      "spd": 110,
+      "spe": 30
+    },
+    "abilities": {
+      "0": "Immunity",
+      "1": "Thick Fat",
+      "H": "Gluttony"
+    },
+    "heightm": 2.1,
+    "weightkg": 460,
+    "tier": "OU"
+  },
+  "dragonite": {
+    "id": "dragonite",
+    "name": "Dragonite",
+    "num": 149,
+    "types": [
+      "Dragon",
+      "Flying"
+    ],
+    "baseStats": {
+      "hp": 91,
+      "atk": 134,
+      "def": 95,
+      "spa": 100,
+      "spd": 100,
+      "spe": 80
+    },
+    "abilities": {
+      "0": "Inner Focus",
+      "H": "Multiscale"
+    },
+    "heightm": 2.2,
+    "weightkg": 210,
+    "tier": "OU"
+  },
+  "dragonitemega": {
+    "id": "dragonitemega",
+    "name": "Dragonite-Mega",
+    "num": 149,
+    "types": [
+      "Dragon",
+      "Flying"
+    ],
+    "baseStats": {
+      "hp": 91,
+      "atk": 124,
+      "def": 115,
+      "spa": 145,
+      "spd": 125,
+      "spe": 100
+    },
+    "abilities": {
+      "0": "Multiscale"
+    },
+    "heightm": 2.2,
+    "weightkg": 290,
+    "tier": "OU",
+    "baseSpecies": "Dragonite",
+    "forme": "Mega"
+  },
+  "meganium": {
+    "id": "meganium",
+    "name": "Meganium",
+    "num": 154,
+    "types": [
+      "Grass"
+    ],
+    "baseStats": {
+      "hp": 80,
+      "atk": 82,
+      "def": 100,
+      "spa": 83,
+      "spd": 100,
+      "spe": 80
+    },
+    "abilities": {
+      "0": "Overgrow",
+      "H": "Leaf Guard"
+    },
+    "heightm": 1.8,
+    "weightkg": 100.5,
+    "tier": "OU"
+  },
+  "meganiummega": {
+    "id": "meganiummega",
+    "name": "Meganium-Mega",
+    "num": 154,
+    "types": [
+      "Grass",
+      "Fairy"
+    ],
+    "baseStats": {
+      "hp": 80,
+      "atk": 92,
+      "def": 115,
+      "spa": 143,
+      "spd": 115,
+      "spe": 80
+    },
+    "abilities": {
+      "0": "Mega Sol"
+    },
+    "heightm": 2.4,
+    "weightkg": 201,
+    "tier": "OU",
+    "baseSpecies": "Meganium",
+    "forme": "Mega"
+  },
+  "typhlosion": {
+    "id": "typhlosion",
+    "name": "Typhlosion",
+    "num": 157,
+    "types": [
+      "Fire"
+    ],
+    "baseStats": {
+      "hp": 78,
+      "atk": 84,
+      "def": 78,
+      "spa": 109,
+      "spd": 85,
+      "spe": 100
+    },
+    "abilities": {
+      "0": "Blaze",
+      "H": "Flash Fire"
+    },
+    "heightm": 1.7,
+    "weightkg": 79.5,
+    "tier": "OU"
+  },
+  "typhlosionhisui": {
+    "id": "typhlosionhisui",
+    "name": "Typhlosion-Hisui",
+    "num": 157,
+    "types": [
+      "Fire",
+      "Ghost"
+    ],
+    "baseStats": {
+      "hp": 73,
+      "atk": 84,
+      "def": 78,
+      "spa": 119,
+      "spd": 85,
+      "spe": 95
+    },
+    "abilities": {
+      "0": "Blaze",
+      "H": "Frisk"
+    },
+    "heightm": 1.6,
+    "weightkg": 69.8,
+    "tier": "OU",
+    "baseSpecies": "Typhlosion",
+    "forme": "Hisui"
+  },
+  "feraligatr": {
+    "id": "feraligatr",
+    "name": "Feraligatr",
+    "num": 160,
+    "types": [
+      "Water"
+    ],
+    "baseStats": {
+      "hp": 85,
+      "atk": 105,
+      "def": 100,
+      "spa": 79,
+      "spd": 83,
+      "spe": 78
+    },
+    "abilities": {
+      "0": "Torrent",
+      "H": "Sheer Force"
+    },
+    "heightm": 2.3,
+    "weightkg": 88.8,
+    "tier": "OU"
+  },
+  "feraligatrmega": {
+    "id": "feraligatrmega",
+    "name": "Feraligatr-Mega",
+    "num": 160,
+    "types": [
+      "Water",
+      "Dragon"
+    ],
+    "baseStats": {
+      "hp": 85,
+      "atk": 160,
+      "def": 125,
+      "spa": 89,
+      "spd": 93,
+      "spe": 78
+    },
+    "abilities": {
+      "0": "Dragonize"
+    },
+    "heightm": 2.3,
+    "weightkg": 108.8,
+    "tier": "OU",
+    "baseSpecies": "Feraligatr",
+    "forme": "Mega"
+  },
+  "ariados": {
+    "id": "ariados",
+    "name": "Ariados",
+    "num": 168,
+    "types": [
+      "Bug",
+      "Poison"
+    ],
+    "baseStats": {
+      "hp": 70,
+      "atk": 90,
+      "def": 70,
+      "spa": 60,
+      "spd": 70,
+      "spe": 40
+    },
+    "abilities": {
+      "0": "Swarm",
+      "1": "Insomnia",
+      "H": "Sniper"
+    },
+    "heightm": 1.1,
+    "weightkg": 33.5,
+    "tier": "OU"
+  },
+  "ampharos": {
+    "id": "ampharos",
+    "name": "Ampharos",
+    "num": 181,
+    "types": [
+      "Electric"
+    ],
+    "baseStats": {
+      "hp": 90,
+      "atk": 75,
+      "def": 85,
+      "spa": 115,
+      "spd": 90,
+      "spe": 55
+    },
+    "abilities": {
+      "0": "Static",
+      "H": "Plus"
+    },
+    "heightm": 1.4,
+    "weightkg": 61.5,
+    "tier": "OU"
+  },
+  "ampharosmega": {
+    "id": "ampharosmega",
+    "name": "Ampharos-Mega",
+    "num": 181,
+    "types": [
+      "Electric",
+      "Dragon"
+    ],
+    "baseStats": {
+      "hp": 90,
+      "atk": 95,
+      "def": 105,
+      "spa": 165,
+      "spd": 110,
+      "spe": 45
+    },
+    "abilities": {
+      "0": "Mold Breaker"
+    },
+    "heightm": 1.4,
+    "weightkg": 61.5,
+    "tier": "OU",
+    "baseSpecies": "Ampharos",
+    "forme": "Mega"
+  },
+  "azumarill": {
+    "id": "azumarill",
+    "name": "Azumarill",
+    "num": 184,
+    "types": [
+      "Water",
+      "Fairy"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 50,
+      "def": 80,
+      "spa": 60,
+      "spd": 80,
+      "spe": 50
+    },
+    "abilities": {
+      "0": "Thick Fat",
+      "1": "Huge Power",
+      "H": "Sap Sipper"
+    },
+    "heightm": 0.8,
+    "weightkg": 28.5,
+    "tier": "OU"
+  },
+  "politoed": {
+    "id": "politoed",
+    "name": "Politoed",
+    "num": 186,
+    "types": [
+      "Water"
+    ],
+    "baseStats": {
+      "hp": 90,
+      "atk": 75,
+      "def": 75,
+      "spa": 90,
+      "spd": 100,
+      "spe": 70
+    },
+    "abilities": {
+      "0": "Water Absorb",
+      "1": "Damp",
+      "H": "Drizzle"
+    },
+    "heightm": 1.1,
+    "weightkg": 33.9,
+    "tier": "OU"
+  },
+  "espeon": {
+    "id": "espeon",
+    "name": "Espeon",
+    "num": 196,
+    "types": [
+      "Psychic"
+    ],
+    "baseStats": {
+      "hp": 65,
+      "atk": 65,
+      "def": 60,
+      "spa": 130,
+      "spd": 95,
+      "spe": 110
+    },
+    "abilities": {
+      "0": "Synchronize",
+      "H": "Magic Bounce"
+    },
+    "heightm": 0.9,
+    "weightkg": 26.5,
+    "tier": "OU"
+  },
+  "umbreon": {
+    "id": "umbreon",
+    "name": "Umbreon",
+    "num": 197,
+    "types": [
+      "Dark"
+    ],
+    "baseStats": {
+      "hp": 95,
+      "atk": 65,
+      "def": 110,
+      "spa": 60,
+      "spd": 130,
+      "spe": 65
+    },
+    "abilities": {
+      "0": "Synchronize",
+      "H": "Inner Focus"
+    },
+    "heightm": 1,
+    "weightkg": 27,
+    "tier": "OU"
+  },
+  "slowking": {
+    "id": "slowking",
+    "name": "Slowking",
+    "num": 199,
+    "types": [
+      "Water",
+      "Psychic"
+    ],
+    "baseStats": {
+      "hp": 95,
+      "atk": 75,
+      "def": 80,
+      "spa": 100,
+      "spd": 110,
+      "spe": 30
+    },
+    "abilities": {
+      "0": "Oblivious",
+      "1": "Own Tempo",
+      "H": "Regenerator"
+    },
+    "heightm": 2,
+    "weightkg": 79.5,
+    "tier": "OU"
+  },
+  "slowkinggalar": {
+    "id": "slowkinggalar",
+    "name": "Slowking-Galar",
+    "num": 199,
+    "types": [
+      "Poison",
+      "Psychic"
+    ],
+    "baseStats": {
+      "hp": 95,
+      "atk": 65,
+      "def": 80,
+      "spa": 110,
+      "spd": 110,
+      "spe": 30
+    },
+    "abilities": {
+      "0": "Curious Medicine",
+      "1": "Own Tempo",
+      "H": "Regenerator"
+    },
+    "heightm": 1.8,
+    "weightkg": 79.5,
+    "tier": "OU",
+    "baseSpecies": "Slowking",
+    "forme": "Galar"
+  },
+  "forretress": {
+    "id": "forretress",
+    "name": "Forretress",
+    "num": 205,
+    "types": [
+      "Bug",
+      "Steel"
+    ],
+    "baseStats": {
+      "hp": 75,
+      "atk": 90,
+      "def": 140,
+      "spa": 60,
+      "spd": 60,
+      "spe": 40
+    },
+    "abilities": {
+      "0": "Sturdy",
+      "H": "Overcoat"
+    },
+    "heightm": 1.2,
+    "weightkg": 125.8,
+    "tier": "OU"
+  },
+  "steelix": {
+    "id": "steelix",
+    "name": "Steelix",
+    "num": 208,
+    "types": [
+      "Steel",
+      "Ground"
+    ],
+    "baseStats": {
+      "hp": 75,
+      "atk": 85,
+      "def": 200,
+      "spa": 55,
+      "spd": 65,
+      "spe": 30
+    },
+    "abilities": {
+      "0": "Rock Head",
+      "1": "Sturdy",
+      "H": "Sheer Force"
+    },
+    "heightm": 9.2,
+    "weightkg": 400,
+    "tier": "OU"
+  },
+  "steelixmega": {
+    "id": "steelixmega",
+    "name": "Steelix-Mega",
+    "num": 208,
+    "types": [
+      "Steel",
+      "Ground"
+    ],
+    "baseStats": {
+      "hp": 75,
+      "atk": 125,
+      "def": 230,
+      "spa": 55,
+      "spd": 95,
+      "spe": 30
+    },
+    "abilities": {
+      "0": "Sand Force"
+    },
+    "heightm": 10.5,
+    "weightkg": 740,
+    "tier": "OU",
+    "baseSpecies": "Steelix",
+    "forme": "Mega"
+  },
+  "scizor": {
+    "id": "scizor",
+    "name": "Scizor",
+    "num": 212,
+    "types": [
+      "Bug",
+      "Steel"
+    ],
+    "baseStats": {
+      "hp": 70,
+      "atk": 130,
+      "def": 100,
+      "spa": 55,
+      "spd": 80,
+      "spe": 65
+    },
+    "abilities": {
+      "0": "Swarm",
+      "1": "Technician",
+      "H": "Light Metal"
+    },
+    "heightm": 1.8,
+    "weightkg": 118,
+    "tier": "OU"
+  },
+  "scizormega": {
+    "id": "scizormega",
+    "name": "Scizor-Mega",
+    "num": 212,
+    "types": [
+      "Bug",
+      "Steel"
+    ],
+    "baseStats": {
+      "hp": 70,
+      "atk": 150,
+      "def": 140,
+      "spa": 65,
+      "spd": 100,
+      "spe": 75
+    },
+    "abilities": {
+      "0": "Technician"
+    },
+    "heightm": 2,
+    "weightkg": 125,
+    "tier": "OU",
+    "baseSpecies": "Scizor",
+    "forme": "Mega"
+  },
+  "heracross": {
+    "id": "heracross",
+    "name": "Heracross",
+    "num": 214,
+    "types": [
+      "Bug",
+      "Fighting"
+    ],
+    "baseStats": {
+      "hp": 80,
+      "atk": 125,
+      "def": 75,
+      "spa": 40,
+      "spd": 95,
+      "spe": 85
+    },
+    "abilities": {
+      "0": "Swarm",
+      "1": "Guts",
+      "H": "Moxie"
+    },
+    "heightm": 1.5,
+    "weightkg": 54,
+    "tier": "OU"
+  },
+  "heracrossmega": {
+    "id": "heracrossmega",
+    "name": "Heracross-Mega",
+    "num": 214,
+    "types": [
+      "Bug",
+      "Fighting"
+    ],
+    "baseStats": {
+      "hp": 80,
+      "atk": 185,
+      "def": 115,
+      "spa": 40,
+      "spd": 105,
+      "spe": 75
+    },
+    "abilities": {
+      "0": "Skill Link"
+    },
+    "heightm": 1.7,
+    "weightkg": 62.5,
+    "tier": "OU",
+    "baseSpecies": "Heracross",
+    "forme": "Mega"
+  },
+  "skarmory": {
+    "id": "skarmory",
+    "name": "Skarmory",
+    "num": 227,
+    "types": [
+      "Steel",
+      "Flying"
+    ],
+    "baseStats": {
+      "hp": 65,
+      "atk": 80,
+      "def": 140,
+      "spa": 40,
+      "spd": 70,
+      "spe": 70
+    },
+    "abilities": {
+      "0": "Keen Eye",
+      "1": "Sturdy",
+      "H": "Weak Armor"
+    },
+    "heightm": 1.7,
+    "weightkg": 50.5,
+    "tier": "OU"
+  },
+  "skarmorymega": {
+    "id": "skarmorymega",
+    "name": "Skarmory-Mega",
+    "num": 227,
+    "types": [
+      "Steel",
+      "Flying"
+    ],
+    "baseStats": {
+      "hp": 65,
+      "atk": 140,
+      "def": 110,
+      "spa": 40,
+      "spd": 100,
+      "spe": 110
+    },
+    "abilities": {
+      "0": "Stalwart"
+    },
+    "heightm": 1.7,
+    "weightkg": 40.4,
+    "tier": "OU",
+    "baseSpecies": "Skarmory",
+    "forme": "Mega"
+  },
+  "houndoom": {
+    "id": "houndoom",
+    "name": "Houndoom",
+    "num": 229,
+    "types": [
+      "Dark",
+      "Fire"
+    ],
+    "baseStats": {
+      "hp": 75,
+      "atk": 90,
+      "def": 50,
+      "spa": 110,
+      "spd": 80,
+      "spe": 95
+    },
+    "abilities": {
+      "0": "Early Bird",
+      "1": "Flash Fire",
+      "H": "Unnerve"
+    },
+    "heightm": 1.4,
+    "weightkg": 35,
+    "tier": "OU"
+  },
+  "houndoommega": {
+    "id": "houndoommega",
+    "name": "Houndoom-Mega",
+    "num": 229,
+    "types": [
+      "Dark",
+      "Fire"
+    ],
+    "baseStats": {
+      "hp": 75,
+      "atk": 90,
+      "def": 90,
+      "spa": 140,
+      "spd": 90,
+      "spe": 115
+    },
+    "abilities": {
+      "0": "Solar Power"
+    },
+    "heightm": 1.9,
+    "weightkg": 49.5,
+    "tier": "OU",
+    "baseSpecies": "Houndoom",
+    "forme": "Mega"
+  },
+  "tyranitar": {
+    "id": "tyranitar",
+    "name": "Tyranitar",
+    "num": 248,
+    "types": [
+      "Rock",
+      "Dark"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 134,
+      "def": 110,
+      "spa": 95,
+      "spd": 100,
+      "spe": 61
+    },
+    "abilities": {
+      "0": "Sand Stream",
+      "H": "Unnerve"
+    },
+    "heightm": 2,
+    "weightkg": 202,
+    "tier": "OU"
+  },
+  "tyranitarmega": {
+    "id": "tyranitarmega",
+    "name": "Tyranitar-Mega",
+    "num": 248,
+    "types": [
+      "Rock",
+      "Dark"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 164,
+      "def": 150,
+      "spa": 95,
+      "spd": 120,
+      "spe": 71
+    },
+    "abilities": {
+      "0": "Sand Stream"
+    },
+    "heightm": 2.5,
+    "weightkg": 255,
+    "tier": "OU",
+    "baseSpecies": "Tyranitar",
+    "forme": "Mega"
+  },
+  "pelipper": {
+    "id": "pelipper",
+    "name": "Pelipper",
+    "num": 279,
+    "types": [
+      "Water",
+      "Flying"
+    ],
+    "baseStats": {
+      "hp": 60,
+      "atk": 50,
+      "def": 100,
+      "spa": 95,
+      "spd": 70,
+      "spe": 65
+    },
+    "abilities": {
+      "0": "Keen Eye",
+      "1": "Drizzle",
+      "H": "Rain Dish"
+    },
+    "heightm": 1.2,
+    "weightkg": 28,
+    "tier": "OU"
+  },
+  "gardevoir": {
+    "id": "gardevoir",
+    "name": "Gardevoir",
+    "num": 282,
+    "types": [
+      "Psychic",
+      "Fairy"
+    ],
+    "baseStats": {
+      "hp": 68,
+      "atk": 65,
+      "def": 65,
+      "spa": 125,
+      "spd": 115,
+      "spe": 80
+    },
+    "abilities": {
+      "0": "Synchronize",
+      "1": "Trace",
+      "H": "Telepathy"
+    },
+    "heightm": 1.6,
+    "weightkg": 48.4,
+    "tier": "OU"
+  },
+  "gardevoirmega": {
+    "id": "gardevoirmega",
+    "name": "Gardevoir-Mega",
+    "num": 282,
+    "types": [
+      "Psychic",
+      "Fairy"
+    ],
+    "baseStats": {
+      "hp": 68,
+      "atk": 85,
+      "def": 65,
+      "spa": 165,
+      "spd": 135,
+      "spe": 100
+    },
+    "abilities": {
+      "0": "Pixilate"
+    },
+    "heightm": 1.6,
+    "weightkg": 48.4,
+    "tier": "OU",
+    "baseSpecies": "Gardevoir",
+    "forme": "Mega"
+  },
+  "sableye": {
+    "id": "sableye",
+    "name": "Sableye",
+    "num": 302,
+    "types": [
+      "Dark",
+      "Ghost"
+    ],
+    "baseStats": {
+      "hp": 50,
+      "atk": 75,
+      "def": 75,
+      "spa": 65,
+      "spd": 65,
+      "spe": 50
+    },
+    "abilities": {
+      "0": "Keen Eye",
+      "1": "Stall",
+      "H": "Prankster"
+    },
+    "heightm": 0.5,
+    "weightkg": 11,
+    "tier": "OU"
+  },
+  "sableyemega": {
+    "id": "sableyemega",
+    "name": "Sableye-Mega",
+    "num": 302,
+    "types": [
+      "Dark",
+      "Ghost"
+    ],
+    "baseStats": {
+      "hp": 50,
+      "atk": 85,
+      "def": 125,
+      "spa": 85,
+      "spd": 115,
+      "spe": 20
+    },
+    "abilities": {
+      "0": "Magic Bounce"
+    },
+    "heightm": 0.5,
+    "weightkg": 161,
+    "tier": "OU",
+    "baseSpecies": "Sableye",
+    "forme": "Mega"
+  },
+  "aggron": {
+    "id": "aggron",
+    "name": "Aggron",
+    "num": 306,
+    "types": [
+      "Steel",
+      "Rock"
+    ],
+    "baseStats": {
+      "hp": 70,
+      "atk": 110,
+      "def": 180,
+      "spa": 60,
+      "spd": 60,
+      "spe": 50
+    },
+    "abilities": {
+      "0": "Sturdy",
+      "1": "Rock Head",
+      "H": "Heavy Metal"
+    },
+    "heightm": 2.1,
+    "weightkg": 360,
+    "tier": "OU"
+  },
+  "aggronmega": {
+    "id": "aggronmega",
+    "name": "Aggron-Mega",
+    "num": 306,
+    "types": [
+      "Steel"
+    ],
+    "baseStats": {
+      "hp": 70,
+      "atk": 140,
+      "def": 230,
+      "spa": 60,
+      "spd": 80,
+      "spe": 50
+    },
+    "abilities": {
+      "0": "Filter"
+    },
+    "heightm": 2.2,
+    "weightkg": 395,
+    "tier": "OU",
+    "baseSpecies": "Aggron",
+    "forme": "Mega"
+  },
+  "medicham": {
+    "id": "medicham",
+    "name": "Medicham",
+    "num": 308,
+    "types": [
+      "Fighting",
+      "Psychic"
+    ],
+    "baseStats": {
+      "hp": 60,
+      "atk": 60,
+      "def": 75,
+      "spa": 60,
+      "spd": 75,
+      "spe": 80
+    },
+    "abilities": {
+      "0": "Pure Power",
+      "H": "Telepathy"
+    },
+    "heightm": 1.3,
+    "weightkg": 31.5,
+    "tier": "OU"
+  },
+  "medichammega": {
+    "id": "medichammega",
+    "name": "Medicham-Mega",
+    "num": 308,
+    "types": [
+      "Fighting",
+      "Psychic"
+    ],
+    "baseStats": {
+      "hp": 60,
+      "atk": 100,
+      "def": 85,
+      "spa": 80,
+      "spd": 85,
+      "spe": 100
+    },
+    "abilities": {
+      "0": "Pure Power"
+    },
+    "heightm": 1.3,
+    "weightkg": 31.5,
+    "tier": "OU",
+    "baseSpecies": "Medicham",
+    "forme": "Mega"
+  },
+  "manectric": {
+    "id": "manectric",
+    "name": "Manectric",
+    "num": 310,
+    "types": [
+      "Electric"
+    ],
+    "baseStats": {
+      "hp": 70,
+      "atk": 75,
+      "def": 60,
+      "spa": 105,
+      "spd": 60,
+      "spe": 105
+    },
+    "abilities": {
+      "0": "Static",
+      "1": "Lightning Rod",
+      "H": "Minus"
+    },
+    "heightm": 1.5,
+    "weightkg": 40.2,
+    "tier": "OU"
+  },
+  "manectricmega": {
+    "id": "manectricmega",
+    "name": "Manectric-Mega",
+    "num": 310,
+    "types": [
+      "Electric"
+    ],
+    "baseStats": {
+      "hp": 70,
+      "atk": 75,
+      "def": 80,
+      "spa": 135,
+      "spd": 80,
+      "spe": 135
+    },
+    "abilities": {
+      "0": "Intimidate"
+    },
+    "heightm": 1.8,
+    "weightkg": 44,
+    "tier": "OU",
+    "baseSpecies": "Manectric",
+    "forme": "Mega"
+  },
+  "sharpedo": {
+    "id": "sharpedo",
+    "name": "Sharpedo",
+    "num": 319,
+    "types": [
+      "Water",
+      "Dark"
+    ],
+    "baseStats": {
+      "hp": 70,
+      "atk": 120,
+      "def": 40,
+      "spa": 95,
+      "spd": 40,
+      "spe": 95
+    },
+    "abilities": {
+      "0": "Rough Skin",
+      "H": "Speed Boost"
+    },
+    "heightm": 1.8,
+    "weightkg": 88.8,
+    "tier": "OU"
+  },
+  "sharpedomega": {
+    "id": "sharpedomega",
+    "name": "Sharpedo-Mega",
+    "num": 319,
+    "types": [
+      "Water",
+      "Dark"
+    ],
+    "baseStats": {
+      "hp": 70,
+      "atk": 140,
+      "def": 70,
+      "spa": 110,
+      "spd": 65,
+      "spe": 105
+    },
+    "abilities": {
+      "0": "Strong Jaw"
+    },
+    "heightm": 2.5,
+    "weightkg": 130.3,
+    "tier": "OU",
+    "baseSpecies": "Sharpedo",
+    "forme": "Mega"
+  },
+  "camerupt": {
+    "id": "camerupt",
+    "name": "Camerupt",
+    "num": 323,
+    "types": [
+      "Fire",
+      "Ground"
+    ],
+    "baseStats": {
+      "hp": 70,
+      "atk": 100,
+      "def": 70,
+      "spa": 105,
+      "spd": 75,
+      "spe": 40
+    },
+    "abilities": {
+      "0": "Magma Armor",
+      "1": "Solid Rock",
+      "H": "Anger Point"
+    },
+    "heightm": 1.9,
+    "weightkg": 220,
+    "tier": "OU"
+  },
+  "cameruptmega": {
+    "id": "cameruptmega",
+    "name": "Camerupt-Mega",
+    "num": 323,
+    "types": [
+      "Fire",
+      "Ground"
+    ],
+    "baseStats": {
+      "hp": 70,
+      "atk": 120,
+      "def": 100,
+      "spa": 145,
+      "spd": 105,
+      "spe": 20
+    },
+    "abilities": {
+      "0": "Sheer Force"
+    },
+    "heightm": 2.5,
+    "weightkg": 320.5,
+    "tier": "OU",
+    "baseSpecies": "Camerupt",
+    "forme": "Mega"
+  },
+  "torkoal": {
+    "id": "torkoal",
+    "name": "Torkoal",
+    "num": 324,
+    "types": [
+      "Fire"
+    ],
+    "baseStats": {
+      "hp": 70,
+      "atk": 85,
+      "def": 140,
+      "spa": 85,
+      "spd": 70,
+      "spe": 20
+    },
+    "abilities": {
+      "0": "White Smoke",
+      "1": "Drought",
+      "H": "Shell Armor"
+    },
+    "heightm": 0.5,
+    "weightkg": 80.4,
+    "tier": "OU"
+  },
+  "altaria": {
+    "id": "altaria",
+    "name": "Altaria",
+    "num": 334,
+    "types": [
+      "Dragon",
+      "Flying"
+    ],
+    "baseStats": {
+      "hp": 75,
+      "atk": 70,
+      "def": 90,
+      "spa": 70,
+      "spd": 105,
+      "spe": 80
+    },
+    "abilities": {
+      "0": "Natural Cure",
+      "H": "Cloud Nine"
+    },
+    "heightm": 1.1,
+    "weightkg": 20.6,
+    "tier": "OU"
+  },
+  "altariamega": {
+    "id": "altariamega",
+    "name": "Altaria-Mega",
+    "num": 334,
+    "types": [
+      "Dragon",
+      "Fairy"
+    ],
+    "baseStats": {
+      "hp": 75,
+      "atk": 110,
+      "def": 110,
+      "spa": 110,
+      "spd": 105,
+      "spe": 80
+    },
+    "abilities": {
+      "0": "Pixilate"
+    },
+    "heightm": 1.5,
+    "weightkg": 20.6,
+    "tier": "OU",
+    "baseSpecies": "Altaria",
+    "forme": "Mega"
+  },
+  "milotic": {
+    "id": "milotic",
+    "name": "Milotic",
+    "num": 350,
+    "types": [
+      "Water"
+    ],
+    "baseStats": {
+      "hp": 95,
+      "atk": 60,
+      "def": 79,
+      "spa": 100,
+      "spd": 125,
+      "spe": 81
+    },
+    "abilities": {
+      "0": "Marvel Scale",
+      "1": "Competitive",
+      "H": "Cute Charm"
+    },
+    "heightm": 6.2,
+    "weightkg": 162,
+    "tier": "OU"
+  },
+  "castform": {
+    "id": "castform",
+    "name": "Castform",
+    "num": 351,
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 70,
+      "atk": 70,
+      "def": 70,
+      "spa": 70,
+      "spd": 70,
+      "spe": 70
+    },
+    "abilities": {
+      "0": "Forecast"
+    },
+    "heightm": 0.3,
+    "weightkg": 0.8,
+    "tier": "OU"
+  },
+  "castformsunny": {
+    "id": "castformsunny",
+    "name": "Castform-Sunny",
+    "num": 351,
+    "types": [
+      "Fire"
+    ],
+    "baseStats": {
+      "hp": 70,
+      "atk": 70,
+      "def": 70,
+      "spa": 70,
+      "spd": 70,
+      "spe": 70
+    },
+    "abilities": {
+      "0": "Forecast"
+    },
+    "heightm": 0.3,
+    "weightkg": 0.8,
+    "tier": "OU",
+    "baseSpecies": "Castform",
+    "forme": "Sunny"
+  },
+  "castformrainy": {
+    "id": "castformrainy",
+    "name": "Castform-Rainy",
+    "num": 351,
+    "types": [
+      "Water"
+    ],
+    "baseStats": {
+      "hp": 70,
+      "atk": 70,
+      "def": 70,
+      "spa": 70,
+      "spd": 70,
+      "spe": 70
+    },
+    "abilities": {
+      "0": "Forecast"
+    },
+    "heightm": 0.3,
+    "weightkg": 0.8,
+    "tier": "OU",
+    "baseSpecies": "Castform",
+    "forme": "Rainy"
+  },
+  "castformsnowy": {
+    "id": "castformsnowy",
+    "name": "Castform-Snowy",
+    "num": 351,
+    "types": [
+      "Ice"
+    ],
+    "baseStats": {
+      "hp": 70,
+      "atk": 70,
+      "def": 70,
+      "spa": 70,
+      "spd": 70,
+      "spe": 70
+    },
+    "abilities": {
+      "0": "Forecast"
+    },
+    "heightm": 0.3,
+    "weightkg": 0.8,
+    "tier": "OU",
+    "baseSpecies": "Castform",
+    "forme": "Snowy"
+  },
+  "banette": {
+    "id": "banette",
+    "name": "Banette",
+    "num": 354,
+    "types": [
+      "Ghost"
+    ],
+    "baseStats": {
+      "hp": 64,
+      "atk": 115,
+      "def": 65,
+      "spa": 83,
+      "spd": 63,
+      "spe": 65
+    },
+    "abilities": {
+      "0": "Insomnia",
+      "1": "Frisk",
+      "H": "Cursed Body"
+    },
+    "heightm": 1.1,
+    "weightkg": 12.5,
+    "tier": "OU"
+  },
+  "banettemega": {
+    "id": "banettemega",
+    "name": "Banette-Mega",
+    "num": 354,
+    "types": [
+      "Ghost"
+    ],
+    "baseStats": {
+      "hp": 64,
+      "atk": 165,
+      "def": 75,
+      "spa": 93,
+      "spd": 83,
+      "spe": 75
+    },
+    "abilities": {
+      "0": "Prankster"
+    },
+    "heightm": 1.2,
+    "weightkg": 13,
+    "tier": "OU",
+    "baseSpecies": "Banette",
+    "forme": "Mega"
+  },
+  "chimecho": {
+    "id": "chimecho",
+    "name": "Chimecho",
+    "num": 358,
+    "types": [
+      "Psychic"
+    ],
+    "baseStats": {
+      "hp": 75,
+      "atk": 50,
+      "def": 80,
+      "spa": 95,
+      "spd": 90,
+      "spe": 65
+    },
+    "abilities": {
+      "0": "Levitate"
+    },
+    "heightm": 0.6,
+    "weightkg": 1,
+    "tier": "OU"
+  },
+  "chimechomega": {
+    "id": "chimechomega",
+    "name": "Chimecho-Mega",
+    "num": 358,
+    "types": [
+      "Psychic",
+      "Steel"
+    ],
+    "baseStats": {
+      "hp": 75,
+      "atk": 50,
+      "def": 110,
+      "spa": 135,
+      "spd": 120,
+      "spe": 65
+    },
+    "abilities": {
+      "0": "Levitate"
+    },
+    "heightm": 1.2,
+    "weightkg": 8,
+    "tier": "OU",
+    "baseSpecies": "Chimecho",
+    "forme": "Mega"
+  },
+  "absol": {
+    "id": "absol",
+    "name": "Absol",
+    "num": 359,
+    "types": [
+      "Dark"
+    ],
+    "baseStats": {
+      "hp": 65,
+      "atk": 130,
+      "def": 60,
+      "spa": 75,
+      "spd": 60,
+      "spe": 75
+    },
+    "abilities": {
+      "0": "Pressure",
+      "1": "Super Luck",
+      "H": "Justified"
+    },
+    "heightm": 1.2,
+    "weightkg": 47,
+    "tier": "OU"
+  },
+  "absolmega": {
+    "id": "absolmega",
+    "name": "Absol-Mega",
+    "num": 359,
+    "types": [
+      "Dark"
+    ],
+    "baseStats": {
+      "hp": 65,
+      "atk": 150,
+      "def": 60,
+      "spa": 115,
+      "spd": 60,
+      "spe": 115
+    },
+    "abilities": {
+      "0": "Magic Bounce"
+    },
+    "heightm": 1.2,
+    "weightkg": 49,
+    "tier": "OU",
+    "baseSpecies": "Absol",
+    "forme": "Mega"
+  },
+  "glalie": {
+    "id": "glalie",
+    "name": "Glalie",
+    "num": 362,
+    "types": [
+      "Ice"
+    ],
+    "baseStats": {
+      "hp": 80,
+      "atk": 80,
+      "def": 80,
+      "spa": 80,
+      "spd": 80,
+      "spe": 80
+    },
+    "abilities": {
+      "0": "Inner Focus",
+      "1": "Ice Body",
+      "H": "Moody"
+    },
+    "heightm": 1.5,
+    "weightkg": 256.5,
+    "tier": "OU"
+  },
+  "glaliemega": {
+    "id": "glaliemega",
+    "name": "Glalie-Mega",
+    "num": 362,
+    "types": [
+      "Ice"
+    ],
+    "baseStats": {
+      "hp": 80,
+      "atk": 120,
+      "def": 80,
+      "spa": 120,
+      "spd": 80,
+      "spe": 100
+    },
+    "abilities": {
+      "0": "Refrigerate"
+    },
+    "heightm": 2.1,
+    "weightkg": 350.2,
+    "tier": "OU",
+    "baseSpecies": "Glalie",
+    "forme": "Mega"
+  },
+  "torterra": {
+    "id": "torterra",
+    "name": "Torterra",
+    "num": 389,
+    "types": [
+      "Grass",
+      "Ground"
+    ],
+    "baseStats": {
+      "hp": 95,
+      "atk": 109,
+      "def": 105,
+      "spa": 75,
+      "spd": 85,
+      "spe": 56
+    },
+    "abilities": {
+      "0": "Overgrow",
+      "H": "Shell Armor"
+    },
+    "heightm": 2.2,
+    "weightkg": 310,
+    "tier": "OU"
+  },
+  "infernape": {
+    "id": "infernape",
+    "name": "Infernape",
+    "num": 392,
+    "types": [
+      "Fire",
+      "Fighting"
+    ],
+    "baseStats": {
+      "hp": 76,
+      "atk": 104,
+      "def": 71,
+      "spa": 104,
+      "spd": 71,
+      "spe": 108
+    },
+    "abilities": {
+      "0": "Blaze",
+      "H": "Iron Fist"
+    },
+    "heightm": 1.2,
+    "weightkg": 55,
+    "tier": "OU"
+  },
+  "empoleon": {
+    "id": "empoleon",
+    "name": "Empoleon",
+    "num": 395,
+    "types": [
+      "Water",
+      "Steel"
+    ],
+    "baseStats": {
+      "hp": 84,
+      "atk": 86,
+      "def": 88,
+      "spa": 111,
+      "spd": 101,
+      "spe": 60
+    },
+    "abilities": {
+      "0": "Torrent",
+      "H": "Competitive"
+    },
+    "heightm": 1.7,
+    "weightkg": 84.5,
+    "tier": "OU"
+  },
+  "luxray": {
+    "id": "luxray",
+    "name": "Luxray",
+    "num": 405,
+    "types": [
+      "Electric"
+    ],
+    "baseStats": {
+      "hp": 80,
+      "atk": 120,
+      "def": 79,
+      "spa": 95,
+      "spd": 79,
+      "spe": 70
+    },
+    "abilities": {
+      "0": "Rivalry",
+      "1": "Intimidate",
+      "H": "Guts"
+    },
+    "heightm": 1.4,
+    "weightkg": 42,
+    "tier": "OU"
+  },
+  "roserade": {
+    "id": "roserade",
+    "name": "Roserade",
+    "num": 407,
+    "types": [
+      "Grass",
+      "Poison"
+    ],
+    "baseStats": {
+      "hp": 60,
+      "atk": 70,
+      "def": 65,
+      "spa": 125,
+      "spd": 105,
+      "spe": 90
+    },
+    "abilities": {
+      "0": "Natural Cure",
+      "1": "Poison Point",
+      "H": "Technician"
+    },
+    "heightm": 0.9,
+    "weightkg": 14.5,
+    "tier": "OU"
+  },
+  "rampardos": {
+    "id": "rampardos",
+    "name": "Rampardos",
+    "num": 409,
+    "types": [
+      "Rock"
+    ],
+    "baseStats": {
+      "hp": 97,
+      "atk": 165,
+      "def": 60,
+      "spa": 65,
+      "spd": 50,
+      "spe": 58
+    },
+    "abilities": {
+      "0": "Mold Breaker",
+      "H": "Sheer Force"
+    },
+    "heightm": 1.6,
+    "weightkg": 102.5,
+    "tier": "OU"
+  },
+  "bastiodon": {
+    "id": "bastiodon",
+    "name": "Bastiodon",
+    "num": 411,
+    "types": [
+      "Rock",
+      "Steel"
+    ],
+    "baseStats": {
+      "hp": 60,
+      "atk": 52,
+      "def": 168,
+      "spa": 47,
+      "spd": 138,
+      "spe": 30
+    },
+    "abilities": {
+      "0": "Sturdy",
+      "H": "Soundproof"
+    },
+    "heightm": 1.3,
+    "weightkg": 149.5,
+    "tier": "OU"
+  },
+  "lopunny": {
+    "id": "lopunny",
+    "name": "Lopunny",
+    "num": 428,
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 65,
+      "atk": 76,
+      "def": 84,
+      "spa": 54,
+      "spd": 96,
+      "spe": 105
+    },
+    "abilities": {
+      "0": "Cute Charm",
+      "1": "Klutz",
+      "H": "Limber"
+    },
+    "heightm": 1.2,
+    "weightkg": 33.3,
+    "tier": "OU"
+  },
+  "lopunnymega": {
+    "id": "lopunnymega",
+    "name": "Lopunny-Mega",
+    "num": 428,
+    "types": [
+      "Normal",
+      "Fighting"
+    ],
+    "baseStats": {
+      "hp": 65,
+      "atk": 136,
+      "def": 94,
+      "spa": 54,
+      "spd": 96,
+      "spe": 135
+    },
+    "abilities": {
+      "0": "Scrappy"
+    },
+    "heightm": 1.3,
+    "weightkg": 28.3,
+    "tier": "OU",
+    "baseSpecies": "Lopunny",
+    "forme": "Mega"
+  },
+  "spiritomb": {
+    "id": "spiritomb",
+    "name": "Spiritomb",
+    "num": 442,
+    "types": [
+      "Ghost",
+      "Dark"
+    ],
+    "baseStats": {
+      "hp": 50,
+      "atk": 92,
+      "def": 108,
+      "spa": 92,
+      "spd": 108,
+      "spe": 35
+    },
+    "abilities": {
+      "0": "Pressure",
+      "H": "Infiltrator"
+    },
+    "heightm": 1,
+    "weightkg": 108,
+    "tier": "OU"
+  },
+  "garchomp": {
+    "id": "garchomp",
+    "name": "Garchomp",
+    "num": 445,
+    "types": [
+      "Dragon",
+      "Ground"
+    ],
+    "baseStats": {
+      "hp": 108,
+      "atk": 130,
+      "def": 95,
+      "spa": 80,
+      "spd": 85,
+      "spe": 102
+    },
+    "abilities": {
+      "0": "Sand Veil",
+      "H": "Rough Skin"
+    },
+    "heightm": 1.9,
+    "weightkg": 95,
+    "tier": "OU"
+  },
+  "garchompmega": {
+    "id": "garchompmega",
+    "name": "Garchomp-Mega",
+    "num": 445,
+    "types": [
+      "Dragon",
+      "Ground"
+    ],
+    "baseStats": {
+      "hp": 108,
+      "atk": 170,
+      "def": 115,
+      "spa": 120,
+      "spd": 95,
+      "spe": 92
+    },
+    "abilities": {
+      "0": "Sand Force"
+    },
+    "heightm": 1.9,
+    "weightkg": 95,
+    "tier": "OU",
+    "baseSpecies": "Garchomp",
+    "forme": "Mega"
+  },
+  "lucario": {
+    "id": "lucario",
+    "name": "Lucario",
+    "num": 448,
+    "types": [
+      "Fighting",
+      "Steel"
+    ],
+    "baseStats": {
+      "hp": 70,
+      "atk": 110,
+      "def": 70,
+      "spa": 115,
+      "spd": 70,
+      "spe": 90
+    },
+    "abilities": {
+      "0": "Steadfast",
+      "1": "Inner Focus",
+      "H": "Justified"
+    },
+    "heightm": 1.2,
+    "weightkg": 54,
+    "tier": "OU"
+  },
+  "lucariomega": {
+    "id": "lucariomega",
+    "name": "Lucario-Mega",
+    "num": 448,
+    "types": [
+      "Fighting",
+      "Steel"
+    ],
+    "baseStats": {
+      "hp": 70,
+      "atk": 145,
+      "def": 88,
+      "spa": 140,
+      "spd": 70,
+      "spe": 112
+    },
+    "abilities": {
+      "0": "Adaptability"
+    },
+    "heightm": 1.3,
+    "weightkg": 57.5,
+    "tier": "OU",
+    "baseSpecies": "Lucario",
+    "forme": "Mega"
+  },
+  "hippowdon": {
+    "id": "hippowdon",
+    "name": "Hippowdon",
+    "num": 450,
+    "types": [
+      "Ground"
+    ],
+    "baseStats": {
+      "hp": 108,
+      "atk": 112,
+      "def": 118,
+      "spa": 68,
+      "spd": 72,
+      "spe": 47
+    },
+    "abilities": {
+      "0": "Sand Stream",
+      "H": "Sand Force"
+    },
+    "heightm": 2,
+    "weightkg": 300,
+    "tier": "OU"
+  },
+  "toxicroak": {
+    "id": "toxicroak",
+    "name": "Toxicroak",
+    "num": 454,
+    "types": [
+      "Poison",
+      "Fighting"
+    ],
+    "baseStats": {
+      "hp": 83,
+      "atk": 106,
+      "def": 65,
+      "spa": 86,
+      "spd": 65,
+      "spe": 85
+    },
+    "abilities": {
+      "0": "Anticipation",
+      "1": "Dry Skin",
+      "H": "Poison Touch"
+    },
+    "heightm": 1.3,
+    "weightkg": 44.4,
+    "tier": "OU"
+  },
+  "abomasnow": {
+    "id": "abomasnow",
+    "name": "Abomasnow",
+    "num": 460,
+    "types": [
+      "Grass",
+      "Ice"
+    ],
+    "baseStats": {
+      "hp": 90,
+      "atk": 92,
+      "def": 75,
+      "spa": 92,
+      "spd": 85,
+      "spe": 60
+    },
+    "abilities": {
+      "0": "Snow Warning",
+      "H": "Soundproof"
+    },
+    "heightm": 2.2,
+    "weightkg": 135.5,
+    "tier": "OU"
+  },
+  "abomasnowmega": {
+    "id": "abomasnowmega",
+    "name": "Abomasnow-Mega",
+    "num": 460,
+    "types": [
+      "Grass",
+      "Ice"
+    ],
+    "baseStats": {
+      "hp": 90,
+      "atk": 132,
+      "def": 105,
+      "spa": 132,
+      "spd": 105,
+      "spe": 30
+    },
+    "abilities": {
+      "0": "Snow Warning"
+    },
+    "heightm": 2.7,
+    "weightkg": 185,
+    "tier": "OU",
+    "baseSpecies": "Abomasnow",
+    "forme": "Mega"
+  },
+  "weavile": {
+    "id": "weavile",
+    "name": "Weavile",
+    "num": 461,
+    "types": [
+      "Dark",
+      "Ice"
+    ],
+    "baseStats": {
+      "hp": 70,
+      "atk": 120,
+      "def": 65,
+      "spa": 45,
+      "spd": 85,
+      "spe": 125
+    },
+    "abilities": {
+      "0": "Pressure",
+      "H": "Pickpocket"
+    },
+    "heightm": 1.1,
+    "weightkg": 34,
+    "tier": "OU"
+  },
+  "rhyperior": {
+    "id": "rhyperior",
+    "name": "Rhyperior",
+    "num": 464,
+    "types": [
+      "Ground",
+      "Rock"
+    ],
+    "baseStats": {
+      "hp": 115,
+      "atk": 140,
+      "def": 130,
+      "spa": 55,
+      "spd": 55,
+      "spe": 40
+    },
+    "abilities": {
+      "0": "Lightning Rod",
+      "1": "Solid Rock",
+      "H": "Reckless"
+    },
+    "heightm": 2.4,
+    "weightkg": 282.8,
+    "tier": "OU"
+  },
+  "leafeon": {
+    "id": "leafeon",
+    "name": "Leafeon",
+    "num": 470,
+    "types": [
+      "Grass"
+    ],
+    "baseStats": {
+      "hp": 65,
+      "atk": 110,
+      "def": 130,
+      "spa": 60,
+      "spd": 65,
+      "spe": 95
+    },
+    "abilities": {
+      "0": "Leaf Guard",
+      "H": "Chlorophyll"
+    },
+    "heightm": 1,
+    "weightkg": 25.5,
+    "tier": "OU"
+  },
+  "glaceon": {
+    "id": "glaceon",
+    "name": "Glaceon",
+    "num": 471,
+    "types": [
+      "Ice"
+    ],
+    "baseStats": {
+      "hp": 65,
+      "atk": 60,
+      "def": 110,
+      "spa": 130,
+      "spd": 95,
+      "spe": 65
+    },
+    "abilities": {
+      "0": "Snow Cloak",
+      "H": "Ice Body"
+    },
+    "heightm": 0.8,
+    "weightkg": 25.9,
+    "tier": "OU"
+  },
+  "gliscor": {
+    "id": "gliscor",
+    "name": "Gliscor",
+    "num": 472,
+    "types": [
+      "Ground",
+      "Flying"
+    ],
+    "baseStats": {
+      "hp": 75,
+      "atk": 95,
+      "def": 125,
+      "spa": 45,
+      "spd": 75,
+      "spe": 95
+    },
+    "abilities": {
+      "0": "Hyper Cutter",
+      "1": "Sand Veil",
+      "H": "Poison Heal"
+    },
+    "heightm": 2,
+    "weightkg": 42.5,
+    "tier": "OU"
+  },
+  "mamoswine": {
+    "id": "mamoswine",
+    "name": "Mamoswine",
+    "num": 473,
+    "types": [
+      "Ice",
+      "Ground"
+    ],
+    "baseStats": {
+      "hp": 110,
+      "atk": 130,
+      "def": 80,
+      "spa": 70,
+      "spd": 60,
+      "spe": 80
+    },
+    "abilities": {
+      "0": "Oblivious",
+      "1": "Snow Cloak",
+      "H": "Thick Fat"
+    },
+    "heightm": 2.5,
+    "weightkg": 291,
+    "tier": "OU"
+  },
+  "gallade": {
+    "id": "gallade",
+    "name": "Gallade",
+    "num": 475,
+    "types": [
+      "Psychic",
+      "Fighting"
+    ],
+    "baseStats": {
+      "hp": 68,
+      "atk": 125,
+      "def": 65,
+      "spa": 65,
+      "spd": 115,
+      "spe": 80
+    },
+    "abilities": {
+      "0": "Steadfast",
+      "1": "Sharpness",
+      "H": "Justified"
+    },
+    "heightm": 1.6,
+    "weightkg": 52,
+    "tier": "OU"
+  },
+  "gallademega": {
+    "id": "gallademega",
+    "name": "Gallade-Mega",
+    "num": 475,
+    "types": [
+      "Psychic",
+      "Fighting"
+    ],
+    "baseStats": {
+      "hp": 68,
+      "atk": 165,
+      "def": 95,
+      "spa": 65,
+      "spd": 115,
+      "spe": 110
+    },
+    "abilities": {
+      "0": "Inner Focus"
+    },
+    "heightm": 1.6,
+    "weightkg": 56.4,
+    "tier": "OU",
+    "baseSpecies": "Gallade",
+    "forme": "Mega"
+  },
+  "froslass": {
+    "id": "froslass",
+    "name": "Froslass",
+    "num": 478,
+    "types": [
+      "Ice",
+      "Ghost"
+    ],
+    "baseStats": {
+      "hp": 70,
+      "atk": 80,
+      "def": 70,
+      "spa": 80,
+      "spd": 70,
+      "spe": 110
+    },
+    "abilities": {
+      "0": "Snow Cloak",
+      "H": "Cursed Body"
+    },
+    "heightm": 1.3,
+    "weightkg": 26.6,
+    "tier": "OU"
+  },
+  "froslassmega": {
+    "id": "froslassmega",
+    "name": "Froslass-Mega",
+    "num": 478,
+    "types": [
+      "Ice",
+      "Ghost"
+    ],
+    "baseStats": {
+      "hp": 70,
+      "atk": 80,
+      "def": 70,
+      "spa": 140,
+      "spd": 100,
+      "spe": 120
+    },
+    "abilities": {
+      "0": "Snow Warning"
+    },
+    "heightm": 2.6,
+    "weightkg": 29.6,
+    "tier": "OU",
+    "baseSpecies": "Froslass",
+    "forme": "Mega"
+  },
+  "rotom": {
+    "id": "rotom",
+    "name": "Rotom",
+    "num": 479,
+    "types": [
+      "Electric",
+      "Ghost"
+    ],
+    "baseStats": {
+      "hp": 50,
+      "atk": 50,
+      "def": 77,
+      "spa": 95,
+      "spd": 77,
+      "spe": 91
+    },
+    "abilities": {
+      "0": "Levitate"
+    },
+    "heightm": 0.3,
+    "weightkg": 0.3,
+    "tier": "OU"
+  },
+  "rotomheat": {
+    "id": "rotomheat",
+    "name": "Rotom-Heat",
+    "num": 479,
+    "types": [
+      "Electric",
+      "Fire"
+    ],
+    "baseStats": {
+      "hp": 50,
+      "atk": 65,
+      "def": 107,
+      "spa": 105,
+      "spd": 107,
+      "spe": 86
+    },
+    "abilities": {
+      "0": "Levitate"
+    },
+    "heightm": 0.3,
+    "weightkg": 0.3,
+    "tier": "OU",
+    "baseSpecies": "Rotom",
+    "forme": "Heat"
+  },
+  "rotomwash": {
+    "id": "rotomwash",
+    "name": "Rotom-Wash",
+    "num": 479,
+    "types": [
+      "Electric",
+      "Water"
+    ],
+    "baseStats": {
+      "hp": 50,
+      "atk": 65,
+      "def": 107,
+      "spa": 105,
+      "spd": 107,
+      "spe": 86
+    },
+    "abilities": {
+      "0": "Levitate"
+    },
+    "heightm": 0.3,
+    "weightkg": 0.3,
+    "tier": "OU",
+    "baseSpecies": "Rotom",
+    "forme": "Wash"
+  },
+  "rotomfrost": {
+    "id": "rotomfrost",
+    "name": "Rotom-Frost",
+    "num": 479,
+    "types": [
+      "Electric",
+      "Ice"
+    ],
+    "baseStats": {
+      "hp": 50,
+      "atk": 65,
+      "def": 107,
+      "spa": 105,
+      "spd": 107,
+      "spe": 86
+    },
+    "abilities": {
+      "0": "Levitate"
+    },
+    "heightm": 0.3,
+    "weightkg": 0.3,
+    "tier": "OU",
+    "baseSpecies": "Rotom",
+    "forme": "Frost"
+  },
+  "rotomfan": {
+    "id": "rotomfan",
+    "name": "Rotom-Fan",
+    "num": 479,
+    "types": [
+      "Electric",
+      "Flying"
+    ],
+    "baseStats": {
+      "hp": 50,
+      "atk": 65,
+      "def": 107,
+      "spa": 105,
+      "spd": 107,
+      "spe": 86
+    },
+    "abilities": {
+      "0": "Levitate"
+    },
+    "heightm": 0.3,
+    "weightkg": 0.3,
+    "tier": "OU",
+    "baseSpecies": "Rotom",
+    "forme": "Fan"
+  },
+  "rotommow": {
+    "id": "rotommow",
+    "name": "Rotom-Mow",
+    "num": 479,
+    "types": [
+      "Electric",
+      "Grass"
+    ],
+    "baseStats": {
+      "hp": 50,
+      "atk": 65,
+      "def": 107,
+      "spa": 105,
+      "spd": 107,
+      "spe": 86
+    },
+    "abilities": {
+      "0": "Levitate"
+    },
+    "heightm": 0.3,
+    "weightkg": 0.3,
+    "tier": "OU",
+    "baseSpecies": "Rotom",
+    "forme": "Mow"
+  },
+  "serperior": {
+    "id": "serperior",
+    "name": "Serperior",
+    "num": 497,
+    "types": [
+      "Grass"
+    ],
+    "baseStats": {
+      "hp": 75,
+      "atk": 75,
+      "def": 95,
+      "spa": 75,
+      "spd": 95,
+      "spe": 113
+    },
+    "abilities": {
+      "0": "Overgrow",
+      "H": "Contrary"
+    },
+    "heightm": 3.3,
+    "weightkg": 63,
+    "tier": "OU"
+  },
+  "emboar": {
+    "id": "emboar",
+    "name": "Emboar",
+    "num": 500,
+    "types": [
+      "Fire",
+      "Fighting"
+    ],
+    "baseStats": {
+      "hp": 110,
+      "atk": 123,
+      "def": 65,
+      "spa": 100,
+      "spd": 65,
+      "spe": 65
+    },
+    "abilities": {
+      "0": "Blaze",
+      "H": "Reckless"
+    },
+    "heightm": 1.6,
+    "weightkg": 150,
+    "tier": "OU"
+  },
+  "emboarmega": {
+    "id": "emboarmega",
+    "name": "Emboar-Mega",
+    "num": 500,
+    "types": [
+      "Fire",
+      "Fighting"
+    ],
+    "baseStats": {
+      "hp": 110,
+      "atk": 148,
+      "def": 75,
+      "spa": 110,
+      "spd": 110,
+      "spe": 75
+    },
+    "abilities": {
+      "0": "Mold Breaker"
+    },
+    "heightm": 1.8,
+    "weightkg": 180.3,
+    "tier": "OU",
+    "baseSpecies": "Emboar",
+    "forme": "Mega"
+  },
+  "samurott": {
+    "id": "samurott",
+    "name": "Samurott",
+    "num": 503,
+    "types": [
+      "Water"
+    ],
+    "baseStats": {
+      "hp": 95,
+      "atk": 100,
+      "def": 85,
+      "spa": 108,
+      "spd": 70,
+      "spe": 70
+    },
+    "abilities": {
+      "0": "Torrent",
+      "H": "Shell Armor"
+    },
+    "heightm": 1.5,
+    "weightkg": 94.6,
+    "tier": "OU"
+  },
+  "samurotthisui": {
+    "id": "samurotthisui",
+    "name": "Samurott-Hisui",
+    "num": 503,
+    "types": [
+      "Water",
+      "Dark"
+    ],
+    "baseStats": {
+      "hp": 90,
+      "atk": 108,
+      "def": 80,
+      "spa": 100,
+      "spd": 65,
+      "spe": 85
+    },
+    "abilities": {
+      "0": "Torrent",
+      "H": "Sharpness"
+    },
+    "heightm": 1.5,
+    "weightkg": 58.2,
+    "tier": "OU",
+    "baseSpecies": "Samurott",
+    "forme": "Hisui"
+  },
+  "patrat": {
+    "id": "patrat",
+    "name": "Patrat",
+    "num": 504,
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 45,
+      "atk": 55,
+      "def": 39,
+      "spa": 35,
+      "spd": 39,
+      "spe": 42
+    },
+    "abilities": {
+      "0": "Run Away",
+      "1": "Keen Eye",
+      "H": "Analytic"
+    },
+    "heightm": 0.5,
+    "weightkg": 11.6,
+    "tier": "OU"
+  },
+  "watchog": {
+    "id": "watchog",
+    "name": "Watchog",
+    "num": 505,
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 60,
+      "atk": 85,
+      "def": 69,
+      "spa": 60,
+      "spd": 69,
+      "spe": 77
+    },
+    "abilities": {
+      "0": "Illuminate",
+      "1": "Keen Eye",
+      "H": "Analytic"
+    },
+    "heightm": 1.1,
+    "weightkg": 27,
+    "tier": "OU"
+  },
+  "liepard": {
+    "id": "liepard",
+    "name": "Liepard",
+    "num": 510,
+    "types": [
+      "Dark"
+    ],
+    "baseStats": {
+      "hp": 64,
+      "atk": 88,
+      "def": 50,
+      "spa": 88,
+      "spd": 50,
+      "spe": 106
+    },
+    "abilities": {
+      "0": "Limber",
+      "1": "Unburden",
+      "H": "Prankster"
+    },
+    "heightm": 1.1,
+    "weightkg": 37.5,
+    "tier": "OU"
+  },
+  "simisage": {
+    "id": "simisage",
+    "name": "Simisage",
+    "num": 512,
+    "types": [
+      "Grass"
+    ],
+    "baseStats": {
+      "hp": 75,
+      "atk": 98,
+      "def": 63,
+      "spa": 98,
+      "spd": 63,
+      "spe": 101
+    },
+    "abilities": {
+      "0": "Gluttony",
+      "H": "Overgrow"
+    },
+    "heightm": 1.1,
+    "weightkg": 30.5,
+    "tier": "OU"
+  },
+  "simisear": {
+    "id": "simisear",
+    "name": "Simisear",
+    "num": 514,
+    "types": [
+      "Fire"
+    ],
+    "baseStats": {
+      "hp": 75,
+      "atk": 98,
+      "def": 63,
+      "spa": 98,
+      "spd": 63,
+      "spe": 101
+    },
+    "abilities": {
+      "0": "Gluttony",
+      "H": "Blaze"
+    },
+    "heightm": 1,
+    "weightkg": 28,
+    "tier": "OU"
+  },
+  "simipour": {
+    "id": "simipour",
+    "name": "Simipour",
+    "num": 516,
+    "types": [
+      "Water"
+    ],
+    "baseStats": {
+      "hp": 75,
+      "atk": 98,
+      "def": 63,
+      "spa": 98,
+      "spd": 63,
+      "spe": 101
+    },
+    "abilities": {
+      "0": "Gluttony",
+      "H": "Torrent"
+    },
+    "heightm": 1,
+    "weightkg": 29,
+    "tier": "OU"
+  },
+  "excadrill": {
+    "id": "excadrill",
+    "name": "Excadrill",
+    "num": 530,
+    "types": [
+      "Ground",
+      "Steel"
+    ],
+    "baseStats": {
+      "hp": 110,
+      "atk": 135,
+      "def": 60,
+      "spa": 50,
+      "spd": 65,
+      "spe": 88
+    },
+    "abilities": {
+      "0": "Sand Rush",
+      "1": "Sand Force",
+      "H": "Mold Breaker"
+    },
+    "heightm": 0.7,
+    "weightkg": 40.4,
+    "tier": "OU"
+  },
+  "excadrillmega": {
+    "id": "excadrillmega",
+    "name": "Excadrill-Mega",
+    "num": 530,
+    "types": [
+      "Ground",
+      "Steel"
+    ],
+    "baseStats": {
+      "hp": 110,
+      "atk": 165,
+      "def": 100,
+      "spa": 65,
+      "spd": 65,
+      "spe": 103
+    },
+    "abilities": {
+      "0": "Piercing Drill"
+    },
+    "heightm": 0.9,
+    "weightkg": 60,
+    "tier": "OU",
+    "baseSpecies": "Excadrill",
+    "forme": "Mega"
+  },
+  "audino": {
+    "id": "audino",
+    "name": "Audino",
+    "num": 531,
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 103,
+      "atk": 60,
+      "def": 86,
+      "spa": 60,
+      "spd": 86,
+      "spe": 50
+    },
+    "abilities": {
+      "0": "Healer",
+      "1": "Regenerator",
+      "H": "Klutz"
+    },
+    "heightm": 1.1,
+    "weightkg": 31,
+    "tier": "OU"
+  },
+  "audinomega": {
+    "id": "audinomega",
+    "name": "Audino-Mega",
+    "num": 531,
+    "types": [
+      "Normal",
+      "Fairy"
+    ],
+    "baseStats": {
+      "hp": 103,
+      "atk": 60,
+      "def": 126,
+      "spa": 80,
+      "spd": 126,
+      "spe": 50
+    },
+    "abilities": {
+      "0": "Healer"
+    },
+    "heightm": 1.5,
+    "weightkg": 32,
+    "tier": "OU",
+    "baseSpecies": "Audino",
+    "forme": "Mega"
+  },
+  "conkeldurr": {
+    "id": "conkeldurr",
+    "name": "Conkeldurr",
+    "num": 534,
+    "types": [
+      "Fighting"
+    ],
+    "baseStats": {
+      "hp": 105,
+      "atk": 140,
+      "def": 95,
+      "spa": 55,
+      "spd": 65,
+      "spe": 45
+    },
+    "abilities": {
+      "0": "Guts",
+      "1": "Sheer Force",
+      "H": "Iron Fist"
+    },
+    "heightm": 1.4,
+    "weightkg": 87,
+    "tier": "OU"
+  },
+  "whimsicott": {
+    "id": "whimsicott",
+    "name": "Whimsicott",
+    "num": 547,
+    "types": [
+      "Grass",
+      "Fairy"
+    ],
+    "baseStats": {
+      "hp": 60,
+      "atk": 67,
+      "def": 85,
+      "spa": 77,
+      "spd": 75,
+      "spe": 116
+    },
+    "abilities": {
+      "0": "Prankster",
+      "1": "Infiltrator",
+      "H": "Chlorophyll"
+    },
+    "heightm": 0.7,
+    "weightkg": 6.6,
+    "tier": "OU"
+  },
+  "krookodile": {
+    "id": "krookodile",
+    "name": "Krookodile",
+    "num": 553,
+    "types": [
+      "Ground",
+      "Dark"
+    ],
+    "baseStats": {
+      "hp": 95,
+      "atk": 117,
+      "def": 80,
+      "spa": 65,
+      "spd": 70,
+      "spe": 92
+    },
+    "abilities": {
+      "0": "Intimidate",
+      "1": "Moxie",
+      "H": "Anger Point"
+    },
+    "heightm": 1.5,
+    "weightkg": 96.3,
+    "tier": "OU"
+  },
+  "cofagrigus": {
+    "id": "cofagrigus",
+    "name": "Cofagrigus",
+    "num": 563,
+    "types": [
+      "Ghost"
+    ],
+    "baseStats": {
+      "hp": 58,
+      "atk": 50,
+      "def": 145,
+      "spa": 95,
+      "spd": 105,
+      "spe": 30
+    },
+    "abilities": {
+      "0": "Mummy"
+    },
+    "heightm": 1.7,
+    "weightkg": 76.5,
+    "tier": "OU"
+  },
+  "garbodor": {
+    "id": "garbodor",
+    "name": "Garbodor",
+    "num": 569,
+    "types": [
+      "Poison"
+    ],
+    "baseStats": {
+      "hp": 80,
+      "atk": 95,
+      "def": 82,
+      "spa": 60,
+      "spd": 82,
+      "spe": 75
+    },
+    "abilities": {
+      "0": "Stench",
+      "1": "Weak Armor",
+      "H": "Aftermath"
+    },
+    "heightm": 1.9,
+    "weightkg": 107.3,
+    "tier": "OU"
+  },
+  "zoroark": {
+    "id": "zoroark",
+    "name": "Zoroark",
+    "num": 571,
+    "types": [
+      "Dark"
+    ],
+    "baseStats": {
+      "hp": 60,
+      "atk": 105,
+      "def": 60,
+      "spa": 120,
+      "spd": 60,
+      "spe": 105
+    },
+    "abilities": {
+      "0": "Illusion"
+    },
+    "heightm": 1.6,
+    "weightkg": 81.1,
+    "tier": "OU"
+  },
+  "zoroarkhisui": {
+    "id": "zoroarkhisui",
+    "name": "Zoroark-Hisui",
+    "num": 571,
+    "types": [
+      "Normal",
+      "Ghost"
+    ],
+    "baseStats": {
+      "hp": 55,
+      "atk": 100,
+      "def": 60,
+      "spa": 125,
+      "spd": 60,
+      "spe": 110
+    },
+    "abilities": {
+      "0": "Illusion"
+    },
+    "heightm": 1.6,
+    "weightkg": 73,
+    "tier": "OU",
+    "baseSpecies": "Zoroark",
+    "forme": "Hisui"
+  },
+  "reuniclus": {
+    "id": "reuniclus",
+    "name": "Reuniclus",
+    "num": 579,
+    "types": [
+      "Psychic"
+    ],
+    "baseStats": {
+      "hp": 110,
+      "atk": 65,
+      "def": 75,
+      "spa": 125,
+      "spd": 85,
+      "spe": 30
+    },
+    "abilities": {
+      "0": "Overcoat",
+      "1": "Magic Guard",
+      "H": "Regenerator"
+    },
+    "heightm": 1,
+    "weightkg": 20.1,
+    "tier": "OU"
+  },
+  "vanilluxe": {
+    "id": "vanilluxe",
+    "name": "Vanilluxe",
+    "num": 584,
+    "types": [
+      "Ice"
+    ],
+    "baseStats": {
+      "hp": 71,
+      "atk": 95,
+      "def": 85,
+      "spa": 110,
+      "spd": 95,
+      "spe": 79
+    },
+    "abilities": {
+      "0": "Ice Body",
+      "1": "Snow Warning",
+      "H": "Weak Armor"
+    },
+    "heightm": 1.3,
+    "weightkg": 57.5,
+    "tier": "OU"
+  },
+  "emolga": {
+    "id": "emolga",
+    "name": "Emolga",
+    "num": 587,
+    "types": [
+      "Electric",
+      "Flying"
+    ],
+    "baseStats": {
+      "hp": 55,
+      "atk": 75,
+      "def": 60,
+      "spa": 75,
+      "spd": 60,
+      "spe": 103
+    },
+    "abilities": {
+      "0": "Static",
+      "H": "Motor Drive"
+    },
+    "heightm": 0.4,
+    "weightkg": 5,
+    "tier": "OU"
+  },
+  "chandelure": {
+    "id": "chandelure",
+    "name": "Chandelure",
+    "num": 609,
+    "types": [
+      "Ghost",
+      "Fire"
+    ],
+    "baseStats": {
+      "hp": 60,
+      "atk": 55,
+      "def": 90,
+      "spa": 145,
+      "spd": 90,
+      "spe": 80
+    },
+    "abilities": {
+      "0": "Flash Fire",
+      "1": "Flame Body",
+      "H": "Infiltrator"
+    },
+    "heightm": 1,
+    "weightkg": 34.3,
+    "tier": "OU"
+  },
+  "chandeluremega": {
+    "id": "chandeluremega",
+    "name": "Chandelure-Mega",
+    "num": 609,
+    "types": [
+      "Ghost",
+      "Fire"
+    ],
+    "baseStats": {
+      "hp": 60,
+      "atk": 75,
+      "def": 110,
+      "spa": 175,
+      "spd": 110,
+      "spe": 90
+    },
+    "abilities": {
+      "0": "Infiltrator"
+    },
+    "heightm": 2.5,
+    "weightkg": 69.6,
+    "tier": "OU",
+    "baseSpecies": "Chandelure",
+    "forme": "Mega"
+  },
+  "beartic": {
+    "id": "beartic",
+    "name": "Beartic",
+    "num": 614,
+    "types": [
+      "Ice"
+    ],
+    "baseStats": {
+      "hp": 95,
+      "atk": 130,
+      "def": 80,
+      "spa": 70,
+      "spd": 80,
+      "spe": 50
+    },
+    "abilities": {
+      "0": "Snow Cloak",
+      "1": "Slush Rush",
+      "H": "Swift Swim"
+    },
+    "heightm": 2.6,
+    "weightkg": 260,
+    "tier": "OU"
+  },
+  "stunfisk": {
+    "id": "stunfisk",
+    "name": "Stunfisk",
+    "num": 618,
+    "types": [
+      "Ground",
+      "Electric"
+    ],
+    "baseStats": {
+      "hp": 109,
+      "atk": 66,
+      "def": 84,
+      "spa": 81,
+      "spd": 99,
+      "spe": 32
+    },
+    "abilities": {
+      "0": "Static",
+      "1": "Limber",
+      "H": "Sand Veil"
+    },
+    "heightm": 0.7,
+    "weightkg": 11,
+    "tier": "OU"
+  },
+  "stunfiskgalar": {
+    "id": "stunfiskgalar",
+    "name": "Stunfisk-Galar",
+    "num": 618,
+    "types": [
+      "Ground",
+      "Steel"
+    ],
+    "baseStats": {
+      "hp": 109,
+      "atk": 81,
+      "def": 99,
+      "spa": 66,
+      "spd": 84,
+      "spe": 32
+    },
+    "abilities": {
+      "0": "Mimicry"
+    },
+    "heightm": 0.7,
+    "weightkg": 20.5,
+    "tier": "OU",
+    "baseSpecies": "Stunfisk",
+    "forme": "Galar"
+  },
+  "golurk": {
+    "id": "golurk",
+    "name": "Golurk",
+    "num": 623,
+    "types": [
+      "Ground",
+      "Ghost"
+    ],
+    "baseStats": {
+      "hp": 89,
+      "atk": 124,
+      "def": 80,
+      "spa": 55,
+      "spd": 80,
+      "spe": 55
+    },
+    "abilities": {
+      "0": "Iron Fist",
+      "1": "Klutz",
+      "H": "No Guard"
+    },
+    "heightm": 2.8,
+    "weightkg": 330,
+    "tier": "OU"
+  },
+  "golurkmega": {
+    "id": "golurkmega",
+    "name": "Golurk-Mega",
+    "num": 623,
+    "types": [
+      "Ground",
+      "Ghost"
+    ],
+    "baseStats": {
+      "hp": 89,
+      "atk": 159,
+      "def": 105,
+      "spa": 70,
+      "spd": 105,
+      "spe": 55
+    },
+    "abilities": {
+      "0": "Unseen Fist"
+    },
+    "heightm": 4,
+    "weightkg": 330,
+    "tier": "OU",
+    "baseSpecies": "Golurk",
+    "forme": "Mega"
+  },
+  "hydreigon": {
+    "id": "hydreigon",
+    "name": "Hydreigon",
+    "num": 635,
+    "types": [
+      "Dark",
+      "Dragon"
+    ],
+    "baseStats": {
+      "hp": 92,
+      "atk": 105,
+      "def": 90,
+      "spa": 125,
+      "spd": 90,
+      "spe": 98
+    },
+    "abilities": {
+      "0": "Levitate"
+    },
+    "heightm": 1.8,
+    "weightkg": 160,
+    "tier": "OU"
+  },
+  "volcarona": {
+    "id": "volcarona",
+    "name": "Volcarona",
+    "num": 637,
+    "types": [
+      "Bug",
+      "Fire"
+    ],
+    "baseStats": {
+      "hp": 85,
+      "atk": 60,
+      "def": 65,
+      "spa": 135,
+      "spd": 105,
+      "spe": 100
+    },
+    "abilities": {
+      "0": "Flame Body",
+      "H": "Swarm"
+    },
+    "heightm": 1.6,
+    "weightkg": 46,
+    "tier": "OU"
+  },
+  "chesnaught": {
+    "id": "chesnaught",
+    "name": "Chesnaught",
+    "num": 652,
+    "types": [
+      "Grass",
+      "Fighting"
+    ],
+    "baseStats": {
+      "hp": 88,
+      "atk": 107,
+      "def": 122,
+      "spa": 74,
+      "spd": 75,
+      "spe": 64
+    },
+    "abilities": {
+      "0": "Overgrow",
+      "H": "Bulletproof"
+    },
+    "heightm": 1.6,
+    "weightkg": 90,
+    "tier": "OU"
+  },
+  "chesnaughtmega": {
+    "id": "chesnaughtmega",
+    "name": "Chesnaught-Mega",
+    "num": 652,
+    "types": [
+      "Grass",
+      "Fighting"
+    ],
+    "baseStats": {
+      "hp": 88,
+      "atk": 137,
+      "def": 172,
+      "spa": 74,
+      "spd": 115,
+      "spe": 44
+    },
+    "abilities": {
+      "0": "Bulletproof"
+    },
+    "heightm": 1.6,
+    "weightkg": 90,
+    "tier": "OU",
+    "baseSpecies": "Chesnaught",
+    "forme": "Mega"
+  },
+  "delphox": {
+    "id": "delphox",
+    "name": "Delphox",
+    "num": 655,
+    "types": [
+      "Fire",
+      "Psychic"
+    ],
+    "baseStats": {
+      "hp": 75,
+      "atk": 69,
+      "def": 72,
+      "spa": 114,
+      "spd": 100,
+      "spe": 104
+    },
+    "abilities": {
+      "0": "Blaze",
+      "H": "Magician"
+    },
+    "heightm": 1.5,
+    "weightkg": 39,
+    "tier": "OU"
+  },
+  "delphoxmega": {
+    "id": "delphoxmega",
+    "name": "Delphox-Mega",
+    "num": 655,
+    "types": [
+      "Fire",
+      "Psychic"
+    ],
+    "baseStats": {
+      "hp": 75,
+      "atk": 69,
+      "def": 72,
+      "spa": 159,
+      "spd": 125,
+      "spe": 134
+    },
+    "abilities": {
+      "0": "Levitate"
+    },
+    "heightm": 1.5,
+    "weightkg": 39,
+    "tier": "OU",
+    "baseSpecies": "Delphox",
+    "forme": "Mega"
+  },
+  "greninja": {
+    "id": "greninja",
+    "name": "Greninja",
+    "num": 658,
+    "types": [
+      "Water",
+      "Dark"
+    ],
+    "baseStats": {
+      "hp": 72,
+      "atk": 95,
+      "def": 67,
+      "spa": 103,
+      "spd": 71,
+      "spe": 122
+    },
+    "abilities": {
+      "0": "Torrent",
+      "H": "Protean",
+      "S": "Battle Bond"
+    },
+    "heightm": 1.5,
+    "weightkg": 40,
+    "tier": "OU"
+  },
+  "greninjaash": {
+    "id": "greninjaash",
+    "name": "Greninja-Ash",
+    "num": 658,
+    "types": [
+      "Water",
+      "Dark"
+    ],
+    "baseStats": {
+      "hp": 72,
+      "atk": 145,
+      "def": 67,
+      "spa": 153,
+      "spd": 71,
+      "spe": 132
+    },
+    "abilities": {
+      "0": "Battle Bond"
+    },
+    "heightm": 1.5,
+    "weightkg": 40,
+    "tier": "OU",
+    "baseSpecies": "Greninja",
+    "forme": "Ash"
+  },
+  "greninjamega": {
+    "id": "greninjamega",
+    "name": "Greninja-Mega",
+    "num": 658,
+    "types": [
+      "Water",
+      "Dark"
+    ],
+    "baseStats": {
+      "hp": 72,
+      "atk": 125,
+      "def": 77,
+      "spa": 133,
+      "spd": 81,
+      "spe": 142
+    },
+    "abilities": {
+      "0": "Protean"
+    },
+    "heightm": 1.5,
+    "weightkg": 40,
+    "tier": "OU",
+    "baseSpecies": "Greninja",
+    "forme": "Mega"
+  },
+  "diggersby": {
+    "id": "diggersby",
+    "name": "Diggersby",
+    "num": 660,
+    "types": [
+      "Normal",
+      "Ground"
+    ],
+    "baseStats": {
+      "hp": 85,
+      "atk": 56,
+      "def": 77,
+      "spa": 50,
+      "spd": 77,
+      "spe": 78
+    },
+    "abilities": {
+      "0": "Pickup",
+      "1": "Cheek Pouch",
+      "H": "Huge Power"
+    },
+    "heightm": 1,
+    "weightkg": 42.4,
+    "tier": "OU"
+  },
+  "talonflame": {
+    "id": "talonflame",
+    "name": "Talonflame",
+    "num": 663,
+    "types": [
+      "Fire",
+      "Flying"
+    ],
+    "baseStats": {
+      "hp": 78,
+      "atk": 81,
+      "def": 71,
+      "spa": 74,
+      "spd": 69,
+      "spe": 126
+    },
+    "abilities": {
+      "0": "Flame Body",
+      "H": "Gale Wings"
+    },
+    "heightm": 1.2,
+    "weightkg": 24.5,
+    "tier": "OU"
+  },
+  "vivillon": {
+    "id": "vivillon",
+    "name": "Vivillon",
+    "num": 666,
+    "types": [
+      "Bug",
+      "Flying"
+    ],
+    "baseStats": {
+      "hp": 80,
+      "atk": 52,
+      "def": 50,
+      "spa": 90,
+      "spd": 50,
+      "spe": 89
+    },
+    "abilities": {
+      "0": "Shield Dust",
+      "1": "Compound Eyes",
+      "H": "Friend Guard"
+    },
+    "heightm": 1.2,
+    "weightkg": 17,
+    "tier": "OU"
+  },
+  "vivillonicysnow": {
+    "id": "vivillonicysnow",
+    "name": "Vivillon-Icy Snow",
+    "num": 666,
+    "types": [
+      "Bug",
+      "Flying"
+    ],
+    "baseStats": {
+      "hp": 80,
+      "atk": 52,
+      "def": 50,
+      "spa": 90,
+      "spd": 50,
+      "spe": 89
+    },
+    "abilities": {
+      "0": "Shield Dust",
+      "1": "Compound Eyes",
+      "H": "Friend Guard"
+    },
+    "heightm": 1.2,
+    "weightkg": 17,
+    "tier": "OU",
+    "baseSpecies": "Vivillon",
+    "forme": "Icy Snow"
+  },
+  "vivillonpolar": {
+    "id": "vivillonpolar",
+    "name": "Vivillon-Polar",
+    "num": 666,
+    "types": [
+      "Bug",
+      "Flying"
+    ],
+    "baseStats": {
+      "hp": 80,
+      "atk": 52,
+      "def": 50,
+      "spa": 90,
+      "spd": 50,
+      "spe": 89
+    },
+    "abilities": {
+      "0": "Shield Dust",
+      "1": "Compound Eyes",
+      "H": "Friend Guard"
+    },
+    "heightm": 1.2,
+    "weightkg": 17,
+    "tier": "OU",
+    "baseSpecies": "Vivillon",
+    "forme": "Polar"
+  },
+  "vivillontundra": {
+    "id": "vivillontundra",
+    "name": "Vivillon-Tundra",
+    "num": 666,
+    "types": [
+      "Bug",
+      "Flying"
+    ],
+    "baseStats": {
+      "hp": 80,
+      "atk": 52,
+      "def": 50,
+      "spa": 90,
+      "spd": 50,
+      "spe": 89
+    },
+    "abilities": {
+      "0": "Shield Dust",
+      "1": "Compound Eyes",
+      "H": "Friend Guard"
+    },
+    "heightm": 1.2,
+    "weightkg": 17,
+    "tier": "OU",
+    "baseSpecies": "Vivillon",
+    "forme": "Tundra"
+  },
+  "vivilloncontinental": {
+    "id": "vivilloncontinental",
+    "name": "Vivillon-Continental",
+    "num": 666,
+    "types": [
+      "Bug",
+      "Flying"
+    ],
+    "baseStats": {
+      "hp": 80,
+      "atk": 52,
+      "def": 50,
+      "spa": 90,
+      "spd": 50,
+      "spe": 89
+    },
+    "abilities": {
+      "0": "Shield Dust",
+      "1": "Compound Eyes",
+      "H": "Friend Guard"
+    },
+    "heightm": 1.2,
+    "weightkg": 17,
+    "tier": "OU",
+    "baseSpecies": "Vivillon",
+    "forme": "Continental"
+  },
+  "vivillongarden": {
+    "id": "vivillongarden",
+    "name": "Vivillon-Garden",
+    "num": 666,
+    "types": [
+      "Bug",
+      "Flying"
+    ],
+    "baseStats": {
+      "hp": 80,
+      "atk": 52,
+      "def": 50,
+      "spa": 90,
+      "spd": 50,
+      "spe": 89
+    },
+    "abilities": {
+      "0": "Shield Dust",
+      "1": "Compound Eyes",
+      "H": "Friend Guard"
+    },
+    "heightm": 1.2,
+    "weightkg": 17,
+    "tier": "OU",
+    "baseSpecies": "Vivillon",
+    "forme": "Garden"
+  },
+  "vivillonelegant": {
+    "id": "vivillonelegant",
+    "name": "Vivillon-Elegant",
+    "num": 666,
+    "types": [
+      "Bug",
+      "Flying"
+    ],
+    "baseStats": {
+      "hp": 80,
+      "atk": 52,
+      "def": 50,
+      "spa": 90,
+      "spd": 50,
+      "spe": 89
+    },
+    "abilities": {
+      "0": "Shield Dust",
+      "1": "Compound Eyes",
+      "H": "Friend Guard"
+    },
+    "heightm": 1.2,
+    "weightkg": 17,
+    "tier": "OU",
+    "baseSpecies": "Vivillon",
+    "forme": "Elegant"
+  },
+  "vivillonmodern": {
+    "id": "vivillonmodern",
+    "name": "Vivillon-Modern",
+    "num": 666,
+    "types": [
+      "Bug",
+      "Flying"
+    ],
+    "baseStats": {
+      "hp": 80,
+      "atk": 52,
+      "def": 50,
+      "spa": 90,
+      "spd": 50,
+      "spe": 89
+    },
+    "abilities": {
+      "0": "Shield Dust",
+      "1": "Compound Eyes",
+      "H": "Friend Guard"
+    },
+    "heightm": 1.2,
+    "weightkg": 17,
+    "tier": "OU",
+    "baseSpecies": "Vivillon",
+    "forme": "Modern"
+  },
+  "vivillonmarine": {
+    "id": "vivillonmarine",
+    "name": "Vivillon-Marine",
+    "num": 666,
+    "types": [
+      "Bug",
+      "Flying"
+    ],
+    "baseStats": {
+      "hp": 80,
+      "atk": 52,
+      "def": 50,
+      "spa": 90,
+      "spd": 50,
+      "spe": 89
+    },
+    "abilities": {
+      "0": "Shield Dust",
+      "1": "Compound Eyes",
+      "H": "Friend Guard"
+    },
+    "heightm": 1.2,
+    "weightkg": 17,
+    "tier": "OU",
+    "baseSpecies": "Vivillon",
+    "forme": "Marine"
+  },
+  "vivillonarchipelago": {
+    "id": "vivillonarchipelago",
+    "name": "Vivillon-Archipelago",
+    "num": 666,
+    "types": [
+      "Bug",
+      "Flying"
+    ],
+    "baseStats": {
+      "hp": 80,
+      "atk": 52,
+      "def": 50,
+      "spa": 90,
+      "spd": 50,
+      "spe": 89
+    },
+    "abilities": {
+      "0": "Shield Dust",
+      "1": "Compound Eyes",
+      "H": "Friend Guard"
+    },
+    "heightm": 1.2,
+    "weightkg": 17,
+    "tier": "OU",
+    "baseSpecies": "Vivillon",
+    "forme": "Archipelago"
+  },
+  "vivillonhighplains": {
+    "id": "vivillonhighplains",
+    "name": "Vivillon-High Plains",
+    "num": 666,
+    "types": [
+      "Bug",
+      "Flying"
+    ],
+    "baseStats": {
+      "hp": 80,
+      "atk": 52,
+      "def": 50,
+      "spa": 90,
+      "spd": 50,
+      "spe": 89
+    },
+    "abilities": {
+      "0": "Shield Dust",
+      "1": "Compound Eyes",
+      "H": "Friend Guard"
+    },
+    "heightm": 1.2,
+    "weightkg": 17,
+    "tier": "OU",
+    "baseSpecies": "Vivillon",
+    "forme": "High Plains"
+  },
+  "vivillonsandstorm": {
+    "id": "vivillonsandstorm",
+    "name": "Vivillon-Sandstorm",
+    "num": 666,
+    "types": [
+      "Bug",
+      "Flying"
+    ],
+    "baseStats": {
+      "hp": 80,
+      "atk": 52,
+      "def": 50,
+      "spa": 90,
+      "spd": 50,
+      "spe": 89
+    },
+    "abilities": {
+      "0": "Shield Dust",
+      "1": "Compound Eyes",
+      "H": "Friend Guard"
+    },
+    "heightm": 1.2,
+    "weightkg": 17,
+    "tier": "OU",
+    "baseSpecies": "Vivillon",
+    "forme": "Sandstorm"
+  },
+  "vivillonriver": {
+    "id": "vivillonriver",
+    "name": "Vivillon-River",
+    "num": 666,
+    "types": [
+      "Bug",
+      "Flying"
+    ],
+    "baseStats": {
+      "hp": 80,
+      "atk": 52,
+      "def": 50,
+      "spa": 90,
+      "spd": 50,
+      "spe": 89
+    },
+    "abilities": {
+      "0": "Shield Dust",
+      "1": "Compound Eyes",
+      "H": "Friend Guard"
+    },
+    "heightm": 1.2,
+    "weightkg": 17,
+    "tier": "OU",
+    "baseSpecies": "Vivillon",
+    "forme": "River"
+  },
+  "vivillonmonsoon": {
+    "id": "vivillonmonsoon",
+    "name": "Vivillon-Monsoon",
+    "num": 666,
+    "types": [
+      "Bug",
+      "Flying"
+    ],
+    "baseStats": {
+      "hp": 80,
+      "atk": 52,
+      "def": 50,
+      "spa": 90,
+      "spd": 50,
+      "spe": 89
+    },
+    "abilities": {
+      "0": "Shield Dust",
+      "1": "Compound Eyes",
+      "H": "Friend Guard"
+    },
+    "heightm": 1.2,
+    "weightkg": 17,
+    "tier": "OU",
+    "baseSpecies": "Vivillon",
+    "forme": "Monsoon"
+  },
+  "vivillonsavanna": {
+    "id": "vivillonsavanna",
+    "name": "Vivillon-Savanna",
+    "num": 666,
+    "types": [
+      "Bug",
+      "Flying"
+    ],
+    "baseStats": {
+      "hp": 80,
+      "atk": 52,
+      "def": 50,
+      "spa": 90,
+      "spd": 50,
+      "spe": 89
+    },
+    "abilities": {
+      "0": "Shield Dust",
+      "1": "Compound Eyes",
+      "H": "Friend Guard"
+    },
+    "heightm": 1.2,
+    "weightkg": 17,
+    "tier": "OU",
+    "baseSpecies": "Vivillon",
+    "forme": "Savanna"
+  },
+  "vivillonsun": {
+    "id": "vivillonsun",
+    "name": "Vivillon-Sun",
+    "num": 666,
+    "types": [
+      "Bug",
+      "Flying"
+    ],
+    "baseStats": {
+      "hp": 80,
+      "atk": 52,
+      "def": 50,
+      "spa": 90,
+      "spd": 50,
+      "spe": 89
+    },
+    "abilities": {
+      "0": "Shield Dust",
+      "1": "Compound Eyes",
+      "H": "Friend Guard"
+    },
+    "heightm": 1.2,
+    "weightkg": 17,
+    "tier": "OU",
+    "baseSpecies": "Vivillon",
+    "forme": "Sun"
+  },
+  "vivillonocean": {
+    "id": "vivillonocean",
+    "name": "Vivillon-Ocean",
+    "num": 666,
+    "types": [
+      "Bug",
+      "Flying"
+    ],
+    "baseStats": {
+      "hp": 80,
+      "atk": 52,
+      "def": 50,
+      "spa": 90,
+      "spd": 50,
+      "spe": 89
+    },
+    "abilities": {
+      "0": "Shield Dust",
+      "1": "Compound Eyes",
+      "H": "Friend Guard"
+    },
+    "heightm": 1.2,
+    "weightkg": 17,
+    "tier": "OU",
+    "baseSpecies": "Vivillon",
+    "forme": "Ocean"
+  },
+  "vivillonjungle": {
+    "id": "vivillonjungle",
+    "name": "Vivillon-Jungle",
+    "num": 666,
+    "types": [
+      "Bug",
+      "Flying"
+    ],
+    "baseStats": {
+      "hp": 80,
+      "atk": 52,
+      "def": 50,
+      "spa": 90,
+      "spd": 50,
+      "spe": 89
+    },
+    "abilities": {
+      "0": "Shield Dust",
+      "1": "Compound Eyes",
+      "H": "Friend Guard"
+    },
+    "heightm": 1.2,
+    "weightkg": 17,
+    "tier": "OU",
+    "baseSpecies": "Vivillon",
+    "forme": "Jungle"
+  },
+  "vivillonfancy": {
+    "id": "vivillonfancy",
+    "name": "Vivillon-Fancy",
+    "num": 666,
+    "types": [
+      "Bug",
+      "Flying"
+    ],
+    "baseStats": {
+      "hp": 80,
+      "atk": 52,
+      "def": 50,
+      "spa": 90,
+      "spd": 50,
+      "spe": 89
+    },
+    "abilities": {
+      "0": "Shield Dust",
+      "1": "Compound Eyes",
+      "H": "Friend Guard"
+    },
+    "heightm": 1.2,
+    "weightkg": 17,
+    "tier": "OU",
+    "baseSpecies": "Vivillon",
+    "forme": "Fancy"
+  },
+  "vivillonpokeball": {
+    "id": "vivillonpokeball",
+    "name": "Vivillon-Pokeball",
+    "num": 666,
+    "types": [
+      "Bug",
+      "Flying"
+    ],
+    "baseStats": {
+      "hp": 80,
+      "atk": 52,
+      "def": 50,
+      "spa": 90,
+      "spd": 50,
+      "spe": 89
+    },
+    "abilities": {
+      "0": "Shield Dust",
+      "1": "Compound Eyes",
+      "H": "Friend Guard"
+    },
+    "heightm": 1.2,
+    "weightkg": 17,
+    "tier": "OU",
+    "baseSpecies": "Vivillon",
+    "forme": "Pokeball"
+  },
+  "floette": {
+    "id": "floette",
+    "name": "Floette",
+    "num": 670,
+    "types": [
+      "Fairy"
+    ],
+    "baseStats": {
+      "hp": 54,
+      "atk": 45,
+      "def": 47,
+      "spa": 75,
+      "spd": 98,
+      "spe": 52
+    },
+    "abilities": {
+      "0": "Flower Veil",
+      "H": "Symbiosis"
+    },
+    "heightm": 0.2,
+    "weightkg": 0.9,
+    "tier": "OU"
+  },
+  "floetteeternal": {
+    "id": "floetteeternal",
+    "name": "Floette-Eternal",
+    "num": 670,
+    "types": [
+      "Fairy"
+    ],
+    "baseStats": {
+      "hp": 74,
+      "atk": 65,
+      "def": 67,
+      "spa": 125,
+      "spd": 128,
+      "spe": 92
+    },
+    "abilities": {
+      "0": "Flower Veil",
+      "H": "Symbiosis"
+    },
+    "heightm": 0.2,
+    "weightkg": 0.9,
+    "tier": "OU",
+    "baseSpecies": "Floette",
+    "forme": "Eternal"
+  },
+  "floettemega": {
+    "id": "floettemega",
+    "name": "Floette-Mega",
+    "num": 670,
+    "types": [
+      "Fairy"
+    ],
+    "baseStats": {
+      "hp": 74,
+      "atk": 85,
+      "def": 87,
+      "spa": 155,
+      "spd": 148,
+      "spe": 102
+    },
+    "abilities": {
+      "0": "Fairy Aura"
+    },
+    "heightm": 0.2,
+    "weightkg": 100.8,
+    "tier": "OU",
+    "baseSpecies": "Floette",
+    "forme": "Mega"
+  },
+  "florges": {
+    "id": "florges",
+    "name": "Florges",
+    "num": 671,
+    "types": [
+      "Fairy"
+    ],
+    "baseStats": {
+      "hp": 78,
+      "atk": 65,
+      "def": 68,
+      "spa": 112,
+      "spd": 154,
+      "spe": 75
+    },
+    "abilities": {
+      "0": "Flower Veil",
+      "H": "Symbiosis"
+    },
+    "heightm": 1.1,
+    "weightkg": 10,
+    "tier": "OU"
+  },
+  "pangoro": {
+    "id": "pangoro",
+    "name": "Pangoro",
+    "num": 675,
+    "types": [
+      "Fighting",
+      "Dark"
+    ],
+    "baseStats": {
+      "hp": 95,
+      "atk": 124,
+      "def": 78,
+      "spa": 69,
+      "spd": 71,
+      "spe": 58
+    },
+    "abilities": {
+      "0": "Iron Fist",
+      "1": "Mold Breaker",
+      "H": "Scrappy"
+    },
+    "heightm": 2.1,
+    "weightkg": 136,
+    "tier": "OU"
+  },
+  "furfrou": {
+    "id": "furfrou",
+    "name": "Furfrou",
+    "num": 676,
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 75,
+      "atk": 80,
+      "def": 60,
+      "spa": 65,
+      "spd": 90,
+      "spe": 102
+    },
+    "abilities": {
+      "0": "Fur Coat"
+    },
+    "heightm": 1.2,
+    "weightkg": 28,
+    "tier": "OU"
+  },
+  "meowstic": {
+    "id": "meowstic",
+    "name": "Meowstic",
+    "num": 678,
+    "types": [
+      "Psychic"
+    ],
+    "baseStats": {
+      "hp": 74,
+      "atk": 48,
+      "def": 76,
+      "spa": 83,
+      "spd": 81,
+      "spe": 104
+    },
+    "abilities": {
+      "0": "Keen Eye",
+      "1": "Infiltrator",
+      "H": "Prankster"
+    },
+    "heightm": 0.6,
+    "weightkg": 8.5,
+    "tier": "OU"
+  },
+  "meowsticf": {
+    "id": "meowsticf",
+    "name": "Meowstic-F",
+    "num": 678,
+    "types": [
+      "Psychic"
+    ],
+    "baseStats": {
+      "hp": 74,
+      "atk": 48,
+      "def": 76,
+      "spa": 83,
+      "spd": 81,
+      "spe": 104
+    },
+    "abilities": {
+      "0": "Keen Eye",
+      "1": "Infiltrator",
+      "H": "Competitive"
+    },
+    "heightm": 0.6,
+    "weightkg": 8.5,
+    "tier": "OU",
+    "baseSpecies": "Meowstic",
+    "forme": "F"
+  },
+  "meowsticmmega": {
+    "id": "meowsticmmega",
+    "name": "Meowstic-M-Mega",
+    "num": 678,
+    "types": [
+      "Psychic"
+    ],
+    "baseStats": {
+      "hp": 74,
+      "atk": 48,
+      "def": 76,
+      "spa": 143,
+      "spd": 101,
+      "spe": 124
+    },
+    "abilities": {
+      "0": "Trace"
+    },
+    "heightm": 0.8,
+    "weightkg": 10.1,
+    "tier": "OU",
+    "baseSpecies": "Meowstic",
+    "forme": "M-Mega"
+  },
+  "meowsticfmega": {
+    "id": "meowsticfmega",
+    "name": "Meowstic-F-Mega",
+    "num": 678,
+    "types": [
+      "Psychic"
+    ],
+    "baseStats": {
+      "hp": 74,
+      "atk": 48,
+      "def": 76,
+      "spa": 143,
+      "spd": 101,
+      "spe": 124
+    },
+    "abilities": {
+      "0": "Trace"
+    },
+    "heightm": 0.8,
+    "weightkg": 10.1,
+    "tier": "OU",
+    "baseSpecies": "Meowstic",
+    "forme": "F-Mega"
+  },
+  "aegislash": {
+    "id": "aegislash",
+    "name": "Aegislash",
+    "num": 681,
+    "types": [
+      "Steel",
+      "Ghost"
+    ],
+    "baseStats": {
+      "hp": 60,
+      "atk": 50,
+      "def": 140,
+      "spa": 50,
+      "spd": 140,
+      "spe": 60
+    },
+    "abilities": {
+      "0": "Stance Change"
+    },
+    "heightm": 1.7,
+    "weightkg": 53,
+    "tier": "OU"
+  },
+  "aegislashblade": {
+    "id": "aegislashblade",
+    "name": "Aegislash-Blade",
+    "num": 681,
+    "types": [
+      "Steel",
+      "Ghost"
+    ],
+    "baseStats": {
+      "hp": 60,
+      "atk": 140,
+      "def": 50,
+      "spa": 140,
+      "spd": 50,
+      "spe": 60
+    },
+    "abilities": {
+      "0": "Stance Change"
+    },
+    "heightm": 1.7,
+    "weightkg": 53,
+    "tier": "OU",
+    "baseSpecies": "Aegislash",
+    "forme": "Blade"
+  },
+  "aromatisse": {
+    "id": "aromatisse",
+    "name": "Aromatisse",
+    "num": 683,
+    "types": [
+      "Fairy"
+    ],
+    "baseStats": {
+      "hp": 101,
+      "atk": 72,
+      "def": 72,
+      "spa": 99,
+      "spd": 89,
+      "spe": 29
+    },
+    "abilities": {
+      "0": "Healer",
+      "H": "Aroma Veil"
+    },
+    "heightm": 0.8,
+    "weightkg": 15.5,
+    "tier": "OU"
+  },
+  "slurpuff": {
+    "id": "slurpuff",
+    "name": "Slurpuff",
+    "num": 685,
+    "types": [
+      "Fairy"
+    ],
+    "baseStats": {
+      "hp": 82,
+      "atk": 80,
+      "def": 86,
+      "spa": 85,
+      "spd": 75,
+      "spe": 72
+    },
+    "abilities": {
+      "0": "Sweet Veil",
+      "H": "Unburden"
+    },
+    "heightm": 0.8,
+    "weightkg": 5,
+    "tier": "OU"
+  },
+  "clawitzer": {
+    "id": "clawitzer",
+    "name": "Clawitzer",
+    "num": 693,
+    "types": [
+      "Water"
+    ],
+    "baseStats": {
+      "hp": 71,
+      "atk": 73,
+      "def": 88,
+      "spa": 120,
+      "spd": 89,
+      "spe": 59
+    },
+    "abilities": {
+      "0": "Mega Launcher"
+    },
+    "heightm": 1.3,
+    "weightkg": 35.3,
+    "tier": "OU"
+  },
+  "heliolisk": {
+    "id": "heliolisk",
+    "name": "Heliolisk",
+    "num": 695,
+    "types": [
+      "Electric",
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 62,
+      "atk": 55,
+      "def": 52,
+      "spa": 109,
+      "spd": 94,
+      "spe": 109
+    },
+    "abilities": {
+      "0": "Dry Skin",
+      "1": "Sand Veil",
+      "H": "Solar Power"
+    },
+    "heightm": 1,
+    "weightkg": 21,
+    "tier": "OU"
+  },
+  "tyrantrum": {
+    "id": "tyrantrum",
+    "name": "Tyrantrum",
+    "num": 697,
+    "types": [
+      "Rock",
+      "Dragon"
+    ],
+    "baseStats": {
+      "hp": 82,
+      "atk": 121,
+      "def": 119,
+      "spa": 69,
+      "spd": 59,
+      "spe": 71
+    },
+    "abilities": {
+      "0": "Strong Jaw",
+      "H": "Rock Head"
+    },
+    "heightm": 2.5,
+    "weightkg": 270,
+    "tier": "OU"
+  },
+  "aurorus": {
+    "id": "aurorus",
+    "name": "Aurorus",
+    "num": 699,
+    "types": [
+      "Rock",
+      "Ice"
+    ],
+    "baseStats": {
+      "hp": 123,
+      "atk": 77,
+      "def": 72,
+      "spa": 99,
+      "spd": 92,
+      "spe": 58
+    },
+    "abilities": {
+      "0": "Refrigerate",
+      "H": "Snow Warning"
+    },
+    "heightm": 2.7,
+    "weightkg": 225,
+    "tier": "OU"
+  },
+  "sylveon": {
+    "id": "sylveon",
+    "name": "Sylveon",
+    "num": 700,
+    "types": [
+      "Fairy"
+    ],
+    "baseStats": {
+      "hp": 95,
+      "atk": 65,
+      "def": 65,
+      "spa": 110,
+      "spd": 130,
+      "spe": 60
+    },
+    "abilities": {
+      "0": "Cute Charm",
+      "H": "Pixilate"
+    },
+    "heightm": 1,
+    "weightkg": 23.5,
+    "tier": "OU"
+  },
+  "hawlucha": {
+    "id": "hawlucha",
+    "name": "Hawlucha",
+    "num": 701,
+    "types": [
+      "Fighting",
+      "Flying"
+    ],
+    "baseStats": {
+      "hp": 78,
+      "atk": 92,
+      "def": 75,
+      "spa": 74,
+      "spd": 63,
+      "spe": 118
+    },
+    "abilities": {
+      "0": "Limber",
+      "1": "Unburden",
+      "H": "Mold Breaker"
+    },
+    "heightm": 0.8,
+    "weightkg": 21.5,
+    "tier": "OU"
+  },
+  "hawluchamega": {
+    "id": "hawluchamega",
+    "name": "Hawlucha-Mega",
+    "num": 701,
+    "types": [
+      "Fighting",
+      "Flying"
+    ],
+    "baseStats": {
+      "hp": 78,
+      "atk": 137,
+      "def": 100,
+      "spa": 74,
+      "spd": 93,
+      "spe": 118
+    },
+    "abilities": {
+      "0": "No Guard"
+    },
+    "heightm": 1,
+    "weightkg": 25,
+    "tier": "OU",
+    "baseSpecies": "Hawlucha",
+    "forme": "Mega"
+  },
+  "dedenne": {
+    "id": "dedenne",
+    "name": "Dedenne",
+    "num": 702,
+    "types": [
+      "Electric",
+      "Fairy"
+    ],
+    "baseStats": {
+      "hp": 67,
+      "atk": 58,
+      "def": 57,
+      "spa": 81,
+      "spd": 67,
+      "spe": 101
+    },
+    "abilities": {
+      "0": "Cheek Pouch",
+      "1": "Pickup",
+      "H": "Plus"
+    },
+    "heightm": 0.2,
+    "weightkg": 2.2,
+    "tier": "OU"
+  },
+  "goodra": {
+    "id": "goodra",
+    "name": "Goodra",
+    "num": 706,
+    "types": [
+      "Dragon"
+    ],
+    "baseStats": {
+      "hp": 90,
+      "atk": 100,
+      "def": 70,
+      "spa": 110,
+      "spd": 150,
+      "spe": 80
+    },
+    "abilities": {
+      "0": "Sap Sipper",
+      "1": "Hydration",
+      "H": "Gooey"
+    },
+    "heightm": 2,
+    "weightkg": 150.5,
+    "tier": "OU"
+  },
+  "goodrahisui": {
+    "id": "goodrahisui",
+    "name": "Goodra-Hisui",
+    "num": 706,
+    "types": [
+      "Steel",
+      "Dragon"
+    ],
+    "baseStats": {
+      "hp": 80,
+      "atk": 100,
+      "def": 100,
+      "spa": 110,
+      "spd": 150,
+      "spe": 60
+    },
+    "abilities": {
+      "0": "Sap Sipper",
+      "1": "Shell Armor",
+      "H": "Gooey"
+    },
+    "heightm": 1.7,
+    "weightkg": 334.1,
+    "tier": "OU",
+    "baseSpecies": "Goodra",
+    "forme": "Hisui"
+  },
+  "klefki": {
+    "id": "klefki",
+    "name": "Klefki",
+    "num": 707,
+    "types": [
+      "Steel",
+      "Fairy"
+    ],
+    "baseStats": {
+      "hp": 57,
+      "atk": 80,
+      "def": 91,
+      "spa": 80,
+      "spd": 87,
+      "spe": 75
+    },
+    "abilities": {
+      "0": "Prankster",
+      "H": "Magician"
+    },
+    "heightm": 0.2,
+    "weightkg": 3,
+    "tier": "OU"
+  },
+  "trevenant": {
+    "id": "trevenant",
+    "name": "Trevenant",
+    "num": 709,
+    "types": [
+      "Ghost",
+      "Grass"
+    ],
+    "baseStats": {
+      "hp": 85,
+      "atk": 110,
+      "def": 76,
+      "spa": 65,
+      "spd": 82,
+      "spe": 56
+    },
+    "abilities": {
+      "0": "Natural Cure",
+      "1": "Frisk",
+      "H": "Harvest"
+    },
+    "heightm": 1.5,
+    "weightkg": 71,
+    "tier": "OU"
+  },
+  "gourgeist": {
+    "id": "gourgeist",
+    "name": "Gourgeist",
+    "num": 711,
+    "types": [
+      "Ghost",
+      "Grass"
+    ],
+    "baseStats": {
+      "hp": 65,
+      "atk": 90,
+      "def": 122,
+      "spa": 58,
+      "spd": 75,
+      "spe": 84
+    },
+    "abilities": {
+      "0": "Pickup",
+      "1": "Frisk",
+      "H": "Insomnia"
+    },
+    "heightm": 0.9,
+    "weightkg": 12.5,
+    "tier": "OU"
+  },
+  "gourgeistsmall": {
+    "id": "gourgeistsmall",
+    "name": "Gourgeist-Small",
+    "num": 711,
+    "types": [
+      "Ghost",
+      "Grass"
+    ],
+    "baseStats": {
+      "hp": 55,
+      "atk": 85,
+      "def": 122,
+      "spa": 58,
+      "spd": 75,
+      "spe": 99
+    },
+    "abilities": {
+      "0": "Pickup",
+      "1": "Frisk",
+      "H": "Insomnia"
+    },
+    "heightm": 0.7,
+    "weightkg": 9.5,
+    "tier": "OU",
+    "baseSpecies": "Gourgeist",
+    "forme": "Small"
+  },
+  "gourgeistlarge": {
+    "id": "gourgeistlarge",
+    "name": "Gourgeist-Large",
+    "num": 711,
+    "types": [
+      "Ghost",
+      "Grass"
+    ],
+    "baseStats": {
+      "hp": 75,
+      "atk": 95,
+      "def": 122,
+      "spa": 58,
+      "spd": 75,
+      "spe": 69
+    },
+    "abilities": {
+      "0": "Pickup",
+      "1": "Frisk",
+      "H": "Insomnia"
+    },
+    "heightm": 1.1,
+    "weightkg": 14,
+    "tier": "OU",
+    "baseSpecies": "Gourgeist",
+    "forme": "Large"
+  },
+  "gourgeistsuper": {
+    "id": "gourgeistsuper",
+    "name": "Gourgeist-Super",
+    "num": 711,
+    "types": [
+      "Ghost",
+      "Grass"
+    ],
+    "baseStats": {
+      "hp": 85,
+      "atk": 100,
+      "def": 122,
+      "spa": 58,
+      "spd": 75,
+      "spe": 54
+    },
+    "abilities": {
+      "0": "Pickup",
+      "1": "Frisk",
+      "H": "Insomnia"
+    },
+    "heightm": 1.7,
+    "weightkg": 39,
+    "tier": "OU",
+    "baseSpecies": "Gourgeist",
+    "forme": "Super"
+  },
+  "avalugg": {
+    "id": "avalugg",
+    "name": "Avalugg",
+    "num": 713,
+    "types": [
+      "Ice"
+    ],
+    "baseStats": {
+      "hp": 95,
+      "atk": 117,
+      "def": 184,
+      "spa": 44,
+      "spd": 46,
+      "spe": 28
+    },
+    "abilities": {
+      "0": "Own Tempo",
+      "1": "Ice Body",
+      "H": "Sturdy"
+    },
+    "heightm": 2,
+    "weightkg": 505,
+    "tier": "OU"
+  },
+  "avalugghisui": {
+    "id": "avalugghisui",
+    "name": "Avalugg-Hisui",
+    "num": 713,
+    "types": [
+      "Ice",
+      "Rock"
+    ],
+    "baseStats": {
+      "hp": 95,
+      "atk": 127,
+      "def": 184,
+      "spa": 34,
+      "spd": 36,
+      "spe": 38
+    },
+    "abilities": {
+      "0": "Strong Jaw",
+      "1": "Ice Body",
+      "H": "Sturdy"
+    },
+    "heightm": 1.4,
+    "weightkg": 262.4,
+    "tier": "OU",
+    "baseSpecies": "Avalugg",
+    "forme": "Hisui"
+  },
+  "noivern": {
+    "id": "noivern",
+    "name": "Noivern",
+    "num": 715,
+    "types": [
+      "Flying",
+      "Dragon"
+    ],
+    "baseStats": {
+      "hp": 85,
+      "atk": 70,
+      "def": 80,
+      "spa": 97,
+      "spd": 80,
+      "spe": 123
+    },
+    "abilities": {
+      "0": "Frisk",
+      "1": "Infiltrator",
+      "H": "Telepathy"
+    },
+    "heightm": 1.5,
+    "weightkg": 85,
+    "tier": "OU"
+  },
+  "decidueye": {
+    "id": "decidueye",
+    "name": "Decidueye",
+    "num": 724,
+    "types": [
+      "Grass",
+      "Ghost"
+    ],
+    "baseStats": {
+      "hp": 78,
+      "atk": 107,
+      "def": 75,
+      "spa": 100,
+      "spd": 100,
+      "spe": 70
+    },
+    "abilities": {
+      "0": "Overgrow",
+      "H": "Long Reach"
+    },
+    "heightm": 1.6,
+    "weightkg": 36.6,
+    "tier": "OU"
+  },
+  "decidueyehisui": {
+    "id": "decidueyehisui",
+    "name": "Decidueye-Hisui",
+    "num": 724,
+    "types": [
+      "Grass",
+      "Fighting"
+    ],
+    "baseStats": {
+      "hp": 88,
+      "atk": 112,
+      "def": 80,
+      "spa": 95,
+      "spd": 95,
+      "spe": 60
+    },
+    "abilities": {
+      "0": "Overgrow",
+      "H": "Scrappy"
+    },
+    "heightm": 1.6,
+    "weightkg": 37,
+    "tier": "OU",
+    "baseSpecies": "Decidueye",
+    "forme": "Hisui"
+  },
+  "incineroar": {
+    "id": "incineroar",
+    "name": "Incineroar",
+    "num": 727,
+    "types": [
+      "Fire",
+      "Dark"
+    ],
+    "baseStats": {
+      "hp": 95,
+      "atk": 115,
+      "def": 90,
+      "spa": 80,
+      "spd": 90,
+      "spe": 60
+    },
+    "abilities": {
+      "0": "Blaze",
+      "H": "Intimidate"
+    },
+    "heightm": 1.8,
+    "weightkg": 83,
+    "tier": "OU"
+  },
+  "primarina": {
+    "id": "primarina",
+    "name": "Primarina",
+    "num": 730,
+    "types": [
+      "Water",
+      "Fairy"
+    ],
+    "baseStats": {
+      "hp": 80,
+      "atk": 74,
+      "def": 74,
+      "spa": 126,
+      "spd": 116,
+      "spe": 60
+    },
+    "abilities": {
+      "0": "Torrent",
+      "H": "Liquid Voice"
+    },
+    "heightm": 1.8,
+    "weightkg": 44,
+    "tier": "OU"
+  },
+  "toucannon": {
+    "id": "toucannon",
+    "name": "Toucannon",
+    "num": 733,
+    "types": [
+      "Normal",
+      "Flying"
+    ],
+    "baseStats": {
+      "hp": 80,
+      "atk": 120,
+      "def": 75,
+      "spa": 75,
+      "spd": 75,
+      "spe": 60
+    },
+    "abilities": {
+      "0": "Keen Eye",
+      "1": "Skill Link",
+      "H": "Sheer Force"
+    },
+    "heightm": 1.1,
+    "weightkg": 26,
+    "tier": "OU"
+  },
+  "crabominable": {
+    "id": "crabominable",
+    "name": "Crabominable",
+    "num": 740,
+    "types": [
+      "Fighting",
+      "Ice"
+    ],
+    "baseStats": {
+      "hp": 97,
+      "atk": 132,
+      "def": 77,
+      "spa": 62,
+      "spd": 67,
+      "spe": 43
+    },
+    "abilities": {
+      "0": "Hyper Cutter",
+      "1": "Iron Fist",
+      "H": "Anger Point"
+    },
+    "heightm": 1.7,
+    "weightkg": 180,
+    "tier": "OU"
+  },
+  "crabominablemega": {
+    "id": "crabominablemega",
+    "name": "Crabominable-Mega",
+    "num": 740,
+    "types": [
+      "Fighting",
+      "Ice"
+    ],
+    "baseStats": {
+      "hp": 97,
+      "atk": 157,
+      "def": 122,
+      "spa": 62,
+      "spd": 107,
+      "spe": 33
+    },
+    "abilities": {
+      "0": "Iron Fist"
+    },
+    "heightm": 2.6,
+    "weightkg": 252.8,
+    "tier": "OU",
+    "baseSpecies": "Crabominable",
+    "forme": "Mega"
+  },
+  "lycanroc": {
+    "id": "lycanroc",
+    "name": "Lycanroc",
+    "num": 745,
+    "types": [
+      "Rock"
+    ],
+    "baseStats": {
+      "hp": 75,
+      "atk": 115,
+      "def": 65,
+      "spa": 55,
+      "spd": 65,
+      "spe": 112
+    },
+    "abilities": {
+      "0": "Keen Eye",
+      "1": "Sand Rush",
+      "H": "Steadfast"
+    },
+    "heightm": 0.8,
+    "weightkg": 25,
+    "tier": "OU"
+  },
+  "lycanrocmidnight": {
+    "id": "lycanrocmidnight",
+    "name": "Lycanroc-Midnight",
+    "num": 745,
+    "types": [
+      "Rock"
+    ],
+    "baseStats": {
+      "hp": 85,
+      "atk": 115,
+      "def": 75,
+      "spa": 55,
+      "spd": 75,
+      "spe": 82
+    },
+    "abilities": {
+      "0": "Keen Eye",
+      "1": "Vital Spirit",
+      "H": "No Guard"
+    },
+    "heightm": 1.1,
+    "weightkg": 25,
+    "tier": "OU",
+    "baseSpecies": "Lycanroc",
+    "forme": "Midnight"
+  },
+  "lycanrocdusk": {
+    "id": "lycanrocdusk",
+    "name": "Lycanroc-Dusk",
+    "num": 745,
+    "types": [
+      "Rock"
+    ],
+    "baseStats": {
+      "hp": 75,
+      "atk": 117,
+      "def": 65,
+      "spa": 55,
+      "spd": 65,
+      "spe": 110
+    },
+    "abilities": {
+      "0": "Tough Claws"
+    },
+    "heightm": 0.8,
+    "weightkg": 25,
+    "tier": "OU",
+    "baseSpecies": "Lycanroc",
+    "forme": "Dusk"
+  },
+  "toxapex": {
+    "id": "toxapex",
+    "name": "Toxapex",
+    "num": 748,
+    "types": [
+      "Poison",
+      "Water"
+    ],
+    "baseStats": {
+      "hp": 50,
+      "atk": 63,
+      "def": 152,
+      "spa": 53,
+      "spd": 142,
+      "spe": 35
+    },
+    "abilities": {
+      "0": "Merciless",
+      "1": "Limber",
+      "H": "Regenerator"
+    },
+    "heightm": 0.7,
+    "weightkg": 14.5,
+    "tier": "OU"
+  },
+  "mudsdale": {
+    "id": "mudsdale",
+    "name": "Mudsdale",
+    "num": 750,
+    "types": [
+      "Ground"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 125,
+      "def": 100,
+      "spa": 55,
+      "spd": 85,
+      "spe": 35
+    },
+    "abilities": {
+      "0": "Own Tempo",
+      "1": "Stamina",
+      "H": "Inner Focus"
+    },
+    "heightm": 2.5,
+    "weightkg": 920,
+    "tier": "OU"
+  },
+  "araquanid": {
+    "id": "araquanid",
+    "name": "Araquanid",
+    "num": 752,
+    "types": [
+      "Water",
+      "Bug"
+    ],
+    "baseStats": {
+      "hp": 68,
+      "atk": 70,
+      "def": 92,
+      "spa": 50,
+      "spd": 132,
+      "spe": 42
+    },
+    "abilities": {
+      "0": "Water Bubble",
+      "H": "Water Absorb"
+    },
+    "heightm": 1.8,
+    "weightkg": 82,
+    "tier": "OU"
+  },
+  "salazzle": {
+    "id": "salazzle",
+    "name": "Salazzle",
+    "num": 758,
+    "types": [
+      "Poison",
+      "Fire"
+    ],
+    "baseStats": {
+      "hp": 68,
+      "atk": 64,
+      "def": 60,
+      "spa": 111,
+      "spd": 60,
+      "spe": 117
+    },
+    "abilities": {
+      "0": "Corrosion",
+      "H": "Oblivious"
+    },
+    "heightm": 1.2,
+    "weightkg": 22.2,
+    "tier": "OU"
+  },
+  "tsareena": {
+    "id": "tsareena",
+    "name": "Tsareena",
+    "num": 763,
+    "types": [
+      "Grass"
+    ],
+    "baseStats": {
+      "hp": 72,
+      "atk": 120,
+      "def": 98,
+      "spa": 50,
+      "spd": 98,
+      "spe": 72
+    },
+    "abilities": {
+      "0": "Leaf Guard",
+      "1": "Queenly Majesty",
+      "H": "Sweet Veil"
+    },
+    "heightm": 1.2,
+    "weightkg": 21.4,
+    "tier": "OU"
+  },
+  "oranguru": {
+    "id": "oranguru",
+    "name": "Oranguru",
+    "num": 765,
+    "types": [
+      "Normal",
+      "Psychic"
+    ],
+    "baseStats": {
+      "hp": 90,
+      "atk": 60,
+      "def": 80,
+      "spa": 90,
+      "spd": 110,
+      "spe": 60
+    },
+    "abilities": {
+      "0": "Inner Focus",
+      "1": "Telepathy",
+      "H": "Symbiosis"
+    },
+    "heightm": 1.5,
+    "weightkg": 76,
+    "tier": "OU"
+  },
+  "passimian": {
+    "id": "passimian",
+    "name": "Passimian",
+    "num": 766,
+    "types": [
+      "Fighting"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 120,
+      "def": 90,
+      "spa": 40,
+      "spd": 60,
+      "spe": 80
+    },
+    "abilities": {
+      "0": "Receiver",
+      "H": "Defiant"
+    },
+    "heightm": 2,
+    "weightkg": 82.8,
+    "tier": "OU"
+  },
+  "mimikyu": {
+    "id": "mimikyu",
+    "name": "Mimikyu",
+    "num": 778,
+    "types": [
+      "Ghost",
+      "Fairy"
+    ],
+    "baseStats": {
+      "hp": 55,
+      "atk": 90,
+      "def": 80,
+      "spa": 50,
+      "spd": 105,
+      "spe": 96
+    },
+    "abilities": {
+      "0": "Disguise"
+    },
+    "heightm": 0.2,
+    "weightkg": 0.7,
+    "tier": "OU"
+  },
+  "mimikyubusted": {
+    "id": "mimikyubusted",
+    "name": "Mimikyu-Busted",
+    "num": 778,
+    "types": [
+      "Ghost",
+      "Fairy"
+    ],
+    "baseStats": {
+      "hp": 55,
+      "atk": 90,
+      "def": 80,
+      "spa": 50,
+      "spd": 105,
+      "spe": 96
+    },
+    "abilities": {
+      "0": "Disguise"
+    },
+    "heightm": 0.2,
+    "weightkg": 0.7,
+    "tier": "OU",
+    "baseSpecies": "Mimikyu",
+    "forme": "Busted"
+  },
+  "drampa": {
+    "id": "drampa",
+    "name": "Drampa",
+    "num": 780,
+    "types": [
+      "Normal",
+      "Dragon"
+    ],
+    "baseStats": {
+      "hp": 78,
+      "atk": 60,
+      "def": 85,
+      "spa": 135,
+      "spd": 91,
+      "spe": 36
+    },
+    "abilities": {
+      "0": "Berserk",
+      "1": "Sap Sipper",
+      "H": "Cloud Nine"
+    },
+    "heightm": 3,
+    "weightkg": 185,
+    "tier": "OU"
+  },
+  "drampamega": {
+    "id": "drampamega",
+    "name": "Drampa-Mega",
+    "num": 780,
+    "types": [
+      "Normal",
+      "Dragon"
+    ],
+    "baseStats": {
+      "hp": 78,
+      "atk": 85,
+      "def": 110,
+      "spa": 160,
+      "spd": 116,
+      "spe": 36
+    },
+    "abilities": {
+      "0": "Berserk"
+    },
+    "heightm": 3,
+    "weightkg": 240.5,
+    "tier": "OU",
+    "baseSpecies": "Drampa",
+    "forme": "Mega"
+  },
+  "kommoo": {
+    "id": "kommoo",
+    "name": "Kommo-o",
+    "num": 784,
+    "types": [
+      "Dragon",
+      "Fighting"
+    ],
+    "baseStats": {
+      "hp": 75,
+      "atk": 110,
+      "def": 125,
+      "spa": 100,
+      "spd": 105,
+      "spe": 85
+    },
+    "abilities": {
+      "0": "Bulletproof",
+      "1": "Soundproof",
+      "H": "Overcoat"
+    },
+    "heightm": 1.6,
+    "weightkg": 78.2,
+    "tier": "OU"
+  },
+  "corviknight": {
+    "id": "corviknight",
+    "name": "Corviknight",
+    "num": 823,
+    "types": [
+      "Flying",
+      "Steel"
+    ],
+    "baseStats": {
+      "hp": 98,
+      "atk": 87,
+      "def": 105,
+      "spa": 53,
+      "spd": 85,
+      "spe": 67
+    },
+    "abilities": {
+      "0": "Pressure",
+      "1": "Unnerve",
+      "H": "Mirror Armor"
+    },
+    "heightm": 2.2,
+    "weightkg": 75,
+    "tier": "OU"
+  },
+  "flapple": {
+    "id": "flapple",
+    "name": "Flapple",
+    "num": 841,
+    "types": [
+      "Grass",
+      "Dragon"
+    ],
+    "baseStats": {
+      "hp": 70,
+      "atk": 110,
+      "def": 80,
+      "spa": 95,
+      "spd": 60,
+      "spe": 70
+    },
+    "abilities": {
+      "0": "Ripen",
+      "1": "Gluttony",
+      "H": "Hustle"
+    },
+    "heightm": 0.3,
+    "weightkg": 1,
+    "tier": "OU"
+  },
+  "appletun": {
+    "id": "appletun",
+    "name": "Appletun",
+    "num": 842,
+    "types": [
+      "Grass",
+      "Dragon"
+    ],
+    "baseStats": {
+      "hp": 110,
+      "atk": 85,
+      "def": 80,
+      "spa": 100,
+      "spd": 80,
+      "spe": 30
+    },
+    "abilities": {
+      "0": "Ripen",
+      "1": "Gluttony",
+      "H": "Thick Fat"
+    },
+    "heightm": 0.4,
+    "weightkg": 13,
+    "tier": "OU"
+  },
+  "sandaconda": {
+    "id": "sandaconda",
+    "name": "Sandaconda",
+    "num": 844,
+    "types": [
+      "Ground"
+    ],
+    "baseStats": {
+      "hp": 72,
+      "atk": 107,
+      "def": 125,
+      "spa": 65,
+      "spd": 70,
+      "spe": 71
+    },
+    "abilities": {
+      "0": "Sand Spit",
+      "1": "Shed Skin",
+      "H": "Sand Veil"
+    },
+    "heightm": 3.8,
+    "weightkg": 65.5,
+    "tier": "OU"
+  },
+  "polteageist": {
+    "id": "polteageist",
+    "name": "Polteageist",
+    "num": 855,
+    "types": [
+      "Ghost"
+    ],
+    "baseStats": {
+      "hp": 60,
+      "atk": 65,
+      "def": 65,
+      "spa": 134,
+      "spd": 114,
+      "spe": 70
+    },
+    "abilities": {
+      "0": "Weak Armor",
+      "H": "Cursed Body"
+    },
+    "heightm": 0.2,
+    "weightkg": 0.4,
+    "tier": "OU"
+  },
+  "polteageistantique": {
+    "id": "polteageistantique",
+    "name": "Polteageist-Antique",
+    "num": 855,
+    "types": [
+      "Ghost"
+    ],
+    "baseStats": {
+      "hp": 60,
+      "atk": 65,
+      "def": 65,
+      "spa": 134,
+      "spd": 114,
+      "spe": 70
+    },
+    "abilities": {
+      "0": "Weak Armor",
+      "H": "Cursed Body"
+    },
+    "heightm": 0.2,
+    "weightkg": 0.4,
+    "tier": "OU",
+    "baseSpecies": "Polteageist",
+    "forme": "Antique"
+  },
+  "hatterene": {
+    "id": "hatterene",
+    "name": "Hatterene",
+    "num": 858,
+    "types": [
+      "Psychic",
+      "Fairy"
+    ],
+    "baseStats": {
+      "hp": 57,
+      "atk": 90,
+      "def": 95,
+      "spa": 136,
+      "spd": 103,
+      "spe": 29
+    },
+    "abilities": {
+      "0": "Healer",
+      "1": "Anticipation",
+      "H": "Magic Bounce"
+    },
+    "heightm": 2.1,
+    "weightkg": 5.1,
+    "tier": "OU"
+  },
+  "mrrime": {
+    "id": "mrrime",
+    "name": "Mr. Rime",
+    "num": 866,
+    "types": [
+      "Ice",
+      "Psychic"
+    ],
+    "baseStats": {
+      "hp": 80,
+      "atk": 85,
+      "def": 75,
+      "spa": 110,
+      "spd": 100,
+      "spe": 70
+    },
+    "abilities": {
+      "0": "Tangled Feet",
+      "1": "Screen Cleaner",
+      "H": "Ice Body"
+    },
+    "heightm": 1.5,
+    "weightkg": 58.2,
+    "tier": "OU"
+  },
+  "runerigus": {
+    "id": "runerigus",
+    "name": "Runerigus",
+    "num": 867,
+    "types": [
+      "Ground",
+      "Ghost"
+    ],
+    "baseStats": {
+      "hp": 58,
+      "atk": 95,
+      "def": 145,
+      "spa": 50,
+      "spd": 105,
+      "spe": 30
+    },
+    "abilities": {
+      "0": "Wandering Spirit"
+    },
+    "heightm": 1.6,
+    "weightkg": 66.6,
+    "tier": "OU"
+  },
+  "alcremie": {
+    "id": "alcremie",
+    "name": "Alcremie",
+    "num": 869,
+    "types": [
+      "Fairy"
+    ],
+    "baseStats": {
+      "hp": 65,
+      "atk": 60,
+      "def": 75,
+      "spa": 110,
+      "spd": 121,
+      "spe": 64
+    },
+    "abilities": {
+      "0": "Sweet Veil",
+      "H": "Aroma Veil"
+    },
+    "heightm": 0.3,
+    "weightkg": 0.5,
+    "tier": "OU"
+  },
+  "alcremierubycream": {
+    "id": "alcremierubycream",
+    "name": "Alcremie-Ruby-Cream",
+    "num": 869,
+    "types": [
+      "Fairy"
+    ],
+    "baseStats": {
+      "hp": 65,
+      "atk": 60,
+      "def": 75,
+      "spa": 110,
+      "spd": 121,
+      "spe": 64
+    },
+    "abilities": {
+      "0": "Sweet Veil",
+      "H": "Aroma Veil"
+    },
+    "heightm": 0.3,
+    "weightkg": 0.5,
+    "tier": "OU",
+    "baseSpecies": "Alcremie",
+    "forme": "Ruby-Cream"
+  },
+  "alcremiematchacream": {
+    "id": "alcremiematchacream",
+    "name": "Alcremie-Matcha-Cream",
+    "num": 869,
+    "types": [
+      "Fairy"
+    ],
+    "baseStats": {
+      "hp": 65,
+      "atk": 60,
+      "def": 75,
+      "spa": 110,
+      "spd": 121,
+      "spe": 64
+    },
+    "abilities": {
+      "0": "Sweet Veil",
+      "H": "Aroma Veil"
+    },
+    "heightm": 0.3,
+    "weightkg": 0.5,
+    "tier": "OU",
+    "baseSpecies": "Alcremie",
+    "forme": "Matcha-Cream"
+  },
+  "alcremiemintcream": {
+    "id": "alcremiemintcream",
+    "name": "Alcremie-Mint-Cream",
+    "num": 869,
+    "types": [
+      "Fairy"
+    ],
+    "baseStats": {
+      "hp": 65,
+      "atk": 60,
+      "def": 75,
+      "spa": 110,
+      "spd": 121,
+      "spe": 64
+    },
+    "abilities": {
+      "0": "Sweet Veil",
+      "H": "Aroma Veil"
+    },
+    "heightm": 0.3,
+    "weightkg": 0.5,
+    "tier": "OU",
+    "baseSpecies": "Alcremie",
+    "forme": "Mint-Cream"
+  },
+  "alcremielemoncream": {
+    "id": "alcremielemoncream",
+    "name": "Alcremie-Lemon-Cream",
+    "num": 869,
+    "types": [
+      "Fairy"
+    ],
+    "baseStats": {
+      "hp": 65,
+      "atk": 60,
+      "def": 75,
+      "spa": 110,
+      "spd": 121,
+      "spe": 64
+    },
+    "abilities": {
+      "0": "Sweet Veil",
+      "H": "Aroma Veil"
+    },
+    "heightm": 0.3,
+    "weightkg": 0.5,
+    "tier": "OU",
+    "baseSpecies": "Alcremie",
+    "forme": "Lemon-Cream"
+  },
+  "alcremierubyswirl": {
+    "id": "alcremierubyswirl",
+    "name": "Alcremie-Ruby-Swirl",
+    "num": 869,
+    "types": [
+      "Fairy"
+    ],
+    "baseStats": {
+      "hp": 65,
+      "atk": 60,
+      "def": 75,
+      "spa": 110,
+      "spd": 121,
+      "spe": 64
+    },
+    "abilities": {
+      "0": "Sweet Veil",
+      "H": "Aroma Veil"
+    },
+    "heightm": 0.3,
+    "weightkg": 0.5,
+    "tier": "OU",
+    "baseSpecies": "Alcremie",
+    "forme": "Ruby-Swirl"
+  },
+  "alcremiecaramelswirl": {
+    "id": "alcremiecaramelswirl",
+    "name": "Alcremie-Caramel-Swirl",
+    "num": 869,
+    "types": [
+      "Fairy"
+    ],
+    "baseStats": {
+      "hp": 65,
+      "atk": 60,
+      "def": 75,
+      "spa": 110,
+      "spd": 121,
+      "spe": 64
+    },
+    "abilities": {
+      "0": "Sweet Veil",
+      "H": "Aroma Veil"
+    },
+    "heightm": 0.3,
+    "weightkg": 0.5,
+    "tier": "OU",
+    "baseSpecies": "Alcremie",
+    "forme": "Caramel-Swirl"
+  },
+  "alcremierainbowswirl": {
+    "id": "alcremierainbowswirl",
+    "name": "Alcremie-Rainbow-Swirl",
+    "num": 869,
+    "types": [
+      "Fairy"
+    ],
+    "baseStats": {
+      "hp": 65,
+      "atk": 60,
+      "def": 75,
+      "spa": 110,
+      "spd": 121,
+      "spe": 64
+    },
+    "abilities": {
+      "0": "Sweet Veil",
+      "H": "Aroma Veil"
+    },
+    "heightm": 0.3,
+    "weightkg": 0.5,
+    "tier": "OU",
+    "baseSpecies": "Alcremie",
+    "forme": "Rainbow-Swirl"
+  },
+  "morpeko": {
+    "id": "morpeko",
+    "name": "Morpeko",
+    "num": 877,
+    "types": [
+      "Electric",
+      "Dark"
+    ],
+    "baseStats": {
+      "hp": 58,
+      "atk": 95,
+      "def": 58,
+      "spa": 70,
+      "spd": 58,
+      "spe": 97
+    },
+    "abilities": {
+      "0": "Hunger Switch"
+    },
+    "heightm": 0.3,
+    "weightkg": 3,
+    "tier": "OU"
+  },
+  "morpekohangry": {
+    "id": "morpekohangry",
+    "name": "Morpeko-Hangry",
+    "num": 877,
+    "types": [
+      "Electric",
+      "Dark"
+    ],
+    "baseStats": {
+      "hp": 58,
+      "atk": 95,
+      "def": 58,
+      "spa": 70,
+      "spd": 58,
+      "spe": 97
+    },
+    "abilities": {
+      "0": "Hunger Switch"
+    },
+    "heightm": 0.3,
+    "weightkg": 3,
+    "tier": "OU",
+    "baseSpecies": "Morpeko",
+    "forme": "Hangry"
+  },
+  "dragapult": {
+    "id": "dragapult",
+    "name": "Dragapult",
+    "num": 887,
+    "types": [
+      "Dragon",
+      "Ghost"
+    ],
+    "baseStats": {
+      "hp": 88,
+      "atk": 120,
+      "def": 75,
+      "spa": 100,
+      "spd": 75,
+      "spe": 142
+    },
+    "abilities": {
+      "0": "Clear Body",
+      "1": "Infiltrator",
+      "H": "Cursed Body"
+    },
+    "heightm": 3,
+    "weightkg": 50,
+    "tier": "OU"
+  },
+  "wyrdeer": {
+    "id": "wyrdeer",
+    "name": "Wyrdeer",
+    "num": 899,
+    "types": [
+      "Normal",
+      "Psychic"
+    ],
+    "baseStats": {
+      "hp": 103,
+      "atk": 105,
+      "def": 72,
+      "spa": 105,
+      "spd": 75,
+      "spe": 65
+    },
+    "abilities": {
+      "0": "Intimidate",
+      "1": "Frisk",
+      "H": "Sap Sipper"
+    },
+    "heightm": 1.8,
+    "weightkg": 95.1,
+    "tier": "OU"
+  },
+  "kleavor": {
+    "id": "kleavor",
+    "name": "Kleavor",
+    "num": 900,
+    "types": [
+      "Bug",
+      "Rock"
+    ],
+    "baseStats": {
+      "hp": 70,
+      "atk": 135,
+      "def": 95,
+      "spa": 45,
+      "spd": 70,
+      "spe": 85
+    },
+    "abilities": {
+      "0": "Swarm",
+      "1": "Sheer Force",
+      "H": "Sharpness"
+    },
+    "heightm": 1.8,
+    "weightkg": 89,
+    "tier": "OU"
+  },
+  "basculegion": {
+    "id": "basculegion",
+    "name": "Basculegion",
+    "num": 902,
+    "types": [
+      "Water",
+      "Ghost"
+    ],
+    "baseStats": {
+      "hp": 120,
+      "atk": 112,
+      "def": 65,
+      "spa": 80,
+      "spd": 75,
+      "spe": 78
+    },
+    "abilities": {
+      "0": "Swift Swim",
+      "1": "Adaptability",
+      "H": "Mold Breaker"
+    },
+    "heightm": 3,
+    "weightkg": 110,
+    "tier": "OU"
+  },
+  "basculegionf": {
+    "id": "basculegionf",
+    "name": "Basculegion-F",
+    "num": 902,
+    "types": [
+      "Water",
+      "Ghost"
+    ],
+    "baseStats": {
+      "hp": 120,
+      "atk": 92,
+      "def": 65,
+      "spa": 100,
+      "spd": 75,
+      "spe": 78
+    },
+    "abilities": {
+      "0": "Swift Swim",
+      "1": "Adaptability",
+      "H": "Mold Breaker"
+    },
+    "heightm": 3,
+    "weightkg": 110,
+    "tier": "OU",
+    "baseSpecies": "Basculegion",
+    "forme": "F"
+  },
+  "sneasler": {
+    "id": "sneasler",
+    "name": "Sneasler",
+    "num": 903,
+    "types": [
+      "Fighting",
+      "Poison"
+    ],
+    "baseStats": {
+      "hp": 80,
+      "atk": 130,
+      "def": 60,
+      "spa": 40,
+      "spd": 80,
+      "spe": 120
+    },
+    "abilities": {
+      "0": "Pressure",
+      "1": "Unburden",
+      "H": "Poison Touch"
+    },
+    "heightm": 1.3,
+    "weightkg": 43,
+    "tier": "OU"
+  },
+  "meowscarada": {
+    "id": "meowscarada",
+    "name": "Meowscarada",
+    "num": 908,
+    "types": [
+      "Grass",
+      "Dark"
+    ],
+    "baseStats": {
+      "hp": 76,
+      "atk": 110,
+      "def": 70,
+      "spa": 81,
+      "spd": 70,
+      "spe": 123
+    },
+    "abilities": {
+      "0": "Overgrow",
+      "H": "Protean"
+    },
+    "heightm": 1.5,
+    "weightkg": 31.2,
+    "tier": "OU"
+  },
+  "skeledirge": {
+    "id": "skeledirge",
+    "name": "Skeledirge",
+    "num": 911,
+    "types": [
+      "Fire",
+      "Ghost"
+    ],
+    "baseStats": {
+      "hp": 104,
+      "atk": 75,
+      "def": 100,
+      "spa": 110,
+      "spd": 75,
+      "spe": 66
+    },
+    "abilities": {
+      "0": "Blaze",
+      "H": "Unaware"
+    },
+    "heightm": 1.6,
+    "weightkg": 326.5,
+    "tier": "OU"
+  },
+  "quaquaval": {
+    "id": "quaquaval",
+    "name": "Quaquaval",
+    "num": 914,
+    "types": [
+      "Water",
+      "Fighting"
+    ],
+    "baseStats": {
+      "hp": 85,
+      "atk": 120,
+      "def": 80,
+      "spa": 85,
+      "spd": 75,
+      "spe": 85
+    },
+    "abilities": {
+      "0": "Torrent",
+      "H": "Moxie"
+    },
+    "heightm": 1.8,
+    "weightkg": 61.9,
+    "tier": "OU"
+  },
+  "maushold": {
+    "id": "maushold",
+    "name": "Maushold",
+    "num": 925,
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 74,
+      "atk": 75,
+      "def": 70,
+      "spa": 65,
+      "spd": 75,
+      "spe": 111
+    },
+    "abilities": {
+      "0": "Friend Guard",
+      "1": "Cheek Pouch",
+      "H": "Technician"
+    },
+    "heightm": 0.3,
+    "weightkg": 2.3,
+    "tier": "OU"
+  },
+  "mausholdfour": {
+    "id": "mausholdfour",
+    "name": "Maushold-Four",
+    "num": 925,
+    "types": [
+      "Normal"
+    ],
+    "baseStats": {
+      "hp": 74,
+      "atk": 75,
+      "def": 70,
+      "spa": 65,
+      "spd": 75,
+      "spe": 111
+    },
+    "abilities": {
+      "0": "Friend Guard",
+      "1": "Cheek Pouch",
+      "H": "Technician"
+    },
+    "heightm": 0.3,
+    "weightkg": 2.8,
+    "tier": "OU",
+    "baseSpecies": "Maushold",
+    "forme": "Four"
+  },
+  "garganacl": {
+    "id": "garganacl",
+    "name": "Garganacl",
+    "num": 934,
+    "types": [
+      "Rock"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 130,
+      "spa": 45,
+      "spd": 90,
+      "spe": 35
+    },
+    "abilities": {
+      "0": "Purifying Salt",
+      "1": "Sturdy",
+      "H": "Clear Body"
+    },
+    "heightm": 2.3,
+    "weightkg": 240,
+    "tier": "OU"
+  },
+  "armarouge": {
+    "id": "armarouge",
+    "name": "Armarouge",
+    "num": 936,
+    "types": [
+      "Fire",
+      "Psychic"
+    ],
+    "baseStats": {
+      "hp": 85,
+      "atk": 60,
+      "def": 100,
+      "spa": 125,
+      "spd": 80,
+      "spe": 75
+    },
+    "abilities": {
+      "0": "Flash Fire",
+      "H": "Weak Armor"
+    },
+    "heightm": 1.5,
+    "weightkg": 85,
+    "tier": "OU"
+  },
+  "ceruledge": {
+    "id": "ceruledge",
+    "name": "Ceruledge",
+    "num": 937,
+    "types": [
+      "Fire",
+      "Ghost"
+    ],
+    "baseStats": {
+      "hp": 75,
+      "atk": 125,
+      "def": 80,
+      "spa": 60,
+      "spd": 100,
+      "spe": 85
+    },
+    "abilities": {
+      "0": "Flash Fire",
+      "H": "Weak Armor"
+    },
+    "heightm": 1.6,
+    "weightkg": 62,
+    "tier": "OU"
+  },
+  "bellibolt": {
+    "id": "bellibolt",
+    "name": "Bellibolt",
+    "num": 939,
+    "types": [
+      "Electric"
+    ],
+    "baseStats": {
+      "hp": 109,
+      "atk": 64,
+      "def": 91,
+      "spa": 103,
+      "spd": 83,
+      "spe": 45
+    },
+    "abilities": {
+      "0": "Electromorphosis",
+      "1": "Static",
+      "H": "Damp"
+    },
+    "heightm": 1.2,
+    "weightkg": 113,
+    "tier": "OU"
+  },
+  "scovillain": {
+    "id": "scovillain",
+    "name": "Scovillain",
+    "num": 952,
+    "types": [
+      "Grass",
+      "Fire"
+    ],
+    "baseStats": {
+      "hp": 65,
+      "atk": 108,
+      "def": 65,
+      "spa": 108,
+      "spd": 65,
+      "spe": 75
+    },
+    "abilities": {
+      "0": "Chlorophyll",
+      "1": "Insomnia",
+      "H": "Moody"
+    },
+    "heightm": 0.9,
+    "weightkg": 15,
+    "tier": "OU"
+  },
+  "scovillainmega": {
+    "id": "scovillainmega",
+    "name": "Scovillain-Mega",
+    "num": 952,
+    "types": [
+      "Grass",
+      "Fire"
+    ],
+    "baseStats": {
+      "hp": 65,
+      "atk": 138,
+      "def": 85,
+      "spa": 138,
+      "spd": 85,
+      "spe": 75
+    },
+    "abilities": {
+      "0": "Spicy Spray"
+    },
+    "heightm": 1.2,
+    "weightkg": 22,
+    "tier": "OU",
+    "baseSpecies": "Scovillain",
+    "forme": "Mega"
+  },
+  "espathra": {
+    "id": "espathra",
+    "name": "Espathra",
+    "num": 956,
+    "types": [
+      "Psychic"
+    ],
+    "baseStats": {
+      "hp": 95,
+      "atk": 60,
+      "def": 60,
+      "spa": 101,
+      "spd": 60,
+      "spe": 105
+    },
+    "abilities": {
+      "0": "Opportunist",
+      "1": "Frisk",
+      "H": "Speed Boost"
+    },
+    "heightm": 1.9,
+    "weightkg": 90,
+    "tier": "OU"
+  },
+  "tinkaton": {
+    "id": "tinkaton",
+    "name": "Tinkaton",
+    "num": 959,
+    "types": [
+      "Fairy",
+      "Steel"
+    ],
+    "baseStats": {
+      "hp": 85,
+      "atk": 75,
+      "def": 77,
+      "spa": 70,
+      "spd": 105,
+      "spe": 94
+    },
+    "abilities": {
+      "0": "Mold Breaker",
+      "1": "Own Tempo",
+      "H": "Pickpocket"
+    },
+    "heightm": 0.7,
+    "weightkg": 112.8,
+    "tier": "OU"
+  },
+  "palafin": {
+    "id": "palafin",
+    "name": "Palafin",
+    "num": 964,
+    "types": [
+      "Water"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 70,
+      "def": 72,
+      "spa": 53,
+      "spd": 62,
+      "spe": 100
+    },
+    "abilities": {
+      "0": "Zero to Hero"
+    },
+    "heightm": 1.3,
+    "weightkg": 60.2,
+    "tier": "OU"
+  },
+  "palafinhero": {
+    "id": "palafinhero",
+    "name": "Palafin-Hero",
+    "num": 964,
+    "types": [
+      "Water"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 160,
+      "def": 97,
+      "spa": 106,
+      "spd": 87,
+      "spe": 100
+    },
+    "abilities": {
+      "0": "Zero to Hero"
+    },
+    "heightm": 1.8,
+    "weightkg": 97.4,
+    "tier": "OU",
+    "baseSpecies": "Palafin",
+    "forme": "Hero"
+  },
+  "orthworm": {
+    "id": "orthworm",
+    "name": "Orthworm",
+    "num": 968,
+    "types": [
+      "Steel"
+    ],
+    "baseStats": {
+      "hp": 70,
+      "atk": 85,
+      "def": 145,
+      "spa": 60,
+      "spd": 55,
+      "spe": 65
+    },
+    "abilities": {
+      "0": "Earth Eater",
+      "H": "Sand Veil"
+    },
+    "heightm": 2.5,
+    "weightkg": 310,
+    "tier": "OU"
+  },
+  "glimmora": {
+    "id": "glimmora",
+    "name": "Glimmora",
+    "num": 970,
+    "types": [
+      "Rock",
+      "Poison"
+    ],
+    "baseStats": {
+      "hp": 83,
+      "atk": 55,
+      "def": 90,
+      "spa": 130,
+      "spd": 81,
+      "spe": 86
+    },
+    "abilities": {
+      "0": "Toxic Debris",
+      "H": "Corrosion"
+    },
+    "heightm": 1.5,
+    "weightkg": 45,
+    "tier": "OU"
+  },
+  "glimmoramega": {
+    "id": "glimmoramega",
+    "name": "Glimmora-Mega",
+    "num": 970,
+    "types": [
+      "Rock",
+      "Poison"
+    ],
+    "baseStats": {
+      "hp": 83,
+      "atk": 90,
+      "def": 105,
+      "spa": 150,
+      "spd": 96,
+      "spe": 101
+    },
+    "abilities": {
+      "0": "Adaptability"
+    },
+    "heightm": 2.8,
+    "weightkg": 77,
+    "tier": "OU",
+    "baseSpecies": "Glimmora",
+    "forme": "Mega"
+  },
+  "farigiraf": {
+    "id": "farigiraf",
+    "name": "Farigiraf",
+    "num": 981,
+    "types": [
+      "Normal",
+      "Psychic"
+    ],
+    "baseStats": {
+      "hp": 120,
+      "atk": 90,
+      "def": 70,
+      "spa": 110,
+      "spd": 70,
+      "spe": 60
+    },
+    "abilities": {
+      "0": "Cud Chew",
+      "1": "Armor Tail",
+      "H": "Sap Sipper"
+    },
+    "heightm": 3.2,
+    "weightkg": 160,
+    "tier": "OU"
+  },
+  "kingambit": {
+    "id": "kingambit",
+    "name": "Kingambit",
+    "num": 983,
+    "types": [
+      "Dark",
+      "Steel"
+    ],
+    "baseStats": {
+      "hp": 100,
+      "atk": 135,
+      "def": 120,
+      "spa": 60,
+      "spd": 85,
+      "spe": 50
+    },
+    "abilities": {
+      "0": "Defiant",
+      "1": "Supreme Overlord",
+      "H": "Pressure"
+    },
+    "heightm": 2,
+    "weightkg": 120,
+    "tier": "OU"
+  },
+  "sinistcha": {
+    "id": "sinistcha",
+    "name": "Sinistcha",
+    "num": 1013,
+    "types": [
+      "Grass",
+      "Ghost"
+    ],
+    "baseStats": {
+      "hp": 71,
+      "atk": 60,
+      "def": 106,
+      "spa": 121,
+      "spd": 80,
+      "spe": 70
+    },
+    "abilities": {
+      "0": "Hospitality",
+      "H": "Heatproof"
+    },
+    "heightm": 0.2,
+    "weightkg": 2.2,
+    "tier": "OU"
+  },
+  "sinistchamasterpiece": {
+    "id": "sinistchamasterpiece",
+    "name": "Sinistcha-Masterpiece",
+    "num": 1013,
+    "types": [
+      "Grass",
+      "Ghost"
+    ],
+    "baseStats": {
+      "hp": 71,
+      "atk": 60,
+      "def": 106,
+      "spa": 121,
+      "spd": 80,
+      "spe": 70
+    },
+    "abilities": {
+      "0": "Hospitality",
+      "H": "Heatproof"
+    },
+    "heightm": 0.2,
+    "weightkg": 2.2,
+    "tier": "OU",
+    "baseSpecies": "Sinistcha",
+    "forme": "Masterpiece"
+  },
+  "archaludon": {
+    "id": "archaludon",
+    "name": "Archaludon",
+    "num": 1018,
+    "types": [
+      "Steel",
+      "Dragon"
+    ],
+    "baseStats": {
+      "hp": 90,
+      "atk": 105,
+      "def": 130,
+      "spa": 125,
+      "spd": 65,
+      "spe": 85
+    },
+    "abilities": {
+      "0": "Stamina",
+      "1": "Sturdy",
+      "H": "Stalwart"
+    },
+    "heightm": 2,
+    "weightkg": 60,
+    "tier": "OU"
+  },
+  "hydrapple": {
+    "id": "hydrapple",
+    "name": "Hydrapple",
+    "num": 1019,
+    "types": [
+      "Grass",
+      "Dragon"
+    ],
+    "baseStats": {
+      "hp": 106,
+      "atk": 80,
+      "def": 110,
+      "spa": 120,
+      "spd": 80,
+      "spe": 44
+    },
+    "abilities": {
+      "0": "Supersweet Syrup",
+      "1": "Regenerator",
+      "H": "Sticky Hold"
+    },
+    "heightm": 1.8,
+    "weightkg": 93,
+    "tier": "OU"
+  }
+}
